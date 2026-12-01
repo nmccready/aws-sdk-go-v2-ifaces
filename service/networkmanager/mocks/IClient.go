@@ -680,6 +680,117 @@ func (_m *IClient) CreateSiteToSiteVpnAttachment(ctx context.Context, params *ne
 	return r0, r1
 }
 
+// CreateSseConnect provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSseConnect(ctx context.Context, params *networkmanager.CreateSseConnectInput, optFns ...func(*networkmanager.Options)) (*networkmanager.CreateSseConnectOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSseConnect")
+	}
+
+	var r0 *networkmanager.CreateSseConnectOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateSseConnectInput, ...func(*networkmanager.Options)) (*networkmanager.CreateSseConnectOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateSseConnectInput, ...func(*networkmanager.Options)) *networkmanager.CreateSseConnectOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.CreateSseConnectOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.CreateSseConnectInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateSseConnectAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSseConnectAttachment(ctx context.Context, params *networkmanager.CreateSseConnectAttachmentInput, optFns ...func(*networkmanager.Options)) (*networkmanager.CreateSseConnectAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSseConnectAttachment")
+	}
+
+	var r0 *networkmanager.CreateSseConnectAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateSseConnectAttachmentInput, ...func(*networkmanager.Options)) (*networkmanager.CreateSseConnectAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateSseConnectAttachmentInput, ...func(*networkmanager.Options)) *networkmanager.CreateSseConnectAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.CreateSseConnectAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.CreateSseConnectAttachmentInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateSseConnectTransitGatewayAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSseConnectTransitGatewayAttachment(ctx context.Context, params *networkmanager.CreateSseConnectTransitGatewayAttachmentInput, optFns ...func(*networkmanager.Options)) (*networkmanager.CreateSseConnectTransitGatewayAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSseConnectTransitGatewayAttachment")
+	}
+
+	var r0 *networkmanager.CreateSseConnectTransitGatewayAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) (*networkmanager.CreateSseConnectTransitGatewayAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) *networkmanager.CreateSseConnectTransitGatewayAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.CreateSseConnectTransitGatewayAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.CreateSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateTransitGatewayPeering provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateTransitGatewayPeering(ctx context.Context, params *networkmanager.CreateTransitGatewayPeeringInput, optFns ...func(*networkmanager.Options)) (*networkmanager.CreateTransitGatewayPeeringOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1264,6 +1375,80 @@ func (_m *IClient) DeleteSite(ctx context.Context, params *networkmanager.Delete
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.DeleteSiteInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteSseConnect provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSseConnect(ctx context.Context, params *networkmanager.DeleteSseConnectInput, optFns ...func(*networkmanager.Options)) (*networkmanager.DeleteSseConnectOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSseConnect")
+	}
+
+	var r0 *networkmanager.DeleteSseConnectOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DeleteSseConnectInput, ...func(*networkmanager.Options)) (*networkmanager.DeleteSseConnectOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DeleteSseConnectInput, ...func(*networkmanager.Options)) *networkmanager.DeleteSseConnectOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.DeleteSseConnectOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.DeleteSseConnectInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteSseConnectTransitGatewayAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSseConnectTransitGatewayAttachment(ctx context.Context, params *networkmanager.DeleteSseConnectTransitGatewayAttachmentInput, optFns ...func(*networkmanager.Options)) (*networkmanager.DeleteSseConnectTransitGatewayAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSseConnectTransitGatewayAttachment")
+	}
+
+	var r0 *networkmanager.DeleteSseConnectTransitGatewayAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DeleteSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) (*networkmanager.DeleteSseConnectTransitGatewayAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DeleteSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) *networkmanager.DeleteSseConnectTransitGatewayAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.DeleteSseConnectTransitGatewayAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.DeleteSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2493,6 +2678,154 @@ func (_m *IClient) GetSites(ctx context.Context, params *networkmanager.GetSites
 	return r0, r1
 }
 
+// GetSseConnect provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSseConnect(ctx context.Context, params *networkmanager.GetSseConnectInput, optFns ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSseConnect")
+	}
+
+	var r0 *networkmanager.GetSseConnectOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectInput, ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectInput, ...func(*networkmanager.Options)) *networkmanager.GetSseConnectOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.GetSseConnectOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.GetSseConnectInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetSseConnectAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSseConnectAttachment(ctx context.Context, params *networkmanager.GetSseConnectAttachmentInput, optFns ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSseConnectAttachment")
+	}
+
+	var r0 *networkmanager.GetSseConnectAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectAttachmentInput, ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectAttachmentInput, ...func(*networkmanager.Options)) *networkmanager.GetSseConnectAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.GetSseConnectAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.GetSseConnectAttachmentInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetSseConnectRoutes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSseConnectRoutes(ctx context.Context, params *networkmanager.GetSseConnectRoutesInput, optFns ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectRoutesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSseConnectRoutes")
+	}
+
+	var r0 *networkmanager.GetSseConnectRoutesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectRoutesInput, ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectRoutesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectRoutesInput, ...func(*networkmanager.Options)) *networkmanager.GetSseConnectRoutesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.GetSseConnectRoutesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.GetSseConnectRoutesInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetSseConnectTransitGatewayAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSseConnectTransitGatewayAttachment(ctx context.Context, params *networkmanager.GetSseConnectTransitGatewayAttachmentInput, optFns ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectTransitGatewayAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSseConnectTransitGatewayAttachment")
+	}
+
+	var r0 *networkmanager.GetSseConnectTransitGatewayAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) (*networkmanager.GetSseConnectTransitGatewayAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) *networkmanager.GetSseConnectTransitGatewayAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.GetSseConnectTransitGatewayAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.GetSseConnectTransitGatewayAttachmentInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetTransitGatewayConnectPeerAssociations provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetTransitGatewayConnectPeerAssociations(ctx context.Context, params *networkmanager.GetTransitGatewayConnectPeerAssociationsInput, optFns ...func(*networkmanager.Options)) (*networkmanager.GetTransitGatewayConnectPeerAssociationsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3188,6 +3521,117 @@ func (_m *IClient) ListPeerings(ctx context.Context, params *networkmanager.List
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListPeeringsInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListSSERegions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListSSERegions(ctx context.Context, params *networkmanager.ListSSERegionsInput, optFns ...func(*networkmanager.Options)) (*networkmanager.ListSSERegionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListSSERegions")
+	}
+
+	var r0 *networkmanager.ListSSERegionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListSSERegionsInput, ...func(*networkmanager.Options)) (*networkmanager.ListSSERegionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListSSERegionsInput, ...func(*networkmanager.Options)) *networkmanager.ListSSERegionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.ListSSERegionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListSSERegionsInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListSseConnectTransitGatewayAttachments provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListSseConnectTransitGatewayAttachments(ctx context.Context, params *networkmanager.ListSseConnectTransitGatewayAttachmentsInput, optFns ...func(*networkmanager.Options)) (*networkmanager.ListSseConnectTransitGatewayAttachmentsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListSseConnectTransitGatewayAttachments")
+	}
+
+	var r0 *networkmanager.ListSseConnectTransitGatewayAttachmentsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListSseConnectTransitGatewayAttachmentsInput, ...func(*networkmanager.Options)) (*networkmanager.ListSseConnectTransitGatewayAttachmentsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListSseConnectTransitGatewayAttachmentsInput, ...func(*networkmanager.Options)) *networkmanager.ListSseConnectTransitGatewayAttachmentsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.ListSseConnectTransitGatewayAttachmentsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListSseConnectTransitGatewayAttachmentsInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListSseConnects provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListSseConnects(ctx context.Context, params *networkmanager.ListSseConnectsInput, optFns ...func(*networkmanager.Options)) (*networkmanager.ListSseConnectsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListSseConnects")
+	}
+
+	var r0 *networkmanager.ListSseConnectsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListSseConnectsInput, ...func(*networkmanager.Options)) (*networkmanager.ListSseConnectsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListSseConnectsInput, ...func(*networkmanager.Options)) *networkmanager.ListSseConnectsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.ListSseConnectsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListSseConnectsInput, ...func(*networkmanager.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -4020,6 +4464,43 @@ func (_m *IClient) UpdateSite(ctx context.Context, params *networkmanager.Update
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.UpdateSiteInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateSseConnect provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSseConnect(ctx context.Context, params *networkmanager.UpdateSseConnectInput, optFns ...func(*networkmanager.Options)) (*networkmanager.UpdateSseConnectOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSseConnect")
+	}
+
+	var r0 *networkmanager.UpdateSseConnectOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.UpdateSseConnectInput, ...func(*networkmanager.Options)) (*networkmanager.UpdateSseConnectOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.UpdateSseConnectInput, ...func(*networkmanager.Options)) *networkmanager.UpdateSseConnectOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.UpdateSseConnectOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.UpdateSseConnectInput, ...func(*networkmanager.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

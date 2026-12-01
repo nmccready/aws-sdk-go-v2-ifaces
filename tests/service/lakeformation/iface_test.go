@@ -47,6 +47,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAnalyzeAccess", func(t *testing.T) {
+        input := &lakeformation.AnalyzeAccessInput{}
+        output := &lakeformation.AnalyzeAccessOutput{}
+
+        mockClient.On("AnalyzeAccess", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AnalyzeAccess(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAssumeDecoratedRoleWithSAML", func(t *testing.T) {
         input := &lakeformation.AssumeDecoratedRoleWithSAMLInput{}
         output := &lakeformation.AssumeDecoratedRoleWithSAMLOutput{}

@@ -99,6 +99,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateRoleAssociation", func(t *testing.T) {
+        input := &redshiftserverless.CreateRoleAssociationInput{}
+        output := &redshiftserverless.CreateRoleAssociationOutput{}
+
+        mockClient.On("CreateRoleAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateRoleAssociation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateScheduledAction", func(t *testing.T) {
         input := &redshiftserverless.CreateScheduledActionInput{}
         output := &redshiftserverless.CreateScheduledActionOutput{}
@@ -216,6 +229,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteRoleAssociation", func(t *testing.T) {
+        input := &redshiftserverless.DeleteRoleAssociationInput{}
+        output := &redshiftserverless.DeleteRoleAssociationOutput{}
+
+        mockClient.On("DeleteRoleAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteRoleAssociation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteScheduledAction", func(t *testing.T) {
         input := &redshiftserverless.DeleteScheduledActionInput{}
         output := &redshiftserverless.DeleteScheduledActionOutput{}
@@ -314,6 +340,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetEndpointAccess", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetEndpointAccess(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetExpressConfiguration", func(t *testing.T) {
+        input := &redshiftserverless.GetExpressConfigurationInput{}
+        output := &redshiftserverless.GetExpressConfigurationOutput{}
+
+        mockClient.On("GetExpressConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetExpressConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -567,6 +606,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListRoleAssociations", func(t *testing.T) {
+        input := &redshiftserverless.ListRoleAssociationsInput{}
+        output := &redshiftserverless.ListRoleAssociationsOutput{}
+
+        mockClient.On("ListRoleAssociations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListRoleAssociations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListScheduledActions", func(t *testing.T) {
         input := &redshiftserverless.ListScheduledActionsInput{}
         output := &redshiftserverless.ListScheduledActionsOutput{}
@@ -782,6 +834,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateEndpointAccess", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateEndpointAccess(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateExpressConfiguration", func(t *testing.T) {
+        input := &redshiftserverless.UpdateExpressConfigurationInput{}
+        output := &redshiftserverless.UpdateExpressConfigurationOutput{}
+
+        mockClient.On("UpdateExpressConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateExpressConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

@@ -73,6 +73,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestBatchGetIntentForProfile", func(t *testing.T) {
+        input := &customerprofiles.BatchGetIntentForProfileInput{}
+        output := &customerprofiles.BatchGetIntentForProfileOutput{}
+
+        mockClient.On("BatchGetIntentForProfile", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetIntentForProfile(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestBatchGetProfile", func(t *testing.T) {
         input := &customerprofiles.BatchGetProfileInput{}
         output := &customerprofiles.BatchGetProfileOutput{}
@@ -372,6 +385,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteIntentDefinition", func(t *testing.T) {
+        input := &customerprofiles.DeleteIntentDefinitionInput{}
+        output := &customerprofiles.DeleteIntentDefinitionOutput{}
+
+        mockClient.On("DeleteIntentDefinition", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteIntentDefinition(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteProfile", func(t *testing.T) {
         input := &customerprofiles.DeleteProfileInput{}
         output := &customerprofiles.DeleteProfileOutput{}
@@ -652,6 +678,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetIntegration", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetIntegration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetIntentDefinition", func(t *testing.T) {
+        input := &customerprofiles.GetIntentDefinitionInput{}
+        output := &customerprofiles.GetIntentDefinitionOutput{}
+
+        mockClient.On("GetIntentDefinition", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetIntentDefinition(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1048,6 +1087,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListIntentTypes", func(t *testing.T) {
+        input := &customerprofiles.ListIntentTypesInput{}
+        output := &customerprofiles.ListIntentTypesOutput{}
+
+        mockClient.On("ListIntentTypes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListIntentTypes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListObjectTypeAttributeValues", func(t *testing.T) {
         input := &customerprofiles.ListObjectTypeAttributeValuesInput{}
         output := &customerprofiles.ListObjectTypeAttributeValuesOutput{}
@@ -1302,6 +1354,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutIntegration", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutIntegration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutIntentDefinition", func(t *testing.T) {
+        input := &customerprofiles.PutIntentDefinitionInput{}
+        output := &customerprofiles.PutIntentDefinitionOutput{}
+
+        mockClient.On("PutIntentDefinition", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutIntentDefinition(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

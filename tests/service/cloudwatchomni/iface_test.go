@@ -34,6 +34,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestBatchGetOmniSloReport", func(t *testing.T) {
+        input := &cloudwatchomni.BatchGetOmniSloReportInput{}
+        output := &cloudwatchomni.BatchGetOmniSloReportOutput{}
+
+        mockClient.On("BatchGetOmniSloReport", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetOmniSloReport(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCompleteExperimentRun", func(t *testing.T) {
+        input := &cloudwatchomni.CompleteExperimentRunInput{}
+        output := &cloudwatchomni.CompleteExperimentRunOutput{}
+
+        mockClient.On("CompleteExperimentRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CompleteExperimentRun(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateAccessGrant", func(t *testing.T) {
         input := &cloudwatchomni.CreateAccessGrantInput{}
         output := &cloudwatchomni.CreateAccessGrantOutput{}
@@ -112,6 +138,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateExperiment", func(t *testing.T) {
+        input := &cloudwatchomni.CreateExperimentInput{}
+        output := &cloudwatchomni.CreateExperimentOutput{}
+
+        mockClient.On("CreateExperiment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateExperiment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateIntegration", func(t *testing.T) {
         input := &cloudwatchomni.CreateIntegrationInput{}
         output := &cloudwatchomni.CreateIntegrationOutput{}
@@ -119,6 +158,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateIntegration", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateIntegration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateLookup", func(t *testing.T) {
+        input := &cloudwatchomni.CreateLookupInput{}
+        output := &cloudwatchomni.CreateLookupOutput{}
+
+        mockClient.On("CreateLookup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateLookup(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -138,6 +190,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateOmniSlo", func(t *testing.T) {
+        input := &cloudwatchomni.CreateOmniSloInput{}
+        output := &cloudwatchomni.CreateOmniSloOutput{}
+
+        mockClient.On("CreateOmniSlo", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateOmniSlo(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateOneTimeDeepLinkCode", func(t *testing.T) {
         input := &cloudwatchomni.CreateOneTimeDeepLinkCodeInput{}
         output := &cloudwatchomni.CreateOneTimeDeepLinkCodeOutput{}
@@ -145,6 +210,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateOneTimeDeepLinkCode", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateOneTimeDeepLinkCode(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateProvisioningRolesForOrganization", func(t *testing.T) {
+        input := &cloudwatchomni.CreateProvisioningRolesForOrganizationInput{}
+        output := &cloudwatchomni.CreateProvisioningRolesForOrganizationOutput{}
+
+        mockClient.On("CreateProvisioningRolesForOrganization", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateProvisioningRolesForOrganization(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -255,6 +333,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteExperiment", func(t *testing.T) {
+        input := &cloudwatchomni.DeleteExperimentInput{}
+        output := &cloudwatchomni.DeleteExperimentOutput{}
+
+        mockClient.On("DeleteExperiment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteExperiment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteExperimentRun", func(t *testing.T) {
+        input := &cloudwatchomni.DeleteExperimentRunInput{}
+        output := &cloudwatchomni.DeleteExperimentRunOutput{}
+
+        mockClient.On("DeleteExperimentRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteExperimentRun(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteIntegration", func(t *testing.T) {
         input := &cloudwatchomni.DeleteIntegrationInput{}
         output := &cloudwatchomni.DeleteIntegrationOutput{}
@@ -268,6 +372,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteLookup", func(t *testing.T) {
+        input := &cloudwatchomni.DeleteLookupInput{}
+        output := &cloudwatchomni.DeleteLookupOutput{}
+
+        mockClient.On("DeleteLookup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteLookup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteOmniDashboard", func(t *testing.T) {
         input := &cloudwatchomni.DeleteOmniDashboardInput{}
         output := &cloudwatchomni.DeleteOmniDashboardOutput{}
@@ -275,6 +392,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteOmniDashboard", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteOmniDashboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteOmniSlo", func(t *testing.T) {
+        input := &cloudwatchomni.DeleteOmniSloInput{}
+        output := &cloudwatchomni.DeleteOmniSloOutput{}
+
+        mockClient.On("DeleteOmniSlo", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteOmniSlo(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -398,6 +528,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetExperiment", func(t *testing.T) {
+        input := &cloudwatchomni.GetExperimentInput{}
+        output := &cloudwatchomni.GetExperimentOutput{}
+
+        mockClient.On("GetExperiment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetExperiment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetExperimentRun", func(t *testing.T) {
+        input := &cloudwatchomni.GetExperimentRunInput{}
+        output := &cloudwatchomni.GetExperimentRunOutput{}
+
+        mockClient.On("GetExperimentRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetExperimentRun(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetIntegration", func(t *testing.T) {
         input := &cloudwatchomni.GetIntegrationInput{}
         output := &cloudwatchomni.GetIntegrationOutput{}
@@ -424,6 +580,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetLookup", func(t *testing.T) {
+        input := &cloudwatchomni.GetLookupInput{}
+        output := &cloudwatchomni.GetLookupOutput{}
+
+        mockClient.On("GetLookup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetLookup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetLookupData", func(t *testing.T) {
+        input := &cloudwatchomni.GetLookupDataInput{}
+        output := &cloudwatchomni.GetLookupDataOutput{}
+
+        mockClient.On("GetLookupData", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetLookupData(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetOmniDashboard", func(t *testing.T) {
         input := &cloudwatchomni.GetOmniDashboardInput{}
         output := &cloudwatchomni.GetOmniDashboardOutput{}
@@ -431,6 +613,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetOmniDashboard", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetOmniDashboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetOmniSlo", func(t *testing.T) {
+        input := &cloudwatchomni.GetOmniSloInput{}
+        output := &cloudwatchomni.GetOmniSloOutput{}
+
+        mockClient.On("GetOmniSlo", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetOmniSlo(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -541,6 +736,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListAnomalies", func(t *testing.T) {
+        input := &cloudwatchomni.ListAnomaliesInput{}
+        output := &cloudwatchomni.ListAnomaliesOutput{}
+
+        mockClient.On("ListAnomalies", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAnomalies(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListDomainAccessGrantsForOrganization", func(t *testing.T) {
         input := &cloudwatchomni.ListDomainAccessGrantsForOrganizationInput{}
         output := &cloudwatchomni.ListDomainAccessGrantsForOrganizationOutput{}
@@ -567,6 +775,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListExperimentRuns", func(t *testing.T) {
+        input := &cloudwatchomni.ListExperimentRunsInput{}
+        output := &cloudwatchomni.ListExperimentRunsOutput{}
+
+        mockClient.On("ListExperimentRuns", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListExperimentRuns(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListExperiments", func(t *testing.T) {
+        input := &cloudwatchomni.ListExperimentsInput{}
+        output := &cloudwatchomni.ListExperimentsOutput{}
+
+        mockClient.On("ListExperiments", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListExperiments(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListIntegrations", func(t *testing.T) {
         input := &cloudwatchomni.ListIntegrationsInput{}
         output := &cloudwatchomni.ListIntegrationsOutput{}
@@ -580,6 +814,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListLookups", func(t *testing.T) {
+        input := &cloudwatchomni.ListLookupsInput{}
+        output := &cloudwatchomni.ListLookupsOutput{}
+
+        mockClient.On("ListLookups", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListLookups(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListObservations", func(t *testing.T) {
+        input := &cloudwatchomni.ListObservationsInput{}
+        output := &cloudwatchomni.ListObservationsOutput{}
+
+        mockClient.On("ListObservations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListObservations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListOmniDashboards", func(t *testing.T) {
         input := &cloudwatchomni.ListOmniDashboardsInput{}
         output := &cloudwatchomni.ListOmniDashboardsOutput{}
@@ -587,6 +847,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListOmniDashboards", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListOmniDashboards(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListOmniSlos", func(t *testing.T) {
+        input := &cloudwatchomni.ListOmniSlosInput{}
+        output := &cloudwatchomni.ListOmniSlosOutput{}
+
+        mockClient.On("ListOmniSlos", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListOmniSlos(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -658,6 +931,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestPutExperimentRunResults", func(t *testing.T) {
+        input := &cloudwatchomni.PutExperimentRunResultsInput{}
+        output := &cloudwatchomni.PutExperimentRunResultsOutput{}
+
+        mockClient.On("PutExperimentRunResults", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutExperimentRunResults(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestPutIntelligenceConfiguration", func(t *testing.T) {
         input := &cloudwatchomni.PutIntelligenceConfigurationInput{}
         output := &cloudwatchomni.PutIntelligenceConfigurationOutput{}
@@ -678,6 +964,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("SearchPrincipals", ctx, input).Return(output, nil)
 
         result, err := mockClient.SearchPrincipals(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartExperimentRun", func(t *testing.T) {
+        input := &cloudwatchomni.StartExperimentRunInput{}
+        output := &cloudwatchomni.StartExperimentRunOutput{}
+
+        mockClient.On("StartExperimentRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartExperimentRun(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -710,6 +1009,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestStopExperimentRun", func(t *testing.T) {
+        input := &cloudwatchomni.StopExperimentRunInput{}
+        output := &cloudwatchomni.StopExperimentRunOutput{}
+
+        mockClient.On("StopExperimentRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StopExperimentRun(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestStopTelemetryQuery", func(t *testing.T) {
         input := &cloudwatchomni.StopTelemetryQueryInput{}
         output := &cloudwatchomni.StopTelemetryQueryOutput{}
@@ -730,6 +1042,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("StopTelemetryQuerySession", ctx, input).Return(output, nil)
 
         result, err := mockClient.StopTelemetryQuerySession(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestSubmitFeedback", func(t *testing.T) {
+        input := &cloudwatchomni.SubmitFeedbackInput{}
+        output := &cloudwatchomni.SubmitFeedbackOutput{}
+
+        mockClient.On("SubmitFeedback", ctx, input).Return(output, nil)
+
+        result, err := mockClient.SubmitFeedback(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -788,6 +1113,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateExperiment", func(t *testing.T) {
+        input := &cloudwatchomni.UpdateExperimentInput{}
+        output := &cloudwatchomni.UpdateExperimentOutput{}
+
+        mockClient.On("UpdateExperiment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateExperiment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateIntegration", func(t *testing.T) {
         input := &cloudwatchomni.UpdateIntegrationInput{}
         output := &cloudwatchomni.UpdateIntegrationOutput{}
@@ -801,6 +1139,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateLookup", func(t *testing.T) {
+        input := &cloudwatchomni.UpdateLookupInput{}
+        output := &cloudwatchomni.UpdateLookupOutput{}
+
+        mockClient.On("UpdateLookup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateLookup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateOmniDashboard", func(t *testing.T) {
         input := &cloudwatchomni.UpdateOmniDashboardInput{}
         output := &cloudwatchomni.UpdateOmniDashboardOutput{}
@@ -808,6 +1159,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateOmniDashboard", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateOmniDashboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateOmniSlo", func(t *testing.T) {
+        input := &cloudwatchomni.UpdateOmniSloInput{}
+        output := &cloudwatchomni.UpdateOmniSloOutput{}
+
+        mockClient.On("UpdateOmniSlo", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateOmniSlo(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

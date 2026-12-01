@@ -112,6 +112,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateClusterPeer", func(t *testing.T) {
+        input := &fsx.CreateClusterPeerInput{}
+        output := &fsx.CreateClusterPeerOutput{}
+
+        mockClient.On("CreateClusterPeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateClusterPeer(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateDataRepositoryAssociation", func(t *testing.T) {
         input := &fsx.CreateDataRepositoryAssociationInput{}
         output := &fsx.CreateDataRepositoryAssociationOutput{}
@@ -177,6 +190,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateSnapmirrorPolicy", func(t *testing.T) {
+        input := &fsx.CreateSnapmirrorPolicyInput{}
+        output := &fsx.CreateSnapmirrorPolicyOutput{}
+
+        mockClient.On("CreateSnapmirrorPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSnapmirrorPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateSnapmirrorRelationship", func(t *testing.T) {
+        input := &fsx.CreateSnapmirrorRelationshipInput{}
+        output := &fsx.CreateSnapmirrorRelationshipOutput{}
+
+        mockClient.On("CreateSnapmirrorRelationship", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSnapmirrorRelationship(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateSnapshot", func(t *testing.T) {
         input := &fsx.CreateSnapshotInput{}
         output := &fsx.CreateSnapshotOutput{}
@@ -190,6 +229,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateSnapshotPolicy", func(t *testing.T) {
+        input := &fsx.CreateSnapshotPolicyInput{}
+        output := &fsx.CreateSnapshotPolicyOutput{}
+
+        mockClient.On("CreateSnapshotPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSnapshotPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateStorageVirtualMachine", func(t *testing.T) {
         input := &fsx.CreateStorageVirtualMachineInput{}
         output := &fsx.CreateStorageVirtualMachineOutput{}
@@ -197,6 +249,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateStorageVirtualMachine", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateStorageVirtualMachine(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateStorageVirtualMachinePeer", func(t *testing.T) {
+        input := &fsx.CreateStorageVirtualMachinePeerInput{}
+        output := &fsx.CreateStorageVirtualMachinePeerOutput{}
+
+        mockClient.On("CreateStorageVirtualMachinePeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateStorageVirtualMachinePeer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -242,6 +307,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteClusterPeer", func(t *testing.T) {
+        input := &fsx.DeleteClusterPeerInput{}
+        output := &fsx.DeleteClusterPeerOutput{}
+
+        mockClient.On("DeleteClusterPeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteClusterPeer(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteDataRepositoryAssociation", func(t *testing.T) {
         input := &fsx.DeleteDataRepositoryAssociationInput{}
         output := &fsx.DeleteDataRepositoryAssociationOutput{}
@@ -281,6 +359,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteSnapmirrorPolicy", func(t *testing.T) {
+        input := &fsx.DeleteSnapmirrorPolicyInput{}
+        output := &fsx.DeleteSnapmirrorPolicyOutput{}
+
+        mockClient.On("DeleteSnapmirrorPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSnapmirrorPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteSnapmirrorRelationship", func(t *testing.T) {
+        input := &fsx.DeleteSnapmirrorRelationshipInput{}
+        output := &fsx.DeleteSnapmirrorRelationshipOutput{}
+
+        mockClient.On("DeleteSnapmirrorRelationship", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSnapmirrorRelationship(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteSnapshot", func(t *testing.T) {
         input := &fsx.DeleteSnapshotInput{}
         output := &fsx.DeleteSnapshotOutput{}
@@ -294,6 +398,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteSnapshotPolicy", func(t *testing.T) {
+        input := &fsx.DeleteSnapshotPolicyInput{}
+        output := &fsx.DeleteSnapshotPolicyOutput{}
+
+        mockClient.On("DeleteSnapshotPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSnapshotPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteStorageVirtualMachine", func(t *testing.T) {
         input := &fsx.DeleteStorageVirtualMachineInput{}
         output := &fsx.DeleteStorageVirtualMachineOutput{}
@@ -301,6 +418,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteStorageVirtualMachine", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteStorageVirtualMachine(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteStorageVirtualMachinePeer", func(t *testing.T) {
+        input := &fsx.DeleteStorageVirtualMachinePeerInput{}
+        output := &fsx.DeleteStorageVirtualMachinePeerOutput{}
+
+        mockClient.On("DeleteStorageVirtualMachinePeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteStorageVirtualMachinePeer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -327,6 +457,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DescribeBackups", ctx, input).Return(output, nil)
 
         result, err := mockClient.DescribeBackups(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeClusterPeers", func(t *testing.T) {
+        input := &fsx.DescribeClusterPeersInput{}
+        output := &fsx.DescribeClusterPeersOutput{}
+
+        mockClient.On("DescribeClusterPeers", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeClusterPeers(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -424,6 +567,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDescribeSnapmirrorPolicies", func(t *testing.T) {
+        input := &fsx.DescribeSnapmirrorPoliciesInput{}
+        output := &fsx.DescribeSnapmirrorPoliciesOutput{}
+
+        mockClient.On("DescribeSnapmirrorPolicies", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeSnapmirrorPolicies(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeSnapmirrorRelationships", func(t *testing.T) {
+        input := &fsx.DescribeSnapmirrorRelationshipsInput{}
+        output := &fsx.DescribeSnapmirrorRelationshipsOutput{}
+
+        mockClient.On("DescribeSnapmirrorRelationships", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeSnapmirrorRelationships(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeSnapshotPolicies", func(t *testing.T) {
+        input := &fsx.DescribeSnapshotPoliciesInput{}
+        output := &fsx.DescribeSnapshotPoliciesOutput{}
+
+        mockClient.On("DescribeSnapshotPolicies", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeSnapshotPolicies(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDescribeSnapshots", func(t *testing.T) {
         input := &fsx.DescribeSnapshotsInput{}
         output := &fsx.DescribeSnapshotsOutput{}
@@ -431,6 +613,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DescribeSnapshots", ctx, input).Return(output, nil)
 
         result, err := mockClient.DescribeSnapshots(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeStorageVirtualMachinePeers", func(t *testing.T) {
+        input := &fsx.DescribeStorageVirtualMachinePeersInput{}
+        output := &fsx.DescribeStorageVirtualMachinePeersOutput{}
+
+        mockClient.On("DescribeStorageVirtualMachinePeers", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeStorageVirtualMachinePeers(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -567,6 +762,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateClusterPeer", func(t *testing.T) {
+        input := &fsx.UpdateClusterPeerInput{}
+        output := &fsx.UpdateClusterPeerOutput{}
+
+        mockClient.On("UpdateClusterPeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateClusterPeer(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateDataRepositoryAssociation", func(t *testing.T) {
         input := &fsx.UpdateDataRepositoryAssociationInput{}
         output := &fsx.UpdateDataRepositoryAssociationOutput{}
@@ -619,6 +827,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateSnapmirrorPolicy", func(t *testing.T) {
+        input := &fsx.UpdateSnapmirrorPolicyInput{}
+        output := &fsx.UpdateSnapmirrorPolicyOutput{}
+
+        mockClient.On("UpdateSnapmirrorPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSnapmirrorPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateSnapmirrorRelationship", func(t *testing.T) {
+        input := &fsx.UpdateSnapmirrorRelationshipInput{}
+        output := &fsx.UpdateSnapmirrorRelationshipOutput{}
+
+        mockClient.On("UpdateSnapmirrorRelationship", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSnapmirrorRelationship(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateSnapshot", func(t *testing.T) {
         input := &fsx.UpdateSnapshotInput{}
         output := &fsx.UpdateSnapshotOutput{}
@@ -632,6 +866,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateSnapshotPolicy", func(t *testing.T) {
+        input := &fsx.UpdateSnapshotPolicyInput{}
+        output := &fsx.UpdateSnapshotPolicyOutput{}
+
+        mockClient.On("UpdateSnapshotPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSnapshotPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateStorageVirtualMachine", func(t *testing.T) {
         input := &fsx.UpdateStorageVirtualMachineInput{}
         output := &fsx.UpdateStorageVirtualMachineOutput{}
@@ -639,6 +886,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateStorageVirtualMachine", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateStorageVirtualMachine(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateStorageVirtualMachinePeer", func(t *testing.T) {
+        input := &fsx.UpdateStorageVirtualMachinePeerInput{}
+        output := &fsx.UpdateStorageVirtualMachinePeerOutput{}
+
+        mockClient.On("UpdateStorageVirtualMachinePeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateStorageVirtualMachinePeer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

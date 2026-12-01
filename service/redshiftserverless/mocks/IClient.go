@@ -199,6 +199,43 @@ func (_m *IClient) CreateReservation(ctx context.Context, params *redshiftserver
 	return r0, r1
 }
 
+// CreateRoleAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateRoleAssociation(ctx context.Context, params *redshiftserverless.CreateRoleAssociationInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.CreateRoleAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateRoleAssociation")
+	}
+
+	var r0 *redshiftserverless.CreateRoleAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.CreateRoleAssociationInput, ...func(*redshiftserverless.Options)) (*redshiftserverless.CreateRoleAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.CreateRoleAssociationInput, ...func(*redshiftserverless.Options)) *redshiftserverless.CreateRoleAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*redshiftserverless.CreateRoleAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *redshiftserverless.CreateRoleAssociationInput, ...func(*redshiftserverless.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateScheduledAction provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateScheduledAction(ctx context.Context, params *redshiftserverless.CreateScheduledActionInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.CreateScheduledActionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -532,6 +569,43 @@ func (_m *IClient) DeleteResourcePolicy(ctx context.Context, params *redshiftser
 	return r0, r1
 }
 
+// DeleteRoleAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteRoleAssociation(ctx context.Context, params *redshiftserverless.DeleteRoleAssociationInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.DeleteRoleAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteRoleAssociation")
+	}
+
+	var r0 *redshiftserverless.DeleteRoleAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.DeleteRoleAssociationInput, ...func(*redshiftserverless.Options)) (*redshiftserverless.DeleteRoleAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.DeleteRoleAssociationInput, ...func(*redshiftserverless.Options)) *redshiftserverless.DeleteRoleAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*redshiftserverless.DeleteRoleAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *redshiftserverless.DeleteRoleAssociationInput, ...func(*redshiftserverless.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteScheduledAction provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteScheduledAction(ctx context.Context, params *redshiftserverless.DeleteScheduledActionInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.DeleteScheduledActionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -820,6 +894,43 @@ func (_m *IClient) GetEndpointAccess(ctx context.Context, params *redshiftserver
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *redshiftserverless.GetEndpointAccessInput, ...func(*redshiftserverless.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetExpressConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetExpressConfiguration(ctx context.Context, params *redshiftserverless.GetExpressConfigurationInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.GetExpressConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetExpressConfiguration")
+	}
+
+	var r0 *redshiftserverless.GetExpressConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.GetExpressConfigurationInput, ...func(*redshiftserverless.Options)) (*redshiftserverless.GetExpressConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.GetExpressConfigurationInput, ...func(*redshiftserverless.Options)) *redshiftserverless.GetExpressConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*redshiftserverless.GetExpressConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *redshiftserverless.GetExpressConfigurationInput, ...func(*redshiftserverless.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1531,6 +1642,43 @@ func (_m *IClient) ListReservations(ctx context.Context, params *redshiftserverl
 	return r0, r1
 }
 
+// ListRoleAssociations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListRoleAssociations(ctx context.Context, params *redshiftserverless.ListRoleAssociationsInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.ListRoleAssociationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListRoleAssociations")
+	}
+
+	var r0 *redshiftserverless.ListRoleAssociationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.ListRoleAssociationsInput, ...func(*redshiftserverless.Options)) (*redshiftserverless.ListRoleAssociationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.ListRoleAssociationsInput, ...func(*redshiftserverless.Options)) *redshiftserverless.ListRoleAssociationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*redshiftserverless.ListRoleAssociationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *redshiftserverless.ListRoleAssociationsInput, ...func(*redshiftserverless.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListScheduledActions provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListScheduledActions(ctx context.Context, params *redshiftserverless.ListScheduledActionsInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.ListScheduledActionsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2170,6 +2318,43 @@ func (_m *IClient) UpdateEndpointAccess(ctx context.Context, params *redshiftser
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *redshiftserverless.UpdateEndpointAccessInput, ...func(*redshiftserverless.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateExpressConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateExpressConfiguration(ctx context.Context, params *redshiftserverless.UpdateExpressConfigurationInput, optFns ...func(*redshiftserverless.Options)) (*redshiftserverless.UpdateExpressConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateExpressConfiguration")
+	}
+
+	var r0 *redshiftserverless.UpdateExpressConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.UpdateExpressConfigurationInput, ...func(*redshiftserverless.Options)) (*redshiftserverless.UpdateExpressConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *redshiftserverless.UpdateExpressConfigurationInput, ...func(*redshiftserverless.Options)) *redshiftserverless.UpdateExpressConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*redshiftserverless.UpdateExpressConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *redshiftserverless.UpdateExpressConfigurationInput, ...func(*redshiftserverless.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

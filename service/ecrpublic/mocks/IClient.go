@@ -15,6 +15,43 @@ type IClient struct {
 	mock.Mock
 }
 
+// AssociateRepositories provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateRepositories(ctx context.Context, params *ecrpublic.AssociateRepositoriesInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.AssociateRepositoriesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateRepositories")
+	}
+
+	var r0 *ecrpublic.AssociateRepositoriesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.AssociateRepositoriesInput, ...func(*ecrpublic.Options)) (*ecrpublic.AssociateRepositoriesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.AssociateRepositoriesInput, ...func(*ecrpublic.Options)) *ecrpublic.AssociateRepositoriesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.AssociateRepositoriesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.AssociateRepositoriesInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // BatchCheckLayerAvailability provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) BatchCheckLayerAvailability(ctx context.Context, params *ecrpublic.BatchCheckLayerAvailabilityInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.BatchCheckLayerAvailabilityOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -126,6 +163,43 @@ func (_m *IClient) CompleteLayerUpload(ctx context.Context, params *ecrpublic.Co
 	return r0, r1
 }
 
+// CreatePremiumRepository provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreatePremiumRepository(ctx context.Context, params *ecrpublic.CreatePremiumRepositoryInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.CreatePremiumRepositoryOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreatePremiumRepository")
+	}
+
+	var r0 *ecrpublic.CreatePremiumRepositoryOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.CreatePremiumRepositoryInput, ...func(*ecrpublic.Options)) (*ecrpublic.CreatePremiumRepositoryOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.CreatePremiumRepositoryInput, ...func(*ecrpublic.Options)) *ecrpublic.CreatePremiumRepositoryOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.CreatePremiumRepositoryOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.CreatePremiumRepositoryInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateRepository provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateRepository(ctx context.Context, params *ecrpublic.CreateRepositoryInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.CreateRepositoryOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -155,6 +229,80 @@ func (_m *IClient) CreateRepository(ctx context.Context, params *ecrpublic.Creat
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.CreateRepositoryInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeletePremiumRepository provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeletePremiumRepository(ctx context.Context, params *ecrpublic.DeletePremiumRepositoryInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DeletePremiumRepositoryOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeletePremiumRepository")
+	}
+
+	var r0 *ecrpublic.DeletePremiumRepositoryOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DeletePremiumRepositoryInput, ...func(*ecrpublic.Options)) (*ecrpublic.DeletePremiumRepositoryOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DeletePremiumRepositoryInput, ...func(*ecrpublic.Options)) *ecrpublic.DeletePremiumRepositoryOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DeletePremiumRepositoryOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DeletePremiumRepositoryInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeletePremiumRepositoryPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeletePremiumRepositoryPolicy(ctx context.Context, params *ecrpublic.DeletePremiumRepositoryPolicyInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DeletePremiumRepositoryPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeletePremiumRepositoryPolicy")
+	}
+
+	var r0 *ecrpublic.DeletePremiumRepositoryPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DeletePremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) (*ecrpublic.DeletePremiumRepositoryPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DeletePremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) *ecrpublic.DeletePremiumRepositoryPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DeletePremiumRepositoryPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DeletePremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -237,6 +385,154 @@ func (_m *IClient) DeleteRepositoryPolicy(ctx context.Context, params *ecrpublic
 	return r0, r1
 }
 
+// DescribeEntitledImageTags provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeEntitledImageTags(ctx context.Context, params *ecrpublic.DescribeEntitledImageTagsInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DescribeEntitledImageTagsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeEntitledImageTags")
+	}
+
+	var r0 *ecrpublic.DescribeEntitledImageTagsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeEntitledImageTagsInput, ...func(*ecrpublic.Options)) (*ecrpublic.DescribeEntitledImageTagsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeEntitledImageTagsInput, ...func(*ecrpublic.Options)) *ecrpublic.DescribeEntitledImageTagsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DescribeEntitledImageTagsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DescribeEntitledImageTagsInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeEntitledImages provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeEntitledImages(ctx context.Context, params *ecrpublic.DescribeEntitledImagesInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DescribeEntitledImagesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeEntitledImages")
+	}
+
+	var r0 *ecrpublic.DescribeEntitledImagesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeEntitledImagesInput, ...func(*ecrpublic.Options)) (*ecrpublic.DescribeEntitledImagesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeEntitledImagesInput, ...func(*ecrpublic.Options)) *ecrpublic.DescribeEntitledImagesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DescribeEntitledImagesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DescribeEntitledImagesInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeEntitledRepositories provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeEntitledRepositories(ctx context.Context, params *ecrpublic.DescribeEntitledRepositoriesInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DescribeEntitledRepositoriesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeEntitledRepositories")
+	}
+
+	var r0 *ecrpublic.DescribeEntitledRepositoriesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeEntitledRepositoriesInput, ...func(*ecrpublic.Options)) (*ecrpublic.DescribeEntitledRepositoriesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeEntitledRepositoriesInput, ...func(*ecrpublic.Options)) *ecrpublic.DescribeEntitledRepositoriesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DescribeEntitledRepositoriesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DescribeEntitledRepositoriesInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeImageScanFindings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeImageScanFindings(ctx context.Context, params *ecrpublic.DescribeImageScanFindingsInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DescribeImageScanFindingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeImageScanFindings")
+	}
+
+	var r0 *ecrpublic.DescribeImageScanFindingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeImageScanFindingsInput, ...func(*ecrpublic.Options)) (*ecrpublic.DescribeImageScanFindingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribeImageScanFindingsInput, ...func(*ecrpublic.Options)) *ecrpublic.DescribeImageScanFindingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DescribeImageScanFindingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DescribeImageScanFindingsInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DescribeImageTags provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DescribeImageTags(ctx context.Context, params *ecrpublic.DescribeImageTagsInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DescribeImageTagsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -303,6 +599,43 @@ func (_m *IClient) DescribeImages(ctx context.Context, params *ecrpublic.Describ
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DescribeImagesInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribePremiumRepositories provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribePremiumRepositories(ctx context.Context, params *ecrpublic.DescribePremiumRepositoriesInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DescribePremiumRepositoriesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribePremiumRepositories")
+	}
+
+	var r0 *ecrpublic.DescribePremiumRepositoriesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribePremiumRepositoriesInput, ...func(*ecrpublic.Options)) (*ecrpublic.DescribePremiumRepositoriesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DescribePremiumRepositoriesInput, ...func(*ecrpublic.Options)) *ecrpublic.DescribePremiumRepositoriesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DescribePremiumRepositoriesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DescribePremiumRepositoriesInput, ...func(*ecrpublic.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -385,6 +718,43 @@ func (_m *IClient) DescribeRepositories(ctx context.Context, params *ecrpublic.D
 	return r0, r1
 }
 
+// DisassociateRepositories provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateRepositories(ctx context.Context, params *ecrpublic.DisassociateRepositoriesInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.DisassociateRepositoriesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateRepositories")
+	}
+
+	var r0 *ecrpublic.DisassociateRepositoriesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DisassociateRepositoriesInput, ...func(*ecrpublic.Options)) (*ecrpublic.DisassociateRepositoriesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.DisassociateRepositoriesInput, ...func(*ecrpublic.Options)) *ecrpublic.DisassociateRepositoriesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.DisassociateRepositoriesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.DisassociateRepositoriesInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetAuthorizationToken provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetAuthorizationToken(ctx context.Context, params *ecrpublic.GetAuthorizationTokenInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.GetAuthorizationTokenOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -414,6 +784,117 @@ func (_m *IClient) GetAuthorizationToken(ctx context.Context, params *ecrpublic.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.GetAuthorizationTokenInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetDownloadUrlForPublisherReport provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetDownloadUrlForPublisherReport(ctx context.Context, params *ecrpublic.GetDownloadUrlForPublisherReportInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.GetDownloadUrlForPublisherReportOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetDownloadUrlForPublisherReport")
+	}
+
+	var r0 *ecrpublic.GetDownloadUrlForPublisherReportOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.GetDownloadUrlForPublisherReportInput, ...func(*ecrpublic.Options)) (*ecrpublic.GetDownloadUrlForPublisherReportOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.GetDownloadUrlForPublisherReportInput, ...func(*ecrpublic.Options)) *ecrpublic.GetDownloadUrlForPublisherReportOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.GetDownloadUrlForPublisherReportOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.GetDownloadUrlForPublisherReportInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetPremiumRepositoryCatalogData provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPremiumRepositoryCatalogData(ctx context.Context, params *ecrpublic.GetPremiumRepositoryCatalogDataInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.GetPremiumRepositoryCatalogDataOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPremiumRepositoryCatalogData")
+	}
+
+	var r0 *ecrpublic.GetPremiumRepositoryCatalogDataOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.GetPremiumRepositoryCatalogDataInput, ...func(*ecrpublic.Options)) (*ecrpublic.GetPremiumRepositoryCatalogDataOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.GetPremiumRepositoryCatalogDataInput, ...func(*ecrpublic.Options)) *ecrpublic.GetPremiumRepositoryCatalogDataOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.GetPremiumRepositoryCatalogDataOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.GetPremiumRepositoryCatalogDataInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetPremiumRepositoryPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPremiumRepositoryPolicy(ctx context.Context, params *ecrpublic.GetPremiumRepositoryPolicyInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.GetPremiumRepositoryPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPremiumRepositoryPolicy")
+	}
+
+	var r0 *ecrpublic.GetPremiumRepositoryPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.GetPremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) (*ecrpublic.GetPremiumRepositoryPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.GetPremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) *ecrpublic.GetPremiumRepositoryPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.GetPremiumRepositoryPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.GetPremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -570,6 +1051,43 @@ func (_m *IClient) InitiateLayerUpload(ctx context.Context, params *ecrpublic.In
 	return r0, r1
 }
 
+// ListPublisherReports provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPublisherReports(ctx context.Context, params *ecrpublic.ListPublisherReportsInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.ListPublisherReportsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPublisherReports")
+	}
+
+	var r0 *ecrpublic.ListPublisherReportsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.ListPublisherReportsInput, ...func(*ecrpublic.Options)) (*ecrpublic.ListPublisherReportsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.ListPublisherReportsInput, ...func(*ecrpublic.Options)) *ecrpublic.ListPublisherReportsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.ListPublisherReportsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.ListPublisherReportsInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListTagsForResource provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListTagsForResource(ctx context.Context, params *ecrpublic.ListTagsForResourceInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.ListTagsForResourceOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -662,6 +1180,80 @@ func (_m *IClient) PutImage(ctx context.Context, params *ecrpublic.PutImageInput
 	return r0, r1
 }
 
+// PutPremiumRepositoryCatalogData provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutPremiumRepositoryCatalogData(ctx context.Context, params *ecrpublic.PutPremiumRepositoryCatalogDataInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.PutPremiumRepositoryCatalogDataOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutPremiumRepositoryCatalogData")
+	}
+
+	var r0 *ecrpublic.PutPremiumRepositoryCatalogDataOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.PutPremiumRepositoryCatalogDataInput, ...func(*ecrpublic.Options)) (*ecrpublic.PutPremiumRepositoryCatalogDataOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.PutPremiumRepositoryCatalogDataInput, ...func(*ecrpublic.Options)) *ecrpublic.PutPremiumRepositoryCatalogDataOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.PutPremiumRepositoryCatalogDataOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.PutPremiumRepositoryCatalogDataInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutPremiumRepositoryProducts provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutPremiumRepositoryProducts(ctx context.Context, params *ecrpublic.PutPremiumRepositoryProductsInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.PutPremiumRepositoryProductsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutPremiumRepositoryProducts")
+	}
+
+	var r0 *ecrpublic.PutPremiumRepositoryProductsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.PutPremiumRepositoryProductsInput, ...func(*ecrpublic.Options)) (*ecrpublic.PutPremiumRepositoryProductsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.PutPremiumRepositoryProductsInput, ...func(*ecrpublic.Options)) *ecrpublic.PutPremiumRepositoryProductsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.PutPremiumRepositoryProductsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.PutPremiumRepositoryProductsInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // PutRegistryCatalogData provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) PutRegistryCatalogData(ctx context.Context, params *ecrpublic.PutRegistryCatalogDataInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.PutRegistryCatalogDataOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -736,6 +1328,80 @@ func (_m *IClient) PutRepositoryCatalogData(ctx context.Context, params *ecrpubl
 	return r0, r1
 }
 
+// SetImageStatus provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) SetImageStatus(ctx context.Context, params *ecrpublic.SetImageStatusInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.SetImageStatusOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for SetImageStatus")
+	}
+
+	var r0 *ecrpublic.SetImageStatusOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.SetImageStatusInput, ...func(*ecrpublic.Options)) (*ecrpublic.SetImageStatusOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.SetImageStatusInput, ...func(*ecrpublic.Options)) *ecrpublic.SetImageStatusOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.SetImageStatusOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.SetImageStatusInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// SetPremiumRepositoryPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) SetPremiumRepositoryPolicy(ctx context.Context, params *ecrpublic.SetPremiumRepositoryPolicyInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.SetPremiumRepositoryPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for SetPremiumRepositoryPolicy")
+	}
+
+	var r0 *ecrpublic.SetPremiumRepositoryPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.SetPremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) (*ecrpublic.SetPremiumRepositoryPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.SetPremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) *ecrpublic.SetPremiumRepositoryPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.SetPremiumRepositoryPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.SetPremiumRepositoryPolicyInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // SetRepositoryPolicy provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) SetRepositoryPolicy(ctx context.Context, params *ecrpublic.SetRepositoryPolicyInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.SetRepositoryPolicyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -765,6 +1431,43 @@ func (_m *IClient) SetRepositoryPolicy(ctx context.Context, params *ecrpublic.Se
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.SetRepositoryPolicyInput, ...func(*ecrpublic.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// SetRepositoryState provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) SetRepositoryState(ctx context.Context, params *ecrpublic.SetRepositoryStateInput, optFns ...func(*ecrpublic.Options)) (*ecrpublic.SetRepositoryStateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for SetRepositoryState")
+	}
+
+	var r0 *ecrpublic.SetRepositoryStateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.SetRepositoryStateInput, ...func(*ecrpublic.Options)) (*ecrpublic.SetRepositoryStateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ecrpublic.SetRepositoryStateInput, ...func(*ecrpublic.Options)) *ecrpublic.SetRepositoryStateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ecrpublic.SetRepositoryStateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ecrpublic.SetRepositoryStateInput, ...func(*ecrpublic.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

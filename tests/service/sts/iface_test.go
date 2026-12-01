@@ -125,6 +125,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetCertificate", func(t *testing.T) {
+        input := &sts.GetCertificateInput{}
+        output := &sts.GetCertificateOutput{}
+
+        mockClient.On("GetCertificate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetCertificate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetDelegatedAccessToken", func(t *testing.T) {
         input := &sts.GetDelegatedAccessTokenInput{}
         output := &sts.GetDelegatedAccessTokenOutput{}
@@ -177,6 +190,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetTrustBundles", func(t *testing.T) {
+        input := &sts.GetTrustBundlesInput{}
+        output := &sts.GetTrustBundlesOutput{}
+
+        mockClient.On("GetTrustBundles", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetTrustBundles(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetWebIdentityToken", func(t *testing.T) {
         input := &sts.GetWebIdentityTokenInput{}
         output := &sts.GetWebIdentityTokenOutput{}
@@ -184,6 +210,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetWebIdentityToken", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetWebIdentityToken(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestIssueWorkloadIdentityContext", func(t *testing.T) {
+        input := &sts.IssueWorkloadIdentityContextInput{}
+        output := &sts.IssueWorkloadIdentityContextOutput{}
+
+        mockClient.On("IssueWorkloadIdentityContext", ctx, input).Return(output, nil)
+
+        result, err := mockClient.IssueWorkloadIdentityContext(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

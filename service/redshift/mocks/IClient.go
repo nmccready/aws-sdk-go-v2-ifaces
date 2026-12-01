@@ -4010,6 +4010,43 @@ func (_m *IClient) ListRecommendations(ctx context.Context, params *redshift.Lis
 	return r0, r1
 }
 
+// ModifyAccountAttributes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ModifyAccountAttributes(ctx context.Context, params *redshift.ModifyAccountAttributesInput, optFns ...func(*redshift.Options)) (*redshift.ModifyAccountAttributesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ModifyAccountAttributes")
+	}
+
+	var r0 *redshift.ModifyAccountAttributesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *redshift.ModifyAccountAttributesInput, ...func(*redshift.Options)) (*redshift.ModifyAccountAttributesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *redshift.ModifyAccountAttributesInput, ...func(*redshift.Options)) *redshift.ModifyAccountAttributesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*redshift.ModifyAccountAttributesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *redshift.ModifyAccountAttributesInput, ...func(*redshift.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ModifyAquaConfiguration provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ModifyAquaConfiguration(ctx context.Context, params *redshift.ModifyAquaConfigurationInput, optFns ...func(*redshift.Options)) (*redshift.ModifyAquaConfigurationOutput, error) {
 	_va := make([]interface{}, len(optFns))

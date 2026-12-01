@@ -268,6 +268,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateSseConnect", func(t *testing.T) {
+        input := &networkmanager.CreateSseConnectInput{}
+        output := &networkmanager.CreateSseConnectOutput{}
+
+        mockClient.On("CreateSseConnect", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSseConnect(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateSseConnectAttachment", func(t *testing.T) {
+        input := &networkmanager.CreateSseConnectAttachmentInput{}
+        output := &networkmanager.CreateSseConnectAttachmentOutput{}
+
+        mockClient.On("CreateSseConnectAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSseConnectAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateSseConnectTransitGatewayAttachment", func(t *testing.T) {
+        input := &networkmanager.CreateSseConnectTransitGatewayAttachmentInput{}
+        output := &networkmanager.CreateSseConnectTransitGatewayAttachmentOutput{}
+
+        mockClient.On("CreateSseConnectTransitGatewayAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSseConnectTransitGatewayAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateTransitGatewayPeering", func(t *testing.T) {
         input := &networkmanager.CreateTransitGatewayPeeringInput{}
         output := &networkmanager.CreateTransitGatewayPeeringOutput{}
@@ -470,6 +509,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteSite", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteSite(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteSseConnect", func(t *testing.T) {
+        input := &networkmanager.DeleteSseConnectInput{}
+        output := &networkmanager.DeleteSseConnectOutput{}
+
+        mockClient.On("DeleteSseConnect", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSseConnect(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteSseConnectTransitGatewayAttachment", func(t *testing.T) {
+        input := &networkmanager.DeleteSseConnectTransitGatewayAttachmentInput{}
+        output := &networkmanager.DeleteSseConnectTransitGatewayAttachmentOutput{}
+
+        mockClient.On("DeleteSseConnectTransitGatewayAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSseConnectTransitGatewayAttachment(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -905,6 +970,58 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetSseConnect", func(t *testing.T) {
+        input := &networkmanager.GetSseConnectInput{}
+        output := &networkmanager.GetSseConnectOutput{}
+
+        mockClient.On("GetSseConnect", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSseConnect(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetSseConnectAttachment", func(t *testing.T) {
+        input := &networkmanager.GetSseConnectAttachmentInput{}
+        output := &networkmanager.GetSseConnectAttachmentOutput{}
+
+        mockClient.On("GetSseConnectAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSseConnectAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetSseConnectRoutes", func(t *testing.T) {
+        input := &networkmanager.GetSseConnectRoutesInput{}
+        output := &networkmanager.GetSseConnectRoutesOutput{}
+
+        mockClient.On("GetSseConnectRoutes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSseConnectRoutes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetSseConnectTransitGatewayAttachment", func(t *testing.T) {
+        input := &networkmanager.GetSseConnectTransitGatewayAttachmentInput{}
+        output := &networkmanager.GetSseConnectTransitGatewayAttachmentOutput{}
+
+        mockClient.On("GetSseConnectTransitGatewayAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSseConnectTransitGatewayAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetTransitGatewayConnectPeerAssociations", func(t *testing.T) {
         input := &networkmanager.GetTransitGatewayConnectPeerAssociationsInput{}
         output := &networkmanager.GetTransitGatewayConnectPeerAssociationsOutput{}
@@ -1146,6 +1263,45 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListPeerings", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListPeerings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListSSERegions", func(t *testing.T) {
+        input := &networkmanager.ListSSERegionsInput{}
+        output := &networkmanager.ListSSERegionsOutput{}
+
+        mockClient.On("ListSSERegions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListSSERegions(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListSseConnectTransitGatewayAttachments", func(t *testing.T) {
+        input := &networkmanager.ListSseConnectTransitGatewayAttachmentsInput{}
+        output := &networkmanager.ListSseConnectTransitGatewayAttachmentsOutput{}
+
+        mockClient.On("ListSseConnectTransitGatewayAttachments", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListSseConnectTransitGatewayAttachments(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListSseConnects", func(t *testing.T) {
+        input := &networkmanager.ListSseConnectsInput{}
+        output := &networkmanager.ListSseConnectsOutput{}
+
+        mockClient.On("ListSseConnects", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListSseConnects(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1432,6 +1588,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateSite", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateSite(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateSseConnect", func(t *testing.T) {
+        input := &networkmanager.UpdateSseConnectInput{}
+        output := &networkmanager.UpdateSseConnectOutput{}
+
+        mockClient.On("UpdateSseConnect", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSseConnect(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

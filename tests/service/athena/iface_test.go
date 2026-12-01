@@ -437,6 +437,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetQueryResultStream", func(t *testing.T) {
+        input := &athena.GetQueryResultStreamInput{}
+        output := &athena.GetQueryResultStreamOutput{}
+
+        mockClient.On("GetQueryResultStream", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetQueryResultStream(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetQueryResults", func(t *testing.T) {
         input := &athena.GetQueryResultsInput{}
         output := &athena.GetQueryResultsOutput{}

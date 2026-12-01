@@ -1088,6 +1088,43 @@ func (_m *IClient) GetStudioSessionMapping(ctx context.Context, params *emr.GetS
 	return r0, r1
 }
 
+// GetSystemTablesConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSystemTablesConfiguration(ctx context.Context, params *emr.GetSystemTablesConfigurationInput, optFns ...func(*emr.Options)) (*emr.GetSystemTablesConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSystemTablesConfiguration")
+	}
+
+	var r0 *emr.GetSystemTablesConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *emr.GetSystemTablesConfigurationInput, ...func(*emr.Options)) (*emr.GetSystemTablesConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *emr.GetSystemTablesConfigurationInput, ...func(*emr.Options)) *emr.GetSystemTablesConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*emr.GetSystemTablesConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *emr.GetSystemTablesConfigurationInput, ...func(*emr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListBootstrapActions provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListBootstrapActions(ctx context.Context, params *emr.ListBootstrapActionsInput, optFns ...func(*emr.Options)) (*emr.ListBootstrapActionsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1838,6 +1875,43 @@ func (_m *IClient) PutManagedScalingPolicy(ctx context.Context, params *emr.PutM
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *emr.PutManagedScalingPolicyInput, ...func(*emr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutSystemTablesConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutSystemTablesConfiguration(ctx context.Context, params *emr.PutSystemTablesConfigurationInput, optFns ...func(*emr.Options)) (*emr.PutSystemTablesConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutSystemTablesConfiguration")
+	}
+
+	var r0 *emr.PutSystemTablesConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *emr.PutSystemTablesConfigurationInput, ...func(*emr.Options)) (*emr.PutSystemTablesConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *emr.PutSystemTablesConfigurationInput, ...func(*emr.Options)) *emr.PutSystemTablesConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*emr.PutSystemTablesConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *emr.PutSystemTablesConfigurationInput, ...func(*emr.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

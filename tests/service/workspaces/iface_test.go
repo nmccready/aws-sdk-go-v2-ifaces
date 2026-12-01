@@ -47,6 +47,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAssociateAccountModels", func(t *testing.T) {
+        input := &workspaces.AssociateAccountModelsInput{}
+        output := &workspaces.AssociateAccountModelsOutput{}
+
+        mockClient.On("AssociateAccountModels", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateAccountModels(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestAssociateAgentEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.AssociateAgentEnforcedPolicyInput{}
+        output := &workspaces.AssociateAgentEnforcedPolicyOutput{}
+
+        mockClient.On("AssociateAgentEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateAgentEnforcedPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAssociateConnectionAlias", func(t *testing.T) {
         input := &workspaces.AssociateConnectionAliasInput{}
         output := &workspaces.AssociateConnectionAliasOutput{}
@@ -73,6 +99,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAssociateWorkspaceAgenticConnectors", func(t *testing.T) {
+        input := &workspaces.AssociateWorkspaceAgenticConnectorsInput{}
+        output := &workspaces.AssociateWorkspaceAgenticConnectorsOutput{}
+
+        mockClient.On("AssociateWorkspaceAgenticConnectors", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateWorkspaceAgenticConnectors(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestAssociateWorkspaceAgenticContexts", func(t *testing.T) {
+        input := &workspaces.AssociateWorkspaceAgenticContextsInput{}
+        output := &workspaces.AssociateWorkspaceAgenticContextsOutput{}
+
+        mockClient.On("AssociateWorkspaceAgenticContexts", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateWorkspaceAgenticContexts(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAssociateWorkspaceApplication", func(t *testing.T) {
         input := &workspaces.AssociateWorkspaceApplicationInput{}
         output := &workspaces.AssociateWorkspaceApplicationOutput{}
@@ -86,6 +138,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAssociateWorkspaceEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.AssociateWorkspaceEnforcedPolicyInput{}
+        output := &workspaces.AssociateWorkspaceEnforcedPolicyOutput{}
+
+        mockClient.On("AssociateWorkspaceEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateWorkspaceEnforcedPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestAssociateWorkspaceModels", func(t *testing.T) {
+        input := &workspaces.AssociateWorkspaceModelsInput{}
+        output := &workspaces.AssociateWorkspaceModelsOutput{}
+
+        mockClient.On("AssociateWorkspaceModels", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateWorkspaceModels(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAuthorizeIpRules", func(t *testing.T) {
         input := &workspaces.AuthorizeIpRulesInput{}
         output := &workspaces.AuthorizeIpRulesOutput{}
@@ -93,6 +171,97 @@ func TestIClient(t *testing.T) {
         mockClient.On("AuthorizeIpRules", ctx, input).Return(output, nil)
 
         result, err := mockClient.AuthorizeIpRules(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetAgentEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.BatchGetAgentEnforcedPolicyInput{}
+        output := &workspaces.BatchGetAgentEnforcedPolicyOutput{}
+
+        mockClient.On("BatchGetAgentEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetAgentEnforcedPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetAgentRuntime", func(t *testing.T) {
+        input := &workspaces.BatchGetAgentRuntimeInput{}
+        output := &workspaces.BatchGetAgentRuntimeOutput{}
+
+        mockClient.On("BatchGetAgentRuntime", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetAgentRuntime(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetAgenticConnector", func(t *testing.T) {
+        input := &workspaces.BatchGetAgenticConnectorInput{}
+        output := &workspaces.BatchGetAgenticConnectorOutput{}
+
+        mockClient.On("BatchGetAgenticConnector", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetAgenticConnector(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetAgenticContextMetadata", func(t *testing.T) {
+        input := &workspaces.BatchGetAgenticContextMetadataInput{}
+        output := &workspaces.BatchGetAgenticContextMetadataOutput{}
+
+        mockClient.On("BatchGetAgenticContextMetadata", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetAgenticContextMetadata(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetAgenticPersonaConfiguration", func(t *testing.T) {
+        input := &workspaces.BatchGetAgenticPersonaConfigurationInput{}
+        output := &workspaces.BatchGetAgenticPersonaConfigurationOutput{}
+
+        mockClient.On("BatchGetAgenticPersonaConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetAgenticPersonaConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetModel", func(t *testing.T) {
+        input := &workspaces.BatchGetModelInput{}
+        output := &workspaces.BatchGetModelOutput{}
+
+        mockClient.On("BatchGetModel", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetModel(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetWorkspaceEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.BatchGetWorkspaceEnforcedPolicyInput{}
+        output := &workspaces.BatchGetWorkspaceEnforcedPolicyOutput{}
+
+        mockClient.On("BatchGetWorkspaceEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetWorkspaceEnforcedPolicy(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -119,6 +288,45 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateAccountLinkInvitation", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateAccountLinkInvitation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateAgentEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.CreateAgentEnforcedPolicyInput{}
+        output := &workspaces.CreateAgentEnforcedPolicyOutput{}
+
+        mockClient.On("CreateAgentEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateAgentEnforcedPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateAgenticContext", func(t *testing.T) {
+        input := &workspaces.CreateAgenticContextInput{}
+        output := &workspaces.CreateAgenticContextOutput{}
+
+        mockClient.On("CreateAgenticContext", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateAgenticContext(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateAgenticPersonaConfiguration", func(t *testing.T) {
+        input := &workspaces.CreateAgenticPersonaConfigurationInput{}
+        output := &workspaces.CreateAgenticPersonaConfigurationOutput{}
+
+        mockClient.On("CreateAgenticPersonaConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateAgenticPersonaConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -216,6 +424,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateWorkspaceEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.CreateWorkspaceEnforcedPolicyInput{}
+        output := &workspaces.CreateWorkspaceEnforcedPolicyOutput{}
+
+        mockClient.On("CreateWorkspaceEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateWorkspaceEnforcedPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateWorkspaceImage", func(t *testing.T) {
         input := &workspaces.CreateWorkspaceImageInput{}
         output := &workspaces.CreateWorkspaceImageOutput{}
@@ -262,6 +483,45 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteAccountLinkInvitation", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteAccountLinkInvitation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteAgentEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.DeleteAgentEnforcedPolicyInput{}
+        output := &workspaces.DeleteAgentEnforcedPolicyOutput{}
+
+        mockClient.On("DeleteAgentEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteAgentEnforcedPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteAgenticContext", func(t *testing.T) {
+        input := &workspaces.DeleteAgenticContextInput{}
+        output := &workspaces.DeleteAgenticContextOutput{}
+
+        mockClient.On("DeleteAgenticContext", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteAgenticContext(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteAgenticPersonaConfiguration", func(t *testing.T) {
+        input := &workspaces.DeleteAgenticPersonaConfigurationInput{}
+        output := &workspaces.DeleteAgenticPersonaConfigurationOutput{}
+
+        mockClient.On("DeleteAgenticPersonaConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteAgenticPersonaConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -340,6 +600,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteWorkspaceBundle", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteWorkspaceBundle(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteWorkspaceEnforcedPolicy", func(t *testing.T) {
+        input := &workspaces.DeleteWorkspaceEnforcedPolicyInput{}
+        output := &workspaces.DeleteWorkspaceEnforcedPolicyOutput{}
+
+        mockClient.On("DeleteWorkspaceEnforcedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteWorkspaceEnforcedPolicy(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -697,6 +970,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisassociateAccountModels", func(t *testing.T) {
+        input := &workspaces.DisassociateAccountModelsInput{}
+        output := &workspaces.DisassociateAccountModelsOutput{}
+
+        mockClient.On("DisassociateAccountModels", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateAccountModels(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDisassociateConnectionAlias", func(t *testing.T) {
         input := &workspaces.DisassociateConnectionAliasInput{}
         output := &workspaces.DisassociateConnectionAliasOutput{}
@@ -723,6 +1009,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisassociateWorkspaceAgenticConnectors", func(t *testing.T) {
+        input := &workspaces.DisassociateWorkspaceAgenticConnectorsInput{}
+        output := &workspaces.DisassociateWorkspaceAgenticConnectorsOutput{}
+
+        mockClient.On("DisassociateWorkspaceAgenticConnectors", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateWorkspaceAgenticConnectors(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDisassociateWorkspaceAgenticContexts", func(t *testing.T) {
+        input := &workspaces.DisassociateWorkspaceAgenticContextsInput{}
+        output := &workspaces.DisassociateWorkspaceAgenticContextsOutput{}
+
+        mockClient.On("DisassociateWorkspaceAgenticContexts", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateWorkspaceAgenticContexts(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDisassociateWorkspaceApplication", func(t *testing.T) {
         input := &workspaces.DisassociateWorkspaceApplicationInput{}
         output := &workspaces.DisassociateWorkspaceApplicationOutput{}
@@ -736,6 +1048,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisassociateWorkspaceModels", func(t *testing.T) {
+        input := &workspaces.DisassociateWorkspaceModelsInput{}
+        output := &workspaces.DisassociateWorkspaceModelsOutput{}
+
+        mockClient.On("DisassociateWorkspaceModels", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateWorkspaceModels(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetAccountLink", func(t *testing.T) {
         input := &workspaces.GetAccountLinkInput{}
         output := &workspaces.GetAccountLinkOutput{}
@@ -743,6 +1068,45 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetAccountLink", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetAccountLink(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetAgenticAccountSetup", func(t *testing.T) {
+        input := &workspaces.GetAgenticAccountSetupInput{}
+        output := &workspaces.GetAgenticAccountSetupOutput{}
+
+        mockClient.On("GetAgenticAccountSetup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetAgenticAccountSetup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetAgenticContext", func(t *testing.T) {
+        input := &workspaces.GetAgenticContextInput{}
+        output := &workspaces.GetAgenticContextOutput{}
+
+        mockClient.On("GetAgenticContext", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetAgenticContext(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetAgenticWorkspaceConfiguration", func(t *testing.T) {
+        input := &workspaces.GetAgenticWorkspaceConfigurationInput{}
+        output := &workspaces.GetAgenticWorkspaceConfigurationOutput{}
+
+        mockClient.On("GetAgenticWorkspaceConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetAgenticWorkspaceConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -801,6 +1165,71 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListAccountModels", func(t *testing.T) {
+        input := &workspaces.ListAccountModelsInput{}
+        output := &workspaces.ListAccountModelsOutput{}
+
+        mockClient.On("ListAccountModels", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAccountModels(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListAgentEnforcedPolicies", func(t *testing.T) {
+        input := &workspaces.ListAgentEnforcedPoliciesInput{}
+        output := &workspaces.ListAgentEnforcedPoliciesOutput{}
+
+        mockClient.On("ListAgentEnforcedPolicies", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAgentEnforcedPolicies(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListAgenticConnectors", func(t *testing.T) {
+        input := &workspaces.ListAgenticConnectorsInput{}
+        output := &workspaces.ListAgenticConnectorsOutput{}
+
+        mockClient.On("ListAgenticConnectors", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAgenticConnectors(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListAgenticContexts", func(t *testing.T) {
+        input := &workspaces.ListAgenticContextsInput{}
+        output := &workspaces.ListAgenticContextsOutput{}
+
+        mockClient.On("ListAgenticContexts", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAgenticContexts(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListAgenticPersonaConfigurations", func(t *testing.T) {
+        input := &workspaces.ListAgenticPersonaConfigurationsInput{}
+        output := &workspaces.ListAgenticPersonaConfigurationsOutput{}
+
+        mockClient.On("ListAgenticPersonaConfigurations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAgenticPersonaConfigurations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListAvailableManagementCidrRanges", func(t *testing.T) {
         input := &workspaces.ListAvailableManagementCidrRangesInput{}
         output := &workspaces.ListAvailableManagementCidrRangesOutput{}
@@ -808,6 +1237,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListAvailableManagementCidrRanges", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListAvailableManagementCidrRanges(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListSupportedModels", func(t *testing.T) {
+        input := &workspaces.ListSupportedModelsInput{}
+        output := &workspaces.ListSupportedModelsOutput{}
+
+        mockClient.On("ListSupportedModels", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListSupportedModels(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListWorkspaceEnforcedPolicies", func(t *testing.T) {
+        input := &workspaces.ListWorkspaceEnforcedPoliciesInput{}
+        output := &workspaces.ListWorkspaceEnforcedPoliciesOutput{}
+
+        mockClient.On("ListWorkspaceEnforcedPolicies", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListWorkspaceEnforcedPolicies(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1048,6 +1503,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestStartAgenticAccountSetup", func(t *testing.T) {
+        input := &workspaces.StartAgenticAccountSetupInput{}
+        output := &workspaces.StartAgenticAccountSetupOutput{}
+
+        mockClient.On("StartAgenticAccountSetup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartAgenticAccountSetup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestStartWorkspaces", func(t *testing.T) {
         input := &workspaces.StartWorkspacesInput{}
         output := &workspaces.StartWorkspacesOutput{}
@@ -1133,6 +1601,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("TerminateWorkspacesPoolSession", ctx, input).Return(output, nil)
 
         result, err := mockClient.TerminateWorkspacesPoolSession(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateAgenticConnectorActivationStatus", func(t *testing.T) {
+        input := &workspaces.UpdateAgenticConnectorActivationStatusInput{}
+        output := &workspaces.UpdateAgenticConnectorActivationStatusOutput{}
+
+        mockClient.On("UpdateAgenticConnectorActivationStatus", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateAgenticConnectorActivationStatus(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

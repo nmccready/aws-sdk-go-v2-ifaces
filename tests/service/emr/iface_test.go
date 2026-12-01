@@ -411,6 +411,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetSystemTablesConfiguration", func(t *testing.T) {
+        input := &emr.GetSystemTablesConfigurationInput{}
+        output := &emr.GetSystemTablesConfigurationOutput{}
+
+        mockClient.On("GetSystemTablesConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSystemTablesConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListBootstrapActions", func(t *testing.T) {
         input := &emr.ListBootstrapActionsInput{}
         output := &emr.ListBootstrapActionsOutput{}
@@ -665,6 +678,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutManagedScalingPolicy", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutManagedScalingPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutSystemTablesConfiguration", func(t *testing.T) {
+        input := &emr.PutSystemTablesConfigurationInput{}
+        output := &emr.PutSystemTablesConfigurationOutput{}
+
+        mockClient.On("PutSystemTablesConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutSystemTablesConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

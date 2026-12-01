@@ -34,6 +34,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAssociateRepositories", func(t *testing.T) {
+        input := &ecrpublic.AssociateRepositoriesInput{}
+        output := &ecrpublic.AssociateRepositoriesOutput{}
+
+        mockClient.On("AssociateRepositories", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateRepositories(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestBatchCheckLayerAvailability", func(t *testing.T) {
         input := &ecrpublic.BatchCheckLayerAvailabilityInput{}
         output := &ecrpublic.BatchCheckLayerAvailabilityOutput{}
@@ -73,6 +86,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreatePremiumRepository", func(t *testing.T) {
+        input := &ecrpublic.CreatePremiumRepositoryInput{}
+        output := &ecrpublic.CreatePremiumRepositoryOutput{}
+
+        mockClient.On("CreatePremiumRepository", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreatePremiumRepository(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateRepository", func(t *testing.T) {
         input := &ecrpublic.CreateRepositoryInput{}
         output := &ecrpublic.CreateRepositoryOutput{}
@@ -80,6 +106,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateRepository", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateRepository(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeletePremiumRepository", func(t *testing.T) {
+        input := &ecrpublic.DeletePremiumRepositoryInput{}
+        output := &ecrpublic.DeletePremiumRepositoryOutput{}
+
+        mockClient.On("DeletePremiumRepository", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeletePremiumRepository(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeletePremiumRepositoryPolicy", func(t *testing.T) {
+        input := &ecrpublic.DeletePremiumRepositoryPolicyInput{}
+        output := &ecrpublic.DeletePremiumRepositoryPolicyOutput{}
+
+        mockClient.On("DeletePremiumRepositoryPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeletePremiumRepositoryPolicy(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -112,6 +164,58 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDescribeEntitledImageTags", func(t *testing.T) {
+        input := &ecrpublic.DescribeEntitledImageTagsInput{}
+        output := &ecrpublic.DescribeEntitledImageTagsOutput{}
+
+        mockClient.On("DescribeEntitledImageTags", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeEntitledImageTags(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeEntitledImages", func(t *testing.T) {
+        input := &ecrpublic.DescribeEntitledImagesInput{}
+        output := &ecrpublic.DescribeEntitledImagesOutput{}
+
+        mockClient.On("DescribeEntitledImages", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeEntitledImages(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeEntitledRepositories", func(t *testing.T) {
+        input := &ecrpublic.DescribeEntitledRepositoriesInput{}
+        output := &ecrpublic.DescribeEntitledRepositoriesOutput{}
+
+        mockClient.On("DescribeEntitledRepositories", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeEntitledRepositories(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeImageScanFindings", func(t *testing.T) {
+        input := &ecrpublic.DescribeImageScanFindingsInput{}
+        output := &ecrpublic.DescribeImageScanFindingsOutput{}
+
+        mockClient.On("DescribeImageScanFindings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeImageScanFindings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDescribeImageTags", func(t *testing.T) {
         input := &ecrpublic.DescribeImageTagsInput{}
         output := &ecrpublic.DescribeImageTagsOutput{}
@@ -132,6 +236,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DescribeImages", ctx, input).Return(output, nil)
 
         result, err := mockClient.DescribeImages(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribePremiumRepositories", func(t *testing.T) {
+        input := &ecrpublic.DescribePremiumRepositoriesInput{}
+        output := &ecrpublic.DescribePremiumRepositoriesOutput{}
+
+        mockClient.On("DescribePremiumRepositories", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribePremiumRepositories(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -164,6 +281,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisassociateRepositories", func(t *testing.T) {
+        input := &ecrpublic.DisassociateRepositoriesInput{}
+        output := &ecrpublic.DisassociateRepositoriesOutput{}
+
+        mockClient.On("DisassociateRepositories", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateRepositories(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetAuthorizationToken", func(t *testing.T) {
         input := &ecrpublic.GetAuthorizationTokenInput{}
         output := &ecrpublic.GetAuthorizationTokenOutput{}
@@ -171,6 +301,45 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetAuthorizationToken", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetAuthorizationToken(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetDownloadUrlForPublisherReport", func(t *testing.T) {
+        input := &ecrpublic.GetDownloadUrlForPublisherReportInput{}
+        output := &ecrpublic.GetDownloadUrlForPublisherReportOutput{}
+
+        mockClient.On("GetDownloadUrlForPublisherReport", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetDownloadUrlForPublisherReport(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetPremiumRepositoryCatalogData", func(t *testing.T) {
+        input := &ecrpublic.GetPremiumRepositoryCatalogDataInput{}
+        output := &ecrpublic.GetPremiumRepositoryCatalogDataOutput{}
+
+        mockClient.On("GetPremiumRepositoryCatalogData", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPremiumRepositoryCatalogData(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetPremiumRepositoryPolicy", func(t *testing.T) {
+        input := &ecrpublic.GetPremiumRepositoryPolicyInput{}
+        output := &ecrpublic.GetPremiumRepositoryPolicyOutput{}
+
+        mockClient.On("GetPremiumRepositoryPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPremiumRepositoryPolicy(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -229,6 +398,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListPublisherReports", func(t *testing.T) {
+        input := &ecrpublic.ListPublisherReportsInput{}
+        output := &ecrpublic.ListPublisherReportsOutput{}
+
+        mockClient.On("ListPublisherReports", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPublisherReports(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListTagsForResource", func(t *testing.T) {
         input := &ecrpublic.ListTagsForResourceInput{}
         output := &ecrpublic.ListTagsForResourceOutput{}
@@ -249,6 +431,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutImage", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutImage(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutPremiumRepositoryCatalogData", func(t *testing.T) {
+        input := &ecrpublic.PutPremiumRepositoryCatalogDataInput{}
+        output := &ecrpublic.PutPremiumRepositoryCatalogDataOutput{}
+
+        mockClient.On("PutPremiumRepositoryCatalogData", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutPremiumRepositoryCatalogData(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutPremiumRepositoryProducts", func(t *testing.T) {
+        input := &ecrpublic.PutPremiumRepositoryProductsInput{}
+        output := &ecrpublic.PutPremiumRepositoryProductsOutput{}
+
+        mockClient.On("PutPremiumRepositoryProducts", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutPremiumRepositoryProducts(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -281,6 +489,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestSetImageStatus", func(t *testing.T) {
+        input := &ecrpublic.SetImageStatusInput{}
+        output := &ecrpublic.SetImageStatusOutput{}
+
+        mockClient.On("SetImageStatus", ctx, input).Return(output, nil)
+
+        result, err := mockClient.SetImageStatus(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestSetPremiumRepositoryPolicy", func(t *testing.T) {
+        input := &ecrpublic.SetPremiumRepositoryPolicyInput{}
+        output := &ecrpublic.SetPremiumRepositoryPolicyOutput{}
+
+        mockClient.On("SetPremiumRepositoryPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.SetPremiumRepositoryPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestSetRepositoryPolicy", func(t *testing.T) {
         input := &ecrpublic.SetRepositoryPolicyInput{}
         output := &ecrpublic.SetRepositoryPolicyOutput{}
@@ -288,6 +522,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("SetRepositoryPolicy", ctx, input).Return(output, nil)
 
         result, err := mockClient.SetRepositoryPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestSetRepositoryState", func(t *testing.T) {
+        input := &ecrpublic.SetRepositoryStateInput{}
+        output := &ecrpublic.SetRepositoryStateOutput{}
+
+        mockClient.On("SetRepositoryState", ctx, input).Return(output, nil)
+
+        result, err := mockClient.SetRepositoryState(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

@@ -18,6 +18,7 @@ type IClient interface {
  CreateBackupVault(ctx context.Context, params *CreateBackupVaultInput, optFns ...func(*Options)) (*CreateBackupVaultOutput, error) 
  CreateFramework(ctx context.Context, params *CreateFrameworkInput, optFns ...func(*Options)) (*CreateFrameworkOutput, error) 
  CreateLegalHold(ctx context.Context, params *CreateLegalHoldInput, optFns ...func(*Options)) (*CreateLegalHoldOutput, error) 
+ CreateLocalBackupVault(ctx context.Context, params *CreateLocalBackupVaultInput, optFns ...func(*Options)) (*CreateLocalBackupVaultOutput, error) 
  CreateLogicallyAirGappedBackupVault(ctx context.Context, params *CreateLogicallyAirGappedBackupVaultInput, optFns ...func(*Options)) (*CreateLogicallyAirGappedBackupVaultOutput, error) 
  CreateReportPlan(ctx context.Context, params *CreateReportPlanInput, optFns ...func(*Options)) (*CreateReportPlanOutput, error) 
  CreateRestoreAccessBackupVault(ctx context.Context, params *CreateRestoreAccessBackupVaultInput, optFns ...func(*Options)) (*CreateRestoreAccessBackupVaultOutput, error) 

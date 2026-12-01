@@ -1438,6 +1438,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestModifyAccountAttributes", func(t *testing.T) {
+        input := &redshift.ModifyAccountAttributesInput{}
+        output := &redshift.ModifyAccountAttributesOutput{}
+
+        mockClient.On("ModifyAccountAttributes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ModifyAccountAttributes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestModifyAquaConfiguration", func(t *testing.T) {
         input := &redshift.ModifyAquaConfigurationInput{}
         output := &redshift.ModifyAquaConfigurationOutput{}

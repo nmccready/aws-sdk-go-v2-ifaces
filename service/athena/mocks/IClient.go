@@ -1162,6 +1162,43 @@ func (_m *IClient) GetQueryExecution(ctx context.Context, params *athena.GetQuer
 	return r0, r1
 }
 
+// GetQueryResultStream provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetQueryResultStream(ctx context.Context, params *athena.GetQueryResultStreamInput, optFns ...func(*athena.Options)) (*athena.GetQueryResultStreamOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetQueryResultStream")
+	}
+
+	var r0 *athena.GetQueryResultStreamOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *athena.GetQueryResultStreamInput, ...func(*athena.Options)) (*athena.GetQueryResultStreamOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *athena.GetQueryResultStreamInput, ...func(*athena.Options)) *athena.GetQueryResultStreamOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*athena.GetQueryResultStreamOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *athena.GetQueryResultStreamInput, ...func(*athena.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetQueryResults provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetQueryResults(ctx context.Context, params *athena.GetQueryResultsInput, optFns ...func(*athena.Options)) (*athena.GetQueryResultsOutput, error) {
 	_va := make([]interface{}, len(optFns))

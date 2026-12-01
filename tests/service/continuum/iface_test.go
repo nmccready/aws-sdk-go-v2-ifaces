@@ -112,6 +112,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreatePackageDecision", func(t *testing.T) {
+        input := &continuum.CreatePackageDecisionInput{}
+        output := &continuum.CreatePackageDecisionOutput{}
+
+        mockClient.On("CreatePackageDecision", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreatePackageDecision(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateSupplyChainPolicy", func(t *testing.T) {
+        input := &continuum.CreateSupplyChainPolicyInput{}
+        output := &continuum.CreateSupplyChainPolicyOutput{}
+
+        mockClient.On("CreateSupplyChainPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSupplyChainPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateSupplyChainPolicyException", func(t *testing.T) {
+        input := &continuum.CreateSupplyChainPolicyExceptionInput{}
+        output := &continuum.CreateSupplyChainPolicyExceptionOutput{}
+
+        mockClient.On("CreateSupplyChainPolicyException", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSupplyChainPolicyException(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteCollector", func(t *testing.T) {
         input := &continuum.DeleteCollectorInput{}
         output := &continuum.DeleteCollectorOutput{}
@@ -145,6 +184,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteIntegration", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteIntegration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteSupplyChainPolicy", func(t *testing.T) {
+        input := &continuum.DeleteSupplyChainPolicyInput{}
+        output := &continuum.DeleteSupplyChainPolicyOutput{}
+
+        mockClient.On("DeleteSupplyChainPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSupplyChainPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteSupplyChainPolicyException", func(t *testing.T) {
+        input := &continuum.DeleteSupplyChainPolicyExceptionInput{}
+        output := &continuum.DeleteSupplyChainPolicyExceptionOutput{}
+
+        mockClient.On("DeleteSupplyChainPolicyException", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSupplyChainPolicyException(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -268,6 +333,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetPackageDecision", func(t *testing.T) {
+        input := &continuum.GetPackageDecisionInput{}
+        output := &continuum.GetPackageDecisionOutput{}
+
+        mockClient.On("GetPackageDecision", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPackageDecision(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetResourcePolicy", func(t *testing.T) {
         input := &continuum.GetResourcePolicyInput{}
         output := &continuum.GetResourcePolicyOutput{}
@@ -275,6 +353,58 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetResourcePolicy", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetResourcePolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetSupplyChainManagedPolicy", func(t *testing.T) {
+        input := &continuum.GetSupplyChainManagedPolicyInput{}
+        output := &continuum.GetSupplyChainManagedPolicyOutput{}
+
+        mockClient.On("GetSupplyChainManagedPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSupplyChainManagedPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetSupplyChainPolicy", func(t *testing.T) {
+        input := &continuum.GetSupplyChainPolicyInput{}
+        output := &continuum.GetSupplyChainPolicyOutput{}
+
+        mockClient.On("GetSupplyChainPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSupplyChainPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetSupplyChainPolicyException", func(t *testing.T) {
+        input := &continuum.GetSupplyChainPolicyExceptionInput{}
+        output := &continuum.GetSupplyChainPolicyExceptionOutput{}
+
+        mockClient.On("GetSupplyChainPolicyException", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSupplyChainPolicyException(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetVulnerability", func(t *testing.T) {
+        input := &continuum.GetVulnerabilityInput{}
+        output := &continuum.GetVulnerabilityOutput{}
+
+        mockClient.On("GetVulnerability", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetVulnerability(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -372,6 +502,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListDecisionEvidence", func(t *testing.T) {
+        input := &continuum.ListDecisionEvidenceInput{}
+        output := &continuum.ListDecisionEvidenceOutput{}
+
+        mockClient.On("ListDecisionEvidence", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListDecisionEvidence(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListEnvironments", func(t *testing.T) {
         input := &continuum.ListEnvironmentsInput{}
         output := &continuum.ListEnvironmentsOutput{}
@@ -398,6 +541,58 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListPackageDecisions", func(t *testing.T) {
+        input := &continuum.ListPackageDecisionsInput{}
+        output := &continuum.ListPackageDecisionsOutput{}
+
+        mockClient.On("ListPackageDecisions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPackageDecisions(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListSupplyChainPolicies", func(t *testing.T) {
+        input := &continuum.ListSupplyChainPoliciesInput{}
+        output := &continuum.ListSupplyChainPoliciesOutput{}
+
+        mockClient.On("ListSupplyChainPolicies", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListSupplyChainPolicies(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListSupplyChainPolicyExceptions", func(t *testing.T) {
+        input := &continuum.ListSupplyChainPolicyExceptionsInput{}
+        output := &continuum.ListSupplyChainPolicyExceptionsOutput{}
+
+        mockClient.On("ListSupplyChainPolicyExceptions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListSupplyChainPolicyExceptions(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListTagsForResource", func(t *testing.T) {
+        input := &continuum.ListTagsForResourceInput{}
+        output := &continuum.ListTagsForResourceOutput{}
+
+        mockClient.On("ListTagsForResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListTagsForResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestPutResourcePolicy", func(t *testing.T) {
         input := &continuum.PutResourcePolicyInput{}
         output := &continuum.PutResourcePolicyOutput{}
@@ -418,6 +613,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("StartIntegrationAuthorization", ctx, input).Return(output, nil)
 
         result, err := mockClient.StartIntegrationAuthorization(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestTagResource", func(t *testing.T) {
+        input := &continuum.TagResourceInput{}
+        output := &continuum.TagResourceOutput{}
+
+        mockClient.On("TagResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.TagResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUntagResource", func(t *testing.T) {
+        input := &continuum.UntagResourceInput{}
+        output := &continuum.UntagResourceOutput{}
+
+        mockClient.On("UntagResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UntagResource(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -457,6 +678,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateIntegration", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateIntegration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateSupplyChainPolicy", func(t *testing.T) {
+        input := &continuum.UpdateSupplyChainPolicyInput{}
+        output := &continuum.UpdateSupplyChainPolicyOutput{}
+
+        mockClient.On("UpdateSupplyChainPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSupplyChainPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateSupplyChainPolicyException", func(t *testing.T) {
+        input := &continuum.UpdateSupplyChainPolicyExceptionInput{}
+        output := &continuum.UpdateSupplyChainPolicyExceptionOutput{}
+
+        mockClient.On("UpdateSupplyChainPolicyException", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSupplyChainPolicyException(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

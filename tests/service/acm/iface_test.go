@@ -138,6 +138,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteMemberCertificate", func(t *testing.T) {
+        input := &acm.DeleteMemberCertificateInput{}
+        output := &acm.DeleteMemberCertificateOutput{}
+
+        mockClient.On("DeleteMemberCertificate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteMemberCertificate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteMemberCertificateAuthority", func(t *testing.T) {
+        input := &acm.DeleteMemberCertificateAuthorityInput{}
+        output := &acm.DeleteMemberCertificateAuthorityOutput{}
+
+        mockClient.On("DeleteMemberCertificateAuthority", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteMemberCertificateAuthority(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDescribeAcmeAccount", func(t *testing.T) {
         input := &acm.DescribeAcmeAccountInput{}
         output := &acm.DescribeAcmeAccountOutput{}
@@ -255,6 +281,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetInventoryConfiguration", func(t *testing.T) {
+        input := &acm.GetInventoryConfigurationInput{}
+        output := &acm.GetInventoryConfigurationOutput{}
+
+        mockClient.On("GetInventoryConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetInventoryConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetInventoryInsights", func(t *testing.T) {
+        input := &acm.GetInventoryInsightsInput{}
+        output := &acm.GetInventoryInsightsOutput{}
+
+        mockClient.On("GetInventoryInsights", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetInventoryInsights(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestImportCertificate", func(t *testing.T) {
         input := &acm.ImportCertificateInput{}
         output := &acm.ImportCertificateOutput{}
@@ -346,6 +398,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListInventoryFindings", func(t *testing.T) {
+        input := &acm.ListInventoryFindingsInput{}
+        output := &acm.ListInventoryFindingsOutput{}
+
+        mockClient.On("ListInventoryFindings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListInventoryFindings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListInventoryRelatedResources", func(t *testing.T) {
+        input := &acm.ListInventoryRelatedResourcesInput{}
+        output := &acm.ListInventoryRelatedResourcesOutput{}
+
+        mockClient.On("ListInventoryRelatedResources", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListInventoryRelatedResources(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListInventoryUsages", func(t *testing.T) {
+        input := &acm.ListInventoryUsagesInput{}
+        output := &acm.ListInventoryUsagesOutput{}
+
+        mockClient.On("ListInventoryUsages", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListInventoryUsages(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListTagsForCertificate", func(t *testing.T) {
         input := &acm.ListTagsForCertificateInput{}
         output := &acm.ListTagsForCertificateOutput{}
@@ -385,6 +476,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestPutInventoryConfiguration", func(t *testing.T) {
+        input := &acm.PutInventoryConfigurationInput{}
+        output := &acm.PutInventoryConfigurationOutput{}
+
+        mockClient.On("PutInventoryConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutInventoryConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestRemoveTagsFromCertificate", func(t *testing.T) {
         input := &acm.RemoveTagsFromCertificateInput{}
         output := &acm.RemoveTagsFromCertificateOutput{}
@@ -411,6 +515,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestRenewMemberCertificate", func(t *testing.T) {
+        input := &acm.RenewMemberCertificateInput{}
+        output := &acm.RenewMemberCertificateOutput{}
+
+        mockClient.On("RenewMemberCertificate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RenewMemberCertificate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestRequestCertificate", func(t *testing.T) {
         input := &acm.RequestCertificateInput{}
         output := &acm.RequestCertificateOutput{}
@@ -431,6 +548,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ResendValidationEmail", ctx, input).Return(output, nil)
 
         result, err := mockClient.ResendValidationEmail(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestRestoreMemberCertificateAuthority", func(t *testing.T) {
+        input := &acm.RestoreMemberCertificateAuthorityInput{}
+        output := &acm.RestoreMemberCertificateAuthorityOutput{}
+
+        mockClient.On("RestoreMemberCertificateAuthority", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RestoreMemberCertificateAuthority(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -476,6 +606,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestRevokeMemberCertificate", func(t *testing.T) {
+        input := &acm.RevokeMemberCertificateInput{}
+        output := &acm.RevokeMemberCertificateOutput{}
+
+        mockClient.On("RevokeMemberCertificate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RevokeMemberCertificate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestRevokeMemberIssuedCertificate", func(t *testing.T) {
+        input := &acm.RevokeMemberIssuedCertificateInput{}
+        output := &acm.RevokeMemberIssuedCertificateOutput{}
+
+        mockClient.On("RevokeMemberIssuedCertificate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RevokeMemberIssuedCertificate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestSearchCertificates", func(t *testing.T) {
         input := &acm.SearchCertificatesInput{}
         output := &acm.SearchCertificatesOutput{}
@@ -483,6 +639,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("SearchCertificates", ctx, input).Return(output, nil)
 
         result, err := mockClient.SearchCertificates(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestSearchInventory", func(t *testing.T) {
+        input := &acm.SearchInventoryInput{}
+        output := &acm.SearchInventoryOutput{}
+
+        mockClient.On("SearchInventory", ctx, input).Return(output, nil)
+
+        result, err := mockClient.SearchInventory(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -548,6 +717,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateCertificateOptions", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateCertificateOptions(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateMemberCertificateAuthority", func(t *testing.T) {
+        input := &acm.UpdateMemberCertificateAuthorityInput{}
+        output := &acm.UpdateMemberCertificateAuthorityOutput{}
+
+        mockClient.On("UpdateMemberCertificateAuthority", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateMemberCertificateAuthority(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateMemberCertificateOptions", func(t *testing.T) {
+        input := &acm.UpdateMemberCertificateOptionsInput{}
+        output := &acm.UpdateMemberCertificateOptionsOutput{}
+
+        mockClient.On("UpdateMemberCertificateOptions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateMemberCertificateOptions(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

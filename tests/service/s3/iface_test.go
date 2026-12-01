@@ -463,6 +463,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetBucketDefaultStorageClass", func(t *testing.T) {
+        input := &s3.GetBucketDefaultStorageClassInput{}
+        output := &s3.GetBucketDefaultStorageClassOutput{}
+
+        mockClient.On("GetBucketDefaultStorageClass", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBucketDefaultStorageClass(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetBucketEncryption", func(t *testing.T) {
         input := &s3.GetBucketEncryptionInput{}
         output := &s3.GetBucketEncryptionOutput{}
@@ -814,6 +827,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetPart", func(t *testing.T) {
+        input := &s3.GetPartInput{}
+        output := &s3.GetPartOutput{}
+
+        mockClient.On("GetPart", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPart(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetPublicAccessBlock", func(t *testing.T) {
         input := &s3.GetPublicAccessBlockInput{}
         output := &s3.GetPublicAccessBlockOutput{}
@@ -1068,6 +1094,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutBucketCors", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutBucketCors(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutBucketDefaultStorageClass", func(t *testing.T) {
+        input := &s3.PutBucketDefaultStorageClassInput{}
+        output := &s3.PutBucketDefaultStorageClassOutput{}
+
+        mockClient.On("PutBucketDefaultStorageClass", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutBucketDefaultStorageClass(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

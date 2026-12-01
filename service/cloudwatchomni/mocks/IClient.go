@@ -15,6 +15,80 @@ type IClient struct {
 	mock.Mock
 }
 
+// BatchGetOmniSloReport provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetOmniSloReport(ctx context.Context, params *cloudwatchomni.BatchGetOmniSloReportInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.BatchGetOmniSloReportOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetOmniSloReport")
+	}
+
+	var r0 *cloudwatchomni.BatchGetOmniSloReportOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.BatchGetOmniSloReportInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.BatchGetOmniSloReportOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.BatchGetOmniSloReportInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.BatchGetOmniSloReportOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.BatchGetOmniSloReportOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.BatchGetOmniSloReportInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CompleteExperimentRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CompleteExperimentRun(ctx context.Context, params *cloudwatchomni.CompleteExperimentRunInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CompleteExperimentRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CompleteExperimentRun")
+	}
+
+	var r0 *cloudwatchomni.CompleteExperimentRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CompleteExperimentRunInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CompleteExperimentRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CompleteExperimentRunInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.CompleteExperimentRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.CompleteExperimentRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.CompleteExperimentRunInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateAccessGrant provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateAccessGrant(ctx context.Context, params *cloudwatchomni.CreateAccessGrantInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateAccessGrantOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -237,6 +311,43 @@ func (_m *IClient) CreateDomainForOrganization(ctx context.Context, params *clou
 	return r0, r1
 }
 
+// CreateExperiment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateExperiment(ctx context.Context, params *cloudwatchomni.CreateExperimentInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateExperimentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateExperiment")
+	}
+
+	var r0 *cloudwatchomni.CreateExperimentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateExperimentInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateExperimentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateExperimentInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.CreateExperimentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.CreateExperimentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.CreateExperimentInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateIntegration provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateIntegration(ctx context.Context, params *cloudwatchomni.CreateIntegrationInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateIntegrationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -266,6 +377,43 @@ func (_m *IClient) CreateIntegration(ctx context.Context, params *cloudwatchomni
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.CreateIntegrationInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateLookup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateLookup(ctx context.Context, params *cloudwatchomni.CreateLookupInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateLookupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateLookup")
+	}
+
+	var r0 *cloudwatchomni.CreateLookupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateLookupInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateLookupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateLookupInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.CreateLookupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.CreateLookupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.CreateLookupInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -311,6 +459,43 @@ func (_m *IClient) CreateOmniDashboard(ctx context.Context, params *cloudwatchom
 	return r0, r1
 }
 
+// CreateOmniSlo provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateOmniSlo(ctx context.Context, params *cloudwatchomni.CreateOmniSloInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateOmniSloOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateOmniSlo")
+	}
+
+	var r0 *cloudwatchomni.CreateOmniSloOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateOmniSloInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateOmniSloOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateOmniSloInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.CreateOmniSloOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.CreateOmniSloOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.CreateOmniSloInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateOneTimeDeepLinkCode provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateOneTimeDeepLinkCode(ctx context.Context, params *cloudwatchomni.CreateOneTimeDeepLinkCodeInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateOneTimeDeepLinkCodeOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -340,6 +525,43 @@ func (_m *IClient) CreateOneTimeDeepLinkCode(ctx context.Context, params *cloudw
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.CreateOneTimeDeepLinkCodeInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateProvisioningRolesForOrganization provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateProvisioningRolesForOrganization(ctx context.Context, params *cloudwatchomni.CreateProvisioningRolesForOrganizationInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateProvisioningRolesForOrganizationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateProvisioningRolesForOrganization")
+	}
+
+	var r0 *cloudwatchomni.CreateProvisioningRolesForOrganizationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateProvisioningRolesForOrganizationInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.CreateProvisioningRolesForOrganizationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.CreateProvisioningRolesForOrganizationInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.CreateProvisioningRolesForOrganizationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.CreateProvisioningRolesForOrganizationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.CreateProvisioningRolesForOrganizationInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -644,6 +866,80 @@ func (_m *IClient) DeleteDomainForOrganization(ctx context.Context, params *clou
 	return r0, r1
 }
 
+// DeleteExperiment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteExperiment(ctx context.Context, params *cloudwatchomni.DeleteExperimentInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteExperimentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteExperiment")
+	}
+
+	var r0 *cloudwatchomni.DeleteExperimentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteExperimentInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteExperimentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteExperimentInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.DeleteExperimentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.DeleteExperimentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.DeleteExperimentInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteExperimentRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteExperimentRun(ctx context.Context, params *cloudwatchomni.DeleteExperimentRunInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteExperimentRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteExperimentRun")
+	}
+
+	var r0 *cloudwatchomni.DeleteExperimentRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteExperimentRunInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteExperimentRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteExperimentRunInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.DeleteExperimentRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.DeleteExperimentRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.DeleteExperimentRunInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteIntegration provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteIntegration(ctx context.Context, params *cloudwatchomni.DeleteIntegrationInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteIntegrationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -681,6 +977,43 @@ func (_m *IClient) DeleteIntegration(ctx context.Context, params *cloudwatchomni
 	return r0, r1
 }
 
+// DeleteLookup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteLookup(ctx context.Context, params *cloudwatchomni.DeleteLookupInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteLookupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteLookup")
+	}
+
+	var r0 *cloudwatchomni.DeleteLookupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteLookupInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteLookupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteLookupInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.DeleteLookupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.DeleteLookupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.DeleteLookupInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteOmniDashboard provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteOmniDashboard(ctx context.Context, params *cloudwatchomni.DeleteOmniDashboardInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteOmniDashboardOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -710,6 +1043,43 @@ func (_m *IClient) DeleteOmniDashboard(ctx context.Context, params *cloudwatchom
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.DeleteOmniDashboardInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteOmniSlo provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteOmniSlo(ctx context.Context, params *cloudwatchomni.DeleteOmniSloInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteOmniSloOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteOmniSlo")
+	}
+
+	var r0 *cloudwatchomni.DeleteOmniSloOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteOmniSloInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.DeleteOmniSloOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.DeleteOmniSloInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.DeleteOmniSloOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.DeleteOmniSloOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.DeleteOmniSloInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1051,6 +1421,80 @@ func (_m *IClient) GetDomainForOrganization(ctx context.Context, params *cloudwa
 	return r0, r1
 }
 
+// GetExperiment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetExperiment(ctx context.Context, params *cloudwatchomni.GetExperimentInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetExperimentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetExperiment")
+	}
+
+	var r0 *cloudwatchomni.GetExperimentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetExperimentInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetExperimentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetExperimentInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.GetExperimentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.GetExperimentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.GetExperimentInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetExperimentRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetExperimentRun(ctx context.Context, params *cloudwatchomni.GetExperimentRunInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetExperimentRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetExperimentRun")
+	}
+
+	var r0 *cloudwatchomni.GetExperimentRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetExperimentRunInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetExperimentRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetExperimentRunInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.GetExperimentRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.GetExperimentRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.GetExperimentRunInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetIntegration provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetIntegration(ctx context.Context, params *cloudwatchomni.GetIntegrationInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetIntegrationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1125,6 +1569,80 @@ func (_m *IClient) GetIntelligenceConfiguration(ctx context.Context, params *clo
 	return r0, r1
 }
 
+// GetLookup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetLookup(ctx context.Context, params *cloudwatchomni.GetLookupInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetLookupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetLookup")
+	}
+
+	var r0 *cloudwatchomni.GetLookupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetLookupInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetLookupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetLookupInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.GetLookupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.GetLookupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.GetLookupInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetLookupData provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetLookupData(ctx context.Context, params *cloudwatchomni.GetLookupDataInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetLookupDataOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetLookupData")
+	}
+
+	var r0 *cloudwatchomni.GetLookupDataOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetLookupDataInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetLookupDataOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetLookupDataInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.GetLookupDataOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.GetLookupDataOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.GetLookupDataInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetOmniDashboard provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetOmniDashboard(ctx context.Context, params *cloudwatchomni.GetOmniDashboardInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetOmniDashboardOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1154,6 +1672,43 @@ func (_m *IClient) GetOmniDashboard(ctx context.Context, params *cloudwatchomni.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.GetOmniDashboardInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetOmniSlo provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetOmniSlo(ctx context.Context, params *cloudwatchomni.GetOmniSloInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetOmniSloOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetOmniSlo")
+	}
+
+	var r0 *cloudwatchomni.GetOmniSloOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetOmniSloInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.GetOmniSloOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.GetOmniSloInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.GetOmniSloOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.GetOmniSloOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.GetOmniSloInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1458,6 +2013,43 @@ func (_m *IClient) ListAlerts(ctx context.Context, params *cloudwatchomni.ListAl
 	return r0, r1
 }
 
+// ListAnomalies provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAnomalies(ctx context.Context, params *cloudwatchomni.ListAnomaliesInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListAnomaliesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAnomalies")
+	}
+
+	var r0 *cloudwatchomni.ListAnomaliesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListAnomaliesInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListAnomaliesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListAnomaliesInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.ListAnomaliesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.ListAnomaliesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.ListAnomaliesInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListDomainAccessGrantsForOrganization provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListDomainAccessGrantsForOrganization(ctx context.Context, params *cloudwatchomni.ListDomainAccessGrantsForOrganizationInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListDomainAccessGrantsForOrganizationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1532,6 +2124,80 @@ func (_m *IClient) ListDomains(ctx context.Context, params *cloudwatchomni.ListD
 	return r0, r1
 }
 
+// ListExperimentRuns provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListExperimentRuns(ctx context.Context, params *cloudwatchomni.ListExperimentRunsInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListExperimentRunsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListExperimentRuns")
+	}
+
+	var r0 *cloudwatchomni.ListExperimentRunsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListExperimentRunsInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListExperimentRunsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListExperimentRunsInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.ListExperimentRunsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.ListExperimentRunsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.ListExperimentRunsInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListExperiments provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListExperiments(ctx context.Context, params *cloudwatchomni.ListExperimentsInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListExperimentsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListExperiments")
+	}
+
+	var r0 *cloudwatchomni.ListExperimentsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListExperimentsInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListExperimentsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListExperimentsInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.ListExperimentsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.ListExperimentsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.ListExperimentsInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListIntegrations provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListIntegrations(ctx context.Context, params *cloudwatchomni.ListIntegrationsInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListIntegrationsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1569,6 +2235,80 @@ func (_m *IClient) ListIntegrations(ctx context.Context, params *cloudwatchomni.
 	return r0, r1
 }
 
+// ListLookups provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListLookups(ctx context.Context, params *cloudwatchomni.ListLookupsInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListLookupsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListLookups")
+	}
+
+	var r0 *cloudwatchomni.ListLookupsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListLookupsInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListLookupsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListLookupsInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.ListLookupsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.ListLookupsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.ListLookupsInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListObservations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListObservations(ctx context.Context, params *cloudwatchomni.ListObservationsInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListObservationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListObservations")
+	}
+
+	var r0 *cloudwatchomni.ListObservationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListObservationsInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListObservationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListObservationsInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.ListObservationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.ListObservationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.ListObservationsInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListOmniDashboards provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListOmniDashboards(ctx context.Context, params *cloudwatchomni.ListOmniDashboardsInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListOmniDashboardsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1598,6 +2338,43 @@ func (_m *IClient) ListOmniDashboards(ctx context.Context, params *cloudwatchomn
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.ListOmniDashboardsInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListOmniSlos provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListOmniSlos(ctx context.Context, params *cloudwatchomni.ListOmniSlosInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListOmniSlosOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListOmniSlos")
+	}
+
+	var r0 *cloudwatchomni.ListOmniSlosOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListOmniSlosInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.ListOmniSlosOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.ListOmniSlosInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.ListOmniSlosOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.ListOmniSlosOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.ListOmniSlosInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1809,6 +2586,43 @@ func (_m *IClient) Options() cloudwatchomni.Options {
 	return r0
 }
 
+// PutExperimentRunResults provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutExperimentRunResults(ctx context.Context, params *cloudwatchomni.PutExperimentRunResultsInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.PutExperimentRunResultsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutExperimentRunResults")
+	}
+
+	var r0 *cloudwatchomni.PutExperimentRunResultsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.PutExperimentRunResultsInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.PutExperimentRunResultsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.PutExperimentRunResultsInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.PutExperimentRunResultsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.PutExperimentRunResultsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.PutExperimentRunResultsInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // PutIntelligenceConfiguration provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) PutIntelligenceConfiguration(ctx context.Context, params *cloudwatchomni.PutIntelligenceConfigurationInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.PutIntelligenceConfigurationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1875,6 +2689,43 @@ func (_m *IClient) SearchPrincipals(ctx context.Context, params *cloudwatchomni.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.SearchPrincipalsInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartExperimentRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartExperimentRun(ctx context.Context, params *cloudwatchomni.StartExperimentRunInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.StartExperimentRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartExperimentRun")
+	}
+
+	var r0 *cloudwatchomni.StartExperimentRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.StartExperimentRunInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.StartExperimentRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.StartExperimentRunInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.StartExperimentRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.StartExperimentRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.StartExperimentRunInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1957,6 +2808,43 @@ func (_m *IClient) StartTelemetryQuerySession(ctx context.Context, params *cloud
 	return r0, r1
 }
 
+// StopExperimentRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StopExperimentRun(ctx context.Context, params *cloudwatchomni.StopExperimentRunInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.StopExperimentRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StopExperimentRun")
+	}
+
+	var r0 *cloudwatchomni.StopExperimentRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.StopExperimentRunInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.StopExperimentRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.StopExperimentRunInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.StopExperimentRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.StopExperimentRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.StopExperimentRunInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // StopTelemetryQuery provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) StopTelemetryQuery(ctx context.Context, params *cloudwatchomni.StopTelemetryQueryInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.StopTelemetryQueryOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2023,6 +2911,43 @@ func (_m *IClient) StopTelemetryQuerySession(ctx context.Context, params *cloudw
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.StopTelemetryQuerySessionInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// SubmitFeedback provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) SubmitFeedback(ctx context.Context, params *cloudwatchomni.SubmitFeedbackInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.SubmitFeedbackOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for SubmitFeedback")
+	}
+
+	var r0 *cloudwatchomni.SubmitFeedbackOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.SubmitFeedbackInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.SubmitFeedbackOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.SubmitFeedbackInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.SubmitFeedbackOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.SubmitFeedbackOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.SubmitFeedbackInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2179,6 +3104,43 @@ func (_m *IClient) UpdateDomainForOrganization(ctx context.Context, params *clou
 	return r0, r1
 }
 
+// UpdateExperiment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateExperiment(ctx context.Context, params *cloudwatchomni.UpdateExperimentInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateExperimentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateExperiment")
+	}
+
+	var r0 *cloudwatchomni.UpdateExperimentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.UpdateExperimentInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateExperimentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.UpdateExperimentInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.UpdateExperimentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.UpdateExperimentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.UpdateExperimentInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateIntegration provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateIntegration(ctx context.Context, params *cloudwatchomni.UpdateIntegrationInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateIntegrationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2216,6 +3178,43 @@ func (_m *IClient) UpdateIntegration(ctx context.Context, params *cloudwatchomni
 	return r0, r1
 }
 
+// UpdateLookup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateLookup(ctx context.Context, params *cloudwatchomni.UpdateLookupInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateLookupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateLookup")
+	}
+
+	var r0 *cloudwatchomni.UpdateLookupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.UpdateLookupInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateLookupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.UpdateLookupInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.UpdateLookupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.UpdateLookupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.UpdateLookupInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateOmniDashboard provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateOmniDashboard(ctx context.Context, params *cloudwatchomni.UpdateOmniDashboardInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateOmniDashboardOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2245,6 +3244,43 @@ func (_m *IClient) UpdateOmniDashboard(ctx context.Context, params *cloudwatchom
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.UpdateOmniDashboardInput, ...func(*cloudwatchomni.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateOmniSlo provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateOmniSlo(ctx context.Context, params *cloudwatchomni.UpdateOmniSloInput, optFns ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateOmniSloOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateOmniSlo")
+	}
+
+	var r0 *cloudwatchomni.UpdateOmniSloOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.UpdateOmniSloInput, ...func(*cloudwatchomni.Options)) (*cloudwatchomni.UpdateOmniSloOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudwatchomni.UpdateOmniSloInput, ...func(*cloudwatchomni.Options)) *cloudwatchomni.UpdateOmniSloOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudwatchomni.UpdateOmniSloOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudwatchomni.UpdateOmniSloInput, ...func(*cloudwatchomni.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

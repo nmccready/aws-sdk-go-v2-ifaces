@@ -47,6 +47,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAddCandidate", func(t *testing.T) {
+        input := &sagemaker.AddCandidateInput{}
+        output := &sagemaker.AddCandidateOutput{}
+
+        mockClient.On("AddCandidate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AddCandidate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAddInferenceGateway", func(t *testing.T) {
         input := &sagemaker.AddInferenceGatewayInput{}
         output := &sagemaker.AddInferenceGatewayOutput{}
@@ -723,6 +736,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateLeaderboard", func(t *testing.T) {
+        input := &sagemaker.CreateLeaderboardInput{}
+        output := &sagemaker.CreateLeaderboardOutput{}
+
+        mockClient.On("CreateLeaderboard", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateLeaderboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateMlflowApp", func(t *testing.T) {
         input := &sagemaker.CreateMlflowAppInput{}
         output := &sagemaker.CreateMlflowAppOutput{}
@@ -808,6 +834,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateModelExplainabilityJobDefinition", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateModelExplainabilityJobDefinition(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateModelMonitorConfig", func(t *testing.T) {
+        input := &sagemaker.CreateModelMonitorConfigInput{}
+        output := &sagemaker.CreateModelMonitorConfigOutput{}
+
+        mockClient.On("CreateModelMonitorConfig", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateModelMonitorConfig(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1282,6 +1321,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteCandidate", func(t *testing.T) {
+        input := &sagemaker.DeleteCandidateInput{}
+        output := &sagemaker.DeleteCandidateOutput{}
+
+        mockClient.On("DeleteCandidate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteCandidate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteCluster", func(t *testing.T) {
         input := &sagemaker.DeleteClusterInput{}
         output := &sagemaker.DeleteClusterOutput{}
@@ -1672,6 +1724,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteLeaderboard", func(t *testing.T) {
+        input := &sagemaker.DeleteLeaderboardInput{}
+        output := &sagemaker.DeleteLeaderboardOutput{}
+
+        mockClient.On("DeleteLeaderboard", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteLeaderboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteMlflowApp", func(t *testing.T) {
         input := &sagemaker.DeleteMlflowAppInput{}
         output := &sagemaker.DeleteMlflowAppOutput{}
@@ -1744,6 +1809,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteModelExplainabilityJobDefinition", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteModelExplainabilityJobDefinition(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteModelMonitorConfig", func(t *testing.T) {
+        input := &sagemaker.DeleteModelMonitorConfigInput{}
+        output := &sagemaker.DeleteModelMonitorConfigOutput{}
+
+        mockClient.On("DeleteModelMonitorConfig", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteModelMonitorConfig(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -3193,6 +3271,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetCandidate", func(t *testing.T) {
+        input := &sagemaker.GetCandidateInput{}
+        output := &sagemaker.GetCandidateOutput{}
+
+        mockClient.On("GetCandidate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetCandidate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetCapacityReservationUsage", func(t *testing.T) {
         input := &sagemaker.GetCapacityReservationUsageInput{}
         output := &sagemaker.GetCapacityReservationUsageOutput{}
@@ -3232,6 +3323,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetLeaderboard", func(t *testing.T) {
+        input := &sagemaker.GetLeaderboardInput{}
+        output := &sagemaker.GetLeaderboardOutput{}
+
+        mockClient.On("GetLeaderboard", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetLeaderboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetLineageGroupPolicy", func(t *testing.T) {
         input := &sagemaker.GetLineageGroupPolicyInput{}
         output := &sagemaker.GetLineageGroupPolicyOutput{}
@@ -3239,6 +3343,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetLineageGroupPolicy", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetLineageGroupPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetModelMonitorConfig", func(t *testing.T) {
+        input := &sagemaker.GetModelMonitorConfigInput{}
+        output := &sagemaker.GetModelMonitorConfigOutput{}
+
+        mockClient.On("GetModelMonitorConfig", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetModelMonitorConfig(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetModelMonitorExecution", func(t *testing.T) {
+        input := &sagemaker.GetModelMonitorExecutionInput{}
+        output := &sagemaker.GetModelMonitorExecutionOutput{}
+
+        mockClient.On("GetModelMonitorExecution", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetModelMonitorExecution(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -3447,6 +3577,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListAutoMLJobs", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListAutoMLJobs(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListCandidates", func(t *testing.T) {
+        input := &sagemaker.ListCandidatesInput{}
+        output := &sagemaker.ListCandidatesOutput{}
+
+        mockClient.On("ListCandidates", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListCandidates(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -3999,6 +4142,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListLeaderboards", func(t *testing.T) {
+        input := &sagemaker.ListLeaderboardsInput{}
+        output := &sagemaker.ListLeaderboardsOutput{}
+
+        mockClient.On("ListLeaderboards", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListLeaderboards(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListLineageGroups", func(t *testing.T) {
         input := &sagemaker.ListLineageGroupsInput{}
         output := &sagemaker.ListLineageGroupsOutput{}
@@ -4110,6 +4266,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListModelMetadata", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListModelMetadata(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListModelMonitorConfigs", func(t *testing.T) {
+        input := &sagemaker.ListModelMonitorConfigsInput{}
+        output := &sagemaker.ListModelMonitorConfigsOutput{}
+
+        mockClient.On("ListModelMonitorConfigs", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListModelMonitorConfigs(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListModelMonitorExecutions", func(t *testing.T) {
+        input := &sagemaker.ListModelMonitorExecutionsInput{}
+        output := &sagemaker.ListModelMonitorExecutionsOutput{}
+
+        mockClient.On("ListModelMonitorExecutions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListModelMonitorExecutions(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -5501,6 +5683,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateModelCard", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateModelCard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateModelMonitorConfig", func(t *testing.T) {
+        input := &sagemaker.UpdateModelMonitorConfigInput{}
+        output := &sagemaker.UpdateModelMonitorConfigOutput{}
+
+        mockClient.On("UpdateModelMonitorConfig", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateModelMonitorConfig(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

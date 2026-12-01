@@ -570,6 +570,80 @@ func (_m *IClient) DescribeBudgetPerformanceHistory(ctx context.Context, params 
 	return r0, r1
 }
 
+// DescribeBudgetSpend provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeBudgetSpend(ctx context.Context, params *budgets.DescribeBudgetSpendInput, optFns ...func(*budgets.Options)) (*budgets.DescribeBudgetSpendOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeBudgetSpend")
+	}
+
+	var r0 *budgets.DescribeBudgetSpendOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *budgets.DescribeBudgetSpendInput, ...func(*budgets.Options)) (*budgets.DescribeBudgetSpendOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *budgets.DescribeBudgetSpendInput, ...func(*budgets.Options)) *budgets.DescribeBudgetSpendOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*budgets.DescribeBudgetSpendOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *budgets.DescribeBudgetSpendInput, ...func(*budgets.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeBudgetSpendForPrincipal provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeBudgetSpendForPrincipal(ctx context.Context, params *budgets.DescribeBudgetSpendForPrincipalInput, optFns ...func(*budgets.Options)) (*budgets.DescribeBudgetSpendForPrincipalOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeBudgetSpendForPrincipal")
+	}
+
+	var r0 *budgets.DescribeBudgetSpendForPrincipalOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *budgets.DescribeBudgetSpendForPrincipalInput, ...func(*budgets.Options)) (*budgets.DescribeBudgetSpendForPrincipalOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *budgets.DescribeBudgetSpendForPrincipalInput, ...func(*budgets.Options)) *budgets.DescribeBudgetSpendForPrincipalOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*budgets.DescribeBudgetSpendForPrincipalOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *budgets.DescribeBudgetSpendForPrincipalInput, ...func(*budgets.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DescribeBudgets provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DescribeBudgets(ctx context.Context, params *budgets.DescribeBudgetsInput, optFns ...func(*budgets.Options)) (*budgets.DescribeBudgetsOutput, error) {
 	_va := make([]interface{}, len(optFns))

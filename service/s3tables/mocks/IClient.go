@@ -199,6 +199,43 @@ func (_m *IClient) DeleteNamespace(ctx context.Context, params *s3tables.DeleteN
 	return r0, r1
 }
 
+// DeleteStorageLensConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteStorageLensConfiguration(ctx context.Context, params *s3tables.DeleteStorageLensConfigurationInput, optFns ...func(*s3tables.Options)) (*s3tables.DeleteStorageLensConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteStorageLensConfiguration")
+	}
+
+	var r0 *s3tables.DeleteStorageLensConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.DeleteStorageLensConfigurationInput, ...func(*s3tables.Options)) (*s3tables.DeleteStorageLensConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.DeleteStorageLensConfigurationInput, ...func(*s3tables.Options)) *s3tables.DeleteStorageLensConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3tables.DeleteStorageLensConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3tables.DeleteStorageLensConfigurationInput, ...func(*s3tables.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteTable provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteTable(ctx context.Context, params *s3tables.DeleteTableInput, optFns ...func(*s3tables.Options)) (*s3tables.DeleteTableOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -532,6 +569,43 @@ func (_m *IClient) DisassociateTableReplication(ctx context.Context, params *s3t
 	return r0, r1
 }
 
+// GetChannel provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetChannel(ctx context.Context, params *s3tables.GetChannelInput, optFns ...func(*s3tables.Options)) (*s3tables.GetChannelOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetChannel")
+	}
+
+	var r0 *s3tables.GetChannelOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.GetChannelInput, ...func(*s3tables.Options)) (*s3tables.GetChannelOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.GetChannelInput, ...func(*s3tables.Options)) *s3tables.GetChannelOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3tables.GetChannelOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3tables.GetChannelInput, ...func(*s3tables.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetNamespace provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetNamespace(ctx context.Context, params *s3tables.GetNamespaceInput, optFns ...func(*s3tables.Options)) (*s3tables.GetNamespaceOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -561,6 +635,43 @@ func (_m *IClient) GetNamespace(ctx context.Context, params *s3tables.GetNamespa
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *s3tables.GetNamespaceInput, ...func(*s3tables.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetStorageLensConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetStorageLensConfiguration(ctx context.Context, params *s3tables.GetStorageLensConfigurationInput, optFns ...func(*s3tables.Options)) (*s3tables.GetStorageLensConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetStorageLensConfiguration")
+	}
+
+	var r0 *s3tables.GetStorageLensConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.GetStorageLensConfigurationInput, ...func(*s3tables.Options)) (*s3tables.GetStorageLensConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.GetStorageLensConfigurationInput, ...func(*s3tables.Options)) *s3tables.GetStorageLensConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3tables.GetStorageLensConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3tables.GetStorageLensConfigurationInput, ...func(*s3tables.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1346,6 +1457,43 @@ func (_m *IClient) ListNamespaces(ctx context.Context, params *s3tables.ListName
 	return r0, r1
 }
 
+// ListStorageLensConfigurations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListStorageLensConfigurations(ctx context.Context, params *s3tables.ListStorageLensConfigurationsInput, optFns ...func(*s3tables.Options)) (*s3tables.ListStorageLensConfigurationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListStorageLensConfigurations")
+	}
+
+	var r0 *s3tables.ListStorageLensConfigurationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.ListStorageLensConfigurationsInput, ...func(*s3tables.Options)) (*s3tables.ListStorageLensConfigurationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.ListStorageLensConfigurationsInput, ...func(*s3tables.Options)) *s3tables.ListStorageLensConfigurationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3tables.ListStorageLensConfigurationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3tables.ListStorageLensConfigurationsInput, ...func(*s3tables.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListTableBuckets provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListTableBuckets(ctx context.Context, params *s3tables.ListTableBucketsInput, optFns ...func(*s3tables.Options)) (*s3tables.ListTableBucketsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1510,6 +1658,80 @@ func (_m *IClient) Options() s3tables.Options {
 	}
 
 	return r0
+}
+
+// PutRows provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutRows(ctx context.Context, params *s3tables.PutRowsInput, optFns ...func(*s3tables.Options)) (*s3tables.PutRowsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutRows")
+	}
+
+	var r0 *s3tables.PutRowsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.PutRowsInput, ...func(*s3tables.Options)) (*s3tables.PutRowsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.PutRowsInput, ...func(*s3tables.Options)) *s3tables.PutRowsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3tables.PutRowsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3tables.PutRowsInput, ...func(*s3tables.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutStorageLensConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutStorageLensConfiguration(ctx context.Context, params *s3tables.PutStorageLensConfigurationInput, optFns ...func(*s3tables.Options)) (*s3tables.PutStorageLensConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutStorageLensConfiguration")
+	}
+
+	var r0 *s3tables.PutStorageLensConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.PutStorageLensConfigurationInput, ...func(*s3tables.Options)) (*s3tables.PutStorageLensConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3tables.PutStorageLensConfigurationInput, ...func(*s3tables.Options)) *s3tables.PutStorageLensConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3tables.PutStorageLensConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3tables.PutStorageLensConfigurationInput, ...func(*s3tables.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
 }
 
 // PutTableBucketEncryption provides a mock function with given fields: ctx, params, optFns

@@ -311,6 +311,43 @@ func (_m *IClient) CreateLegalHold(ctx context.Context, params *backup.CreateLeg
 	return r0, r1
 }
 
+// CreateLocalBackupVault provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateLocalBackupVault(ctx context.Context, params *backup.CreateLocalBackupVaultInput, optFns ...func(*backup.Options)) (*backup.CreateLocalBackupVaultOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateLocalBackupVault")
+	}
+
+	var r0 *backup.CreateLocalBackupVaultOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *backup.CreateLocalBackupVaultInput, ...func(*backup.Options)) (*backup.CreateLocalBackupVaultOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *backup.CreateLocalBackupVaultInput, ...func(*backup.Options)) *backup.CreateLocalBackupVaultOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*backup.CreateLocalBackupVaultOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *backup.CreateLocalBackupVaultInput, ...func(*backup.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateLogicallyAirGappedBackupVault provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateLogicallyAirGappedBackupVault(ctx context.Context, params *backup.CreateLogicallyAirGappedBackupVaultInput, optFns ...func(*backup.Options)) (*backup.CreateLogicallyAirGappedBackupVaultOutput, error) {
 	_va := make([]interface{}, len(optFns))

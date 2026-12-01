@@ -99,6 +99,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteStorageLensConfiguration", func(t *testing.T) {
+        input := &s3tables.DeleteStorageLensConfigurationInput{}
+        output := &s3tables.DeleteStorageLensConfigurationOutput{}
+
+        mockClient.On("DeleteStorageLensConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteStorageLensConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteTable", func(t *testing.T) {
         input := &s3tables.DeleteTableInput{}
         output := &s3tables.DeleteTableOutput{}
@@ -216,6 +229,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetChannel", func(t *testing.T) {
+        input := &s3tables.GetChannelInput{}
+        output := &s3tables.GetChannelOutput{}
+
+        mockClient.On("GetChannel", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetChannel(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetNamespace", func(t *testing.T) {
         input := &s3tables.GetNamespaceInput{}
         output := &s3tables.GetNamespaceOutput{}
@@ -223,6 +249,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetNamespace", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetNamespace(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetStorageLensConfiguration", func(t *testing.T) {
+        input := &s3tables.GetStorageLensConfigurationInput{}
+        output := &s3tables.GetStorageLensConfigurationOutput{}
+
+        mockClient.On("GetStorageLensConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetStorageLensConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -502,6 +541,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListStorageLensConfigurations", func(t *testing.T) {
+        input := &s3tables.ListStorageLensConfigurationsInput{}
+        output := &s3tables.ListStorageLensConfigurationsOutput{}
+
+        mockClient.On("ListStorageLensConfigurations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListStorageLensConfigurations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListTableBuckets", func(t *testing.T) {
         input := &s3tables.ListTableBucketsInput{}
         output := &s3tables.ListTableBucketsOutput{}
@@ -548,6 +600,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListTagsForResource", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListTagsForResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutRows", func(t *testing.T) {
+        input := &s3tables.PutRowsInput{}
+        output := &s3tables.PutRowsOutput{}
+
+        mockClient.On("PutRows", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutRows(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutStorageLensConfiguration", func(t *testing.T) {
+        input := &s3tables.PutStorageLensConfigurationInput{}
+        output := &s3tables.PutStorageLensConfigurationOutput{}
+
+        mockClient.On("PutStorageLensConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutStorageLensConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

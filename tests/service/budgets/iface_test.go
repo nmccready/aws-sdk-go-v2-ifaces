@@ -229,6 +229,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDescribeBudgetSpend", func(t *testing.T) {
+        input := &budgets.DescribeBudgetSpendInput{}
+        output := &budgets.DescribeBudgetSpendOutput{}
+
+        mockClient.On("DescribeBudgetSpend", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeBudgetSpend(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeBudgetSpendForPrincipal", func(t *testing.T) {
+        input := &budgets.DescribeBudgetSpendForPrincipalInput{}
+        output := &budgets.DescribeBudgetSpendForPrincipalOutput{}
+
+        mockClient.On("DescribeBudgetSpendForPrincipal", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeBudgetSpendForPrincipal(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDescribeBudgets", func(t *testing.T) {
         input := &budgets.DescribeBudgetsInput{}
         output := &budgets.DescribeBudgetsOutput{}

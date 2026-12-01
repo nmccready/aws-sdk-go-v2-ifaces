@@ -359,6 +359,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateWorkloadIdentityProvider", func(t *testing.T) {
+        input := &iam.CreateWorkloadIdentityProviderInput{}
+        output := &iam.CreateWorkloadIdentityProviderOutput{}
+
+        mockClient.On("CreateWorkloadIdentityProvider", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateWorkloadIdentityProvider(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateWorkloadIdentityProviderOutboundSigner", func(t *testing.T) {
+        input := &iam.CreateWorkloadIdentityProviderOutboundSignerInput{}
+        output := &iam.CreateWorkloadIdentityProviderOutboundSignerOutput{}
+
+        mockClient.On("CreateWorkloadIdentityProviderOutboundSigner", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateWorkloadIdentityProviderOutboundSigner(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateWorkloadIdentityTemplate", func(t *testing.T) {
+        input := &iam.CreateWorkloadIdentityTemplateInput{}
+        output := &iam.CreateWorkloadIdentityTemplateOutput{}
+
+        mockClient.On("CreateWorkloadIdentityTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateWorkloadIdentityTemplate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeactivateMFADevice", func(t *testing.T) {
         input := &iam.DeactivateMFADeviceInput{}
         output := &iam.DeactivateMFADeviceOutput{}
@@ -671,6 +710,71 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteWorkloadIdentityProvider", func(t *testing.T) {
+        input := &iam.DeleteWorkloadIdentityProviderInput{}
+        output := &iam.DeleteWorkloadIdentityProviderOutput{}
+
+        mockClient.On("DeleteWorkloadIdentityProvider", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteWorkloadIdentityProvider(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteWorkloadIdentityProviderOutboundSigner", func(t *testing.T) {
+        input := &iam.DeleteWorkloadIdentityProviderOutboundSignerInput{}
+        output := &iam.DeleteWorkloadIdentityProviderOutboundSignerOutput{}
+
+        mockClient.On("DeleteWorkloadIdentityProviderOutboundSigner", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteWorkloadIdentityProviderOutboundSigner(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteWorkloadIdentityProviderResourcePolicy", func(t *testing.T) {
+        input := &iam.DeleteWorkloadIdentityProviderResourcePolicyInput{}
+        output := &iam.DeleteWorkloadIdentityProviderResourcePolicyOutput{}
+
+        mockClient.On("DeleteWorkloadIdentityProviderResourcePolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteWorkloadIdentityProviderResourcePolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteWorkloadIdentityTemplate", func(t *testing.T) {
+        input := &iam.DeleteWorkloadIdentityTemplateInput{}
+        output := &iam.DeleteWorkloadIdentityTemplateOutput{}
+
+        mockClient.On("DeleteWorkloadIdentityTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteWorkloadIdentityTemplate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteWorkloadIdentityTemplateAttestationPolicy", func(t *testing.T) {
+        input := &iam.DeleteWorkloadIdentityTemplateAttestationPolicyInput{}
+        output := &iam.DeleteWorkloadIdentityTemplateAttestationPolicyOutput{}
+
+        mockClient.On("DeleteWorkloadIdentityTemplateAttestationPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteWorkloadIdentityTemplateAttestationPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDetachGroupPolicy", func(t *testing.T) {
         input := &iam.DetachGroupPolicyInput{}
         output := &iam.DetachGroupPolicyOutput{}
@@ -704,6 +808,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DetachUserPolicy", ctx, input).Return(output, nil)
 
         result, err := mockClient.DetachUserPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDisableOrganizationLevelResources", func(t *testing.T) {
+        input := &iam.DisableOrganizationLevelResourcesInput{}
+        output := &iam.DisableOrganizationLevelResourcesOutput{}
+
+        mockClient.On("DisableOrganizationLevelResources", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisableOrganizationLevelResources(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -749,6 +866,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisableWorkloadIdentityProviderOutboundSigner", func(t *testing.T) {
+        input := &iam.DisableWorkloadIdentityProviderOutboundSignerInput{}
+        output := &iam.DisableWorkloadIdentityProviderOutboundSignerOutput{}
+
+        mockClient.On("DisableWorkloadIdentityProviderOutboundSigner", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisableWorkloadIdentityProviderOutboundSigner(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestEnableMFADevice", func(t *testing.T) {
         input := &iam.EnableMFADeviceInput{}
         output := &iam.EnableMFADeviceOutput{}
@@ -756,6 +886,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("EnableMFADevice", ctx, input).Return(output, nil)
 
         result, err := mockClient.EnableMFADevice(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestEnableOrganizationLevelResources", func(t *testing.T) {
+        input := &iam.EnableOrganizationLevelResourcesInput{}
+        output := &iam.EnableOrganizationLevelResourcesOutput{}
+
+        mockClient.On("EnableOrganizationLevelResources", ctx, input).Return(output, nil)
+
+        result, err := mockClient.EnableOrganizationLevelResources(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -795,6 +938,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("EnableOutboundWebIdentityFederation", ctx, input).Return(output, nil)
 
         result, err := mockClient.EnableOutboundWebIdentityFederation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestEnableWorkloadIdentityProviderOutboundSigner", func(t *testing.T) {
+        input := &iam.EnableWorkloadIdentityProviderOutboundSignerInput{}
+        output := &iam.EnableWorkloadIdentityProviderOutboundSignerOutput{}
+
+        mockClient.On("EnableWorkloadIdentityProviderOutboundSigner", ctx, input).Return(output, nil)
+
+        result, err := mockClient.EnableWorkloadIdentityProviderOutboundSigner(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1237,6 +1393,71 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetUserPolicy", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetUserPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetWorkloadIdentityProvider", func(t *testing.T) {
+        input := &iam.GetWorkloadIdentityProviderInput{}
+        output := &iam.GetWorkloadIdentityProviderOutput{}
+
+        mockClient.On("GetWorkloadIdentityProvider", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetWorkloadIdentityProvider(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetWorkloadIdentityProviderDeletionStatus", func(t *testing.T) {
+        input := &iam.GetWorkloadIdentityProviderDeletionStatusInput{}
+        output := &iam.GetWorkloadIdentityProviderDeletionStatusOutput{}
+
+        mockClient.On("GetWorkloadIdentityProviderDeletionStatus", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetWorkloadIdentityProviderDeletionStatus(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetWorkloadIdentityProviderResourcePolicy", func(t *testing.T) {
+        input := &iam.GetWorkloadIdentityProviderResourcePolicyInput{}
+        output := &iam.GetWorkloadIdentityProviderResourcePolicyOutput{}
+
+        mockClient.On("GetWorkloadIdentityProviderResourcePolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetWorkloadIdentityProviderResourcePolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetWorkloadIdentityTemplate", func(t *testing.T) {
+        input := &iam.GetWorkloadIdentityTemplateInput{}
+        output := &iam.GetWorkloadIdentityTemplateOutput{}
+
+        mockClient.On("GetWorkloadIdentityTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetWorkloadIdentityTemplate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetWorkloadIdentityTemplateAttestationPolicy", func(t *testing.T) {
+        input := &iam.GetWorkloadIdentityTemplateAttestationPolicyInput{}
+        output := &iam.GetWorkloadIdentityTemplateAttestationPolicyOutput{}
+
+        mockClient.On("GetWorkloadIdentityTemplateAttestationPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetWorkloadIdentityTemplateAttestationPolicy(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1711,6 +1932,71 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListWorkloadIdentityProviderOutboundSigners", func(t *testing.T) {
+        input := &iam.ListWorkloadIdentityProviderOutboundSignersInput{}
+        output := &iam.ListWorkloadIdentityProviderOutboundSignersOutput{}
+
+        mockClient.On("ListWorkloadIdentityProviderOutboundSigners", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListWorkloadIdentityProviderOutboundSigners(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListWorkloadIdentityProviderTags", func(t *testing.T) {
+        input := &iam.ListWorkloadIdentityProviderTagsInput{}
+        output := &iam.ListWorkloadIdentityProviderTagsOutput{}
+
+        mockClient.On("ListWorkloadIdentityProviderTags", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListWorkloadIdentityProviderTags(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListWorkloadIdentityProviders", func(t *testing.T) {
+        input := &iam.ListWorkloadIdentityProvidersInput{}
+        output := &iam.ListWorkloadIdentityProvidersOutput{}
+
+        mockClient.On("ListWorkloadIdentityProviders", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListWorkloadIdentityProviders(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListWorkloadIdentityTemplateTags", func(t *testing.T) {
+        input := &iam.ListWorkloadIdentityTemplateTagsInput{}
+        output := &iam.ListWorkloadIdentityTemplateTagsOutput{}
+
+        mockClient.On("ListWorkloadIdentityTemplateTags", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListWorkloadIdentityTemplateTags(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListWorkloadIdentityTemplates", func(t *testing.T) {
+        input := &iam.ListWorkloadIdentityTemplatesInput{}
+        output := &iam.ListWorkloadIdentityTemplatesOutput{}
+
+        mockClient.On("ListWorkloadIdentityTemplates", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListWorkloadIdentityTemplates(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestPutAccountProperties", func(t *testing.T) {
         input := &iam.PutAccountPropertiesInput{}
         output := &iam.PutAccountPropertiesOutput{}
@@ -1783,6 +2069,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutUserPolicy", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutUserPolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutWorkloadIdentityProviderResourcePolicy", func(t *testing.T) {
+        input := &iam.PutWorkloadIdentityProviderResourcePolicyInput{}
+        output := &iam.PutWorkloadIdentityProviderResourcePolicyOutput{}
+
+        mockClient.On("PutWorkloadIdentityProviderResourcePolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutWorkloadIdentityProviderResourcePolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutWorkloadIdentityTemplateAttestationPolicy", func(t *testing.T) {
+        input := &iam.PutWorkloadIdentityTemplateAttestationPolicyInput{}
+        output := &iam.PutWorkloadIdentityTemplateAttestationPolicyOutput{}
+
+        mockClient.On("PutWorkloadIdentityTemplateAttestationPolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutWorkloadIdentityTemplateAttestationPolicy(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -2036,6 +2348,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestTagWorkloadIdentityProvider", func(t *testing.T) {
+        input := &iam.TagWorkloadIdentityProviderInput{}
+        output := &iam.TagWorkloadIdentityProviderOutput{}
+
+        mockClient.On("TagWorkloadIdentityProvider", ctx, input).Return(output, nil)
+
+        result, err := mockClient.TagWorkloadIdentityProvider(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestTagWorkloadIdentityTemplate", func(t *testing.T) {
+        input := &iam.TagWorkloadIdentityTemplateInput{}
+        output := &iam.TagWorkloadIdentityTemplateOutput{}
+
+        mockClient.On("TagWorkloadIdentityTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.TagWorkloadIdentityTemplate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUntagInstanceProfile", func(t *testing.T) {
         input := &iam.UntagInstanceProfileInput{}
         output := &iam.UntagInstanceProfileOutput{}
@@ -2134,6 +2472,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("UntagUser", ctx, input).Return(output, nil)
 
         result, err := mockClient.UntagUser(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUntagWorkloadIdentityProvider", func(t *testing.T) {
+        input := &iam.UntagWorkloadIdentityProviderInput{}
+        output := &iam.UntagWorkloadIdentityProviderOutput{}
+
+        mockClient.On("UntagWorkloadIdentityProvider", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UntagWorkloadIdentityProvider(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUntagWorkloadIdentityTemplate", func(t *testing.T) {
+        input := &iam.UntagWorkloadIdentityTemplateInput{}
+        output := &iam.UntagWorkloadIdentityTemplateOutput{}
+
+        mockClient.On("UntagWorkloadIdentityTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UntagWorkloadIdentityTemplate(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -2342,6 +2706,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateUser", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateUser(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateWorkloadIdentityProviderOutboundSigner", func(t *testing.T) {
+        input := &iam.UpdateWorkloadIdentityProviderOutboundSignerInput{}
+        output := &iam.UpdateWorkloadIdentityProviderOutboundSignerOutput{}
+
+        mockClient.On("UpdateWorkloadIdentityProviderOutboundSigner", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateWorkloadIdentityProviderOutboundSigner(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
