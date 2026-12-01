@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.61](https://github.com/nmccready/aws-sdk-go-v2-ifaces/compare/v0.1.60...v0.1.61) (2026-12-01)
+
+### Bug Fixes
+
+* **sync:** skip the checksum DB for modules fetched directly ([fc924f4](https://github.com/nmccready/aws-sdk-go-v2-ifaces/commit/fc924f47176458c1715c362ac4b625e6b54b6268))
+* **tests:** alias stdlib context; AWS ships a service named context ([ef07bf5](https://github.com/nmccready/aws-sdk-go-v2-ifaces/commit/ef07bf5f12bd7305f3bf13882051827a21daf7e9))
+
 ## 0.1.60 (2026-11-22)
 
 ## 0.1.59 (2026-11-15)
