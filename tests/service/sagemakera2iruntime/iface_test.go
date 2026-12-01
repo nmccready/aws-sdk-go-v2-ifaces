@@ -5,7 +5,7 @@ package sagemakera2iruntime_test
 // this ../../../service/sagemakera2iruntime/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/sagemakera2iruntime"
@@ -22,7 +22,7 @@ func TestSagemakera2iruntimeServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := sagemakera2iruntime.Options{}

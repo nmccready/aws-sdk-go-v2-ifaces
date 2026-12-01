@@ -124,7 +124,7 @@ package ${service_name}_test
 // this ../../../service/${service_name}/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/${service_name}"
@@ -141,7 +141,7 @@ func Test${service_name_pascal}ServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 $(extract_test_methods "$service_dir")
 }
 EOF

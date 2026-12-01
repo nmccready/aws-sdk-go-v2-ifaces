@@ -5,7 +5,7 @@ package codeartifact_test
 // this ../../../service/codeartifact/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/codeartifact"
@@ -22,7 +22,7 @@ func TestCodeartifactServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := codeartifact.Options{}

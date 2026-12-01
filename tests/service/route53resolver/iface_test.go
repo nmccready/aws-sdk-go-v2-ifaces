@@ -5,7 +5,7 @@ package route53resolver_test
 // this ../../../service/route53resolver/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/route53resolver"
@@ -22,7 +22,7 @@ func TestRoute53resolverServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := route53resolver.Options{}

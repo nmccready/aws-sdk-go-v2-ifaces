@@ -5,7 +5,7 @@ package ec2instanceconnect_test
 // this ../../../service/ec2instanceconnect/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/ec2instanceconnect"
@@ -22,7 +22,7 @@ func TestEc2instanceconnectServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := ec2instanceconnect.Options{}

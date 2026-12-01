@@ -5,7 +5,7 @@ package cloudsearchdomain_test
 // this ../../../service/cloudsearchdomain/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/cloudsearchdomain"
@@ -22,7 +22,7 @@ func TestCloudsearchdomainServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := cloudsearchdomain.Options{}

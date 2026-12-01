@@ -5,7 +5,7 @@ package computeoptimizer_test
 // this ../../../service/computeoptimizer/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/computeoptimizer"
@@ -22,7 +22,7 @@ func TestComputeoptimizerServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := computeoptimizer.Options{}
