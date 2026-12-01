@@ -9,5 +9,9 @@ permissions:
 jobs:
   dependabot:
     if: github.actor == 'dependabot[bot]'
-    uses: nmccready/.github/.github/workflows/dependabot-auto-merge.yml@main
-    secrets: inherit
+    uses: brickhouse-tech/.github/.github/workflows/dependabot-auto-merge.yml@main
+    # `secrets: inherit` does not cross from a personal account to an org workflow.
+    secrets:
+      APP_CLIENT_ID: ${{ secrets.APP_CLIENT_ID }}
+      APP_PRIVATE_KEY: ${{ secrets.APP_PRIVATE_KEY }}
+      GH_TOKEN: ${{ secrets.GH_TOKEN }}
