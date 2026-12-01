@@ -17,9 +17,12 @@ type IClient interface {
  DecodeAuthorizationMessage(ctx context.Context, params *DecodeAuthorizationMessageInput, optFns ...func(*Options)) (*DecodeAuthorizationMessageOutput, error) 
  GetAccessKeyInfo(ctx context.Context, params *GetAccessKeyInfoInput, optFns ...func(*Options)) (*GetAccessKeyInfoOutput, error) 
  GetCallerIdentity(ctx context.Context, params *GetCallerIdentityInput, optFns ...func(*Options)) (*GetCallerIdentityOutput, error) 
+ GetCertificate(ctx context.Context, params *GetCertificateInput, optFns ...func(*Options)) (*GetCertificateOutput, error) 
  GetDelegatedAccessToken(ctx context.Context, params *GetDelegatedAccessTokenInput, optFns ...func(*Options)) (*GetDelegatedAccessTokenOutput, error) 
  GetFederationToken(ctx context.Context, params *GetFederationTokenInput, optFns ...func(*Options)) (*GetFederationTokenOutput, error) 
  GetScopedCredentials(ctx context.Context, params *GetScopedCredentialsInput, optFns ...func(*Options)) (*GetScopedCredentialsOutput, error) 
  GetSessionToken(ctx context.Context, params *GetSessionTokenInput, optFns ...func(*Options)) (*GetSessionTokenOutput, error) 
+ GetTrustBundles(ctx context.Context, params *GetTrustBundlesInput, optFns ...func(*Options)) (*GetTrustBundlesOutput, error) 
  GetWebIdentityToken(ctx context.Context, params *GetWebIdentityTokenInput, optFns ...func(*Options)) (*GetWebIdentityTokenOutput, error) 
+ IssueWorkloadIdentityContext(ctx context.Context, params *IssueWorkloadIdentityContextInput, optFns ...func(*Options)) (*IssueWorkloadIdentityContextOutput, error) 
 }

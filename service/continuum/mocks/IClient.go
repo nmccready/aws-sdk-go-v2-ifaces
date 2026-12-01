@@ -237,6 +237,117 @@ func (_m *IClient) CreateIntegration(ctx context.Context, params *continuum.Crea
 	return r0, r1
 }
 
+// CreatePackageDecision provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreatePackageDecision(ctx context.Context, params *continuum.CreatePackageDecisionInput, optFns ...func(*continuum.Options)) (*continuum.CreatePackageDecisionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreatePackageDecision")
+	}
+
+	var r0 *continuum.CreatePackageDecisionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreatePackageDecisionInput, ...func(*continuum.Options)) (*continuum.CreatePackageDecisionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreatePackageDecisionInput, ...func(*continuum.Options)) *continuum.CreatePackageDecisionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.CreatePackageDecisionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.CreatePackageDecisionInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateSupplyChainPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSupplyChainPolicy(ctx context.Context, params *continuum.CreateSupplyChainPolicyInput, optFns ...func(*continuum.Options)) (*continuum.CreateSupplyChainPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSupplyChainPolicy")
+	}
+
+	var r0 *continuum.CreateSupplyChainPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreateSupplyChainPolicyInput, ...func(*continuum.Options)) (*continuum.CreateSupplyChainPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreateSupplyChainPolicyInput, ...func(*continuum.Options)) *continuum.CreateSupplyChainPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.CreateSupplyChainPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.CreateSupplyChainPolicyInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateSupplyChainPolicyException provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSupplyChainPolicyException(ctx context.Context, params *continuum.CreateSupplyChainPolicyExceptionInput, optFns ...func(*continuum.Options)) (*continuum.CreateSupplyChainPolicyExceptionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSupplyChainPolicyException")
+	}
+
+	var r0 *continuum.CreateSupplyChainPolicyExceptionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) (*continuum.CreateSupplyChainPolicyExceptionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) *continuum.CreateSupplyChainPolicyExceptionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.CreateSupplyChainPolicyExceptionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.CreateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteCollector provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteCollector(ctx context.Context, params *continuum.DeleteCollectorInput, optFns ...func(*continuum.Options)) (*continuum.DeleteCollectorOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -340,6 +451,80 @@ func (_m *IClient) DeleteIntegration(ctx context.Context, params *continuum.Dele
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.DeleteIntegrationInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteSupplyChainPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSupplyChainPolicy(ctx context.Context, params *continuum.DeleteSupplyChainPolicyInput, optFns ...func(*continuum.Options)) (*continuum.DeleteSupplyChainPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSupplyChainPolicy")
+	}
+
+	var r0 *continuum.DeleteSupplyChainPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.DeleteSupplyChainPolicyInput, ...func(*continuum.Options)) (*continuum.DeleteSupplyChainPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.DeleteSupplyChainPolicyInput, ...func(*continuum.Options)) *continuum.DeleteSupplyChainPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.DeleteSupplyChainPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.DeleteSupplyChainPolicyInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteSupplyChainPolicyException provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSupplyChainPolicyException(ctx context.Context, params *continuum.DeleteSupplyChainPolicyExceptionInput, optFns ...func(*continuum.Options)) (*continuum.DeleteSupplyChainPolicyExceptionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSupplyChainPolicyException")
+	}
+
+	var r0 *continuum.DeleteSupplyChainPolicyExceptionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.DeleteSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) (*continuum.DeleteSupplyChainPolicyExceptionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.DeleteSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) *continuum.DeleteSupplyChainPolicyExceptionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.DeleteSupplyChainPolicyExceptionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.DeleteSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -681,6 +866,43 @@ func (_m *IClient) GetIntegration(ctx context.Context, params *continuum.GetInte
 	return r0, r1
 }
 
+// GetPackageDecision provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPackageDecision(ctx context.Context, params *continuum.GetPackageDecisionInput, optFns ...func(*continuum.Options)) (*continuum.GetPackageDecisionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPackageDecision")
+	}
+
+	var r0 *continuum.GetPackageDecisionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetPackageDecisionInput, ...func(*continuum.Options)) (*continuum.GetPackageDecisionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetPackageDecisionInput, ...func(*continuum.Options)) *continuum.GetPackageDecisionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.GetPackageDecisionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.GetPackageDecisionInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetResourcePolicy provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetResourcePolicy(ctx context.Context, params *continuum.GetResourcePolicyInput, optFns ...func(*continuum.Options)) (*continuum.GetResourcePolicyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -710,6 +932,154 @@ func (_m *IClient) GetResourcePolicy(ctx context.Context, params *continuum.GetR
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.GetResourcePolicyInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetSupplyChainManagedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSupplyChainManagedPolicy(ctx context.Context, params *continuum.GetSupplyChainManagedPolicyInput, optFns ...func(*continuum.Options)) (*continuum.GetSupplyChainManagedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSupplyChainManagedPolicy")
+	}
+
+	var r0 *continuum.GetSupplyChainManagedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetSupplyChainManagedPolicyInput, ...func(*continuum.Options)) (*continuum.GetSupplyChainManagedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetSupplyChainManagedPolicyInput, ...func(*continuum.Options)) *continuum.GetSupplyChainManagedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.GetSupplyChainManagedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.GetSupplyChainManagedPolicyInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetSupplyChainPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSupplyChainPolicy(ctx context.Context, params *continuum.GetSupplyChainPolicyInput, optFns ...func(*continuum.Options)) (*continuum.GetSupplyChainPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSupplyChainPolicy")
+	}
+
+	var r0 *continuum.GetSupplyChainPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetSupplyChainPolicyInput, ...func(*continuum.Options)) (*continuum.GetSupplyChainPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetSupplyChainPolicyInput, ...func(*continuum.Options)) *continuum.GetSupplyChainPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.GetSupplyChainPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.GetSupplyChainPolicyInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetSupplyChainPolicyException provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSupplyChainPolicyException(ctx context.Context, params *continuum.GetSupplyChainPolicyExceptionInput, optFns ...func(*continuum.Options)) (*continuum.GetSupplyChainPolicyExceptionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSupplyChainPolicyException")
+	}
+
+	var r0 *continuum.GetSupplyChainPolicyExceptionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) (*continuum.GetSupplyChainPolicyExceptionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) *continuum.GetSupplyChainPolicyExceptionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.GetSupplyChainPolicyExceptionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.GetSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetVulnerability provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetVulnerability(ctx context.Context, params *continuum.GetVulnerabilityInput, optFns ...func(*continuum.Options)) (*continuum.GetVulnerabilityOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetVulnerability")
+	}
+
+	var r0 *continuum.GetVulnerabilityOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetVulnerabilityInput, ...func(*continuum.Options)) (*continuum.GetVulnerabilityOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.GetVulnerabilityInput, ...func(*continuum.Options)) *continuum.GetVulnerabilityOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.GetVulnerabilityOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.GetVulnerabilityInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -977,6 +1347,43 @@ func (_m *IClient) ListCollectors(ctx context.Context, params *continuum.ListCol
 	return r0, r1
 }
 
+// ListDecisionEvidence provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListDecisionEvidence(ctx context.Context, params *continuum.ListDecisionEvidenceInput, optFns ...func(*continuum.Options)) (*continuum.ListDecisionEvidenceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListDecisionEvidence")
+	}
+
+	var r0 *continuum.ListDecisionEvidenceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListDecisionEvidenceInput, ...func(*continuum.Options)) (*continuum.ListDecisionEvidenceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListDecisionEvidenceInput, ...func(*continuum.Options)) *continuum.ListDecisionEvidenceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListDecisionEvidenceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListDecisionEvidenceInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListEnvironments provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListEnvironments(ctx context.Context, params *continuum.ListEnvironmentsInput, optFns ...func(*continuum.Options)) (*continuum.ListEnvironmentsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1043,6 +1450,154 @@ func (_m *IClient) ListIntegrations(ctx context.Context, params *continuum.ListI
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListIntegrationsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPackageDecisions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPackageDecisions(ctx context.Context, params *continuum.ListPackageDecisionsInput, optFns ...func(*continuum.Options)) (*continuum.ListPackageDecisionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPackageDecisions")
+	}
+
+	var r0 *continuum.ListPackageDecisionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPackageDecisionsInput, ...func(*continuum.Options)) (*continuum.ListPackageDecisionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPackageDecisionsInput, ...func(*continuum.Options)) *continuum.ListPackageDecisionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPackageDecisionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPackageDecisionsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListSupplyChainPolicies provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListSupplyChainPolicies(ctx context.Context, params *continuum.ListSupplyChainPoliciesInput, optFns ...func(*continuum.Options)) (*continuum.ListSupplyChainPoliciesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListSupplyChainPolicies")
+	}
+
+	var r0 *continuum.ListSupplyChainPoliciesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListSupplyChainPoliciesInput, ...func(*continuum.Options)) (*continuum.ListSupplyChainPoliciesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListSupplyChainPoliciesInput, ...func(*continuum.Options)) *continuum.ListSupplyChainPoliciesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListSupplyChainPoliciesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListSupplyChainPoliciesInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListSupplyChainPolicyExceptions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListSupplyChainPolicyExceptions(ctx context.Context, params *continuum.ListSupplyChainPolicyExceptionsInput, optFns ...func(*continuum.Options)) (*continuum.ListSupplyChainPolicyExceptionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListSupplyChainPolicyExceptions")
+	}
+
+	var r0 *continuum.ListSupplyChainPolicyExceptionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListSupplyChainPolicyExceptionsInput, ...func(*continuum.Options)) (*continuum.ListSupplyChainPolicyExceptionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListSupplyChainPolicyExceptionsInput, ...func(*continuum.Options)) *continuum.ListSupplyChainPolicyExceptionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListSupplyChainPolicyExceptionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListSupplyChainPolicyExceptionsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListTagsForResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListTagsForResource(ctx context.Context, params *continuum.ListTagsForResourceInput, optFns ...func(*continuum.Options)) (*continuum.ListTagsForResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListTagsForResource")
+	}
+
+	var r0 *continuum.ListTagsForResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListTagsForResourceInput, ...func(*continuum.Options)) (*continuum.ListTagsForResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListTagsForResourceInput, ...func(*continuum.Options)) *continuum.ListTagsForResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListTagsForResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListTagsForResourceInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1135,6 +1690,80 @@ func (_m *IClient) StartIntegrationAuthorization(ctx context.Context, params *co
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.StartIntegrationAuthorizationInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// TagResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) TagResource(ctx context.Context, params *continuum.TagResourceInput, optFns ...func(*continuum.Options)) (*continuum.TagResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for TagResource")
+	}
+
+	var r0 *continuum.TagResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.TagResourceInput, ...func(*continuum.Options)) (*continuum.TagResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.TagResourceInput, ...func(*continuum.Options)) *continuum.TagResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.TagResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.TagResourceInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UntagResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UntagResource(ctx context.Context, params *continuum.UntagResourceInput, optFns ...func(*continuum.Options)) (*continuum.UntagResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UntagResource")
+	}
+
+	var r0 *continuum.UntagResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UntagResourceInput, ...func(*continuum.Options)) (*continuum.UntagResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UntagResourceInput, ...func(*continuum.Options)) *continuum.UntagResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.UntagResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UntagResourceInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1246,6 +1875,80 @@ func (_m *IClient) UpdateIntegration(ctx context.Context, params *continuum.Upda
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdateIntegrationInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateSupplyChainPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSupplyChainPolicy(ctx context.Context, params *continuum.UpdateSupplyChainPolicyInput, optFns ...func(*continuum.Options)) (*continuum.UpdateSupplyChainPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSupplyChainPolicy")
+	}
+
+	var r0 *continuum.UpdateSupplyChainPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdateSupplyChainPolicyInput, ...func(*continuum.Options)) (*continuum.UpdateSupplyChainPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdateSupplyChainPolicyInput, ...func(*continuum.Options)) *continuum.UpdateSupplyChainPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.UpdateSupplyChainPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdateSupplyChainPolicyInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateSupplyChainPolicyException provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSupplyChainPolicyException(ctx context.Context, params *continuum.UpdateSupplyChainPolicyExceptionInput, optFns ...func(*continuum.Options)) (*continuum.UpdateSupplyChainPolicyExceptionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSupplyChainPolicyException")
+	}
+
+	var r0 *continuum.UpdateSupplyChainPolicyExceptionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) (*continuum.UpdateSupplyChainPolicyExceptionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) *continuum.UpdateSupplyChainPolicyExceptionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.UpdateSupplyChainPolicyExceptionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

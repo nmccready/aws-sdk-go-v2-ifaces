@@ -625,6 +625,43 @@ func (_m *IClient) Options() agentregistrycontrol.Options {
 	return r0
 }
 
+// QuarantineRegisteredWorkload provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) QuarantineRegisteredWorkload(ctx context.Context, params *agentregistrycontrol.QuarantineRegisteredWorkloadInput, optFns ...func(*agentregistrycontrol.Options)) (*agentregistrycontrol.QuarantineRegisteredWorkloadOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for QuarantineRegisteredWorkload")
+	}
+
+	var r0 *agentregistrycontrol.QuarantineRegisteredWorkloadOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *agentregistrycontrol.QuarantineRegisteredWorkloadInput, ...func(*agentregistrycontrol.Options)) (*agentregistrycontrol.QuarantineRegisteredWorkloadOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *agentregistrycontrol.QuarantineRegisteredWorkloadInput, ...func(*agentregistrycontrol.Options)) *agentregistrycontrol.QuarantineRegisteredWorkloadOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*agentregistrycontrol.QuarantineRegisteredWorkloadOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *agentregistrycontrol.QuarantineRegisteredWorkloadInput, ...func(*agentregistrycontrol.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // SubmitRegistryRecordForApproval provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) SubmitRegistryRecordForApproval(ctx context.Context, params *agentregistrycontrol.SubmitRegistryRecordForApprovalInput, optFns ...func(*agentregistrycontrol.Options)) (*agentregistrycontrol.SubmitRegistryRecordForApprovalOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -691,6 +728,43 @@ func (_m *IClient) TagResource(ctx context.Context, params *agentregistrycontrol
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *agentregistrycontrol.TagResourceInput, ...func(*agentregistrycontrol.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UnquarantineRegisteredWorkload provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UnquarantineRegisteredWorkload(ctx context.Context, params *agentregistrycontrol.UnquarantineRegisteredWorkloadInput, optFns ...func(*agentregistrycontrol.Options)) (*agentregistrycontrol.UnquarantineRegisteredWorkloadOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UnquarantineRegisteredWorkload")
+	}
+
+	var r0 *agentregistrycontrol.UnquarantineRegisteredWorkloadOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *agentregistrycontrol.UnquarantineRegisteredWorkloadInput, ...func(*agentregistrycontrol.Options)) (*agentregistrycontrol.UnquarantineRegisteredWorkloadOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *agentregistrycontrol.UnquarantineRegisteredWorkloadInput, ...func(*agentregistrycontrol.Options)) *agentregistrycontrol.UnquarantineRegisteredWorkloadOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*agentregistrycontrol.UnquarantineRegisteredWorkloadOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *agentregistrycontrol.UnquarantineRegisteredWorkloadInput, ...func(*agentregistrycontrol.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

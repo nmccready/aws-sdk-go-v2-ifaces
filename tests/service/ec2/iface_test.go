@@ -112,6 +112,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAcceptTransitGatewaySseConnectAttachment", func(t *testing.T) {
+        input := &ec2.AcceptTransitGatewaySseConnectAttachmentInput{}
+        output := &ec2.AcceptTransitGatewaySseConnectAttachmentOutput{}
+
+        mockClient.On("AcceptTransitGatewaySseConnectAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AcceptTransitGatewaySseConnectAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAcceptTransitGatewayVpcAttachment", func(t *testing.T) {
         input := &ec2.AcceptTransitGatewayVpcAttachmentInput{}
         output := &ec2.AcceptTransitGatewayVpcAttachmentOutput{}
@@ -1802,6 +1815,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateSecondaryNetworkAcl", func(t *testing.T) {
+        input := &ec2.CreateSecondaryNetworkAclInput{}
+        output := &ec2.CreateSecondaryNetworkAclOutput{}
+
+        mockClient.On("CreateSecondaryNetworkAcl", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSecondaryNetworkAcl(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateSecondaryNetworkAclAssociation", func(t *testing.T) {
+        input := &ec2.CreateSecondaryNetworkAclAssociationInput{}
+        output := &ec2.CreateSecondaryNetworkAclAssociationOutput{}
+
+        mockClient.On("CreateSecondaryNetworkAclAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSecondaryNetworkAclAssociation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateSecondaryNetworkAclEntries", func(t *testing.T) {
+        input := &ec2.CreateSecondaryNetworkAclEntriesInput{}
+        output := &ec2.CreateSecondaryNetworkAclEntriesOutput{}
+
+        mockClient.On("CreateSecondaryNetworkAclEntries", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateSecondaryNetworkAclEntries(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateSecondarySubnet", func(t *testing.T) {
         input := &ec2.CreateSecondarySubnetInput{}
         output := &ec2.CreateSecondarySubnetOutput{}
@@ -2212,6 +2264,84 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateVerifiedAccessTrustProvider", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateVerifiedAccessTrustProvider(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateVirtualEdgeNetworkGateway", func(t *testing.T) {
+        input := &ec2.CreateVirtualEdgeNetworkGatewayInput{}
+        output := &ec2.CreateVirtualEdgeNetworkGatewayOutput{}
+
+        mockClient.On("CreateVirtualEdgeNetworkGateway", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateVirtualEdgeNetworkGateway(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateVirtualEdgeNetworkGatewayAllowedAdvertisement", func(t *testing.T) {
+        input := &ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementInput{}
+        output := &ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementOutput{}
+
+        mockClient.On("CreateVirtualEdgeNetworkGatewayAllowedAdvertisement", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateVirtualEdgeNetworkGatewayAllowedAdvertisement(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateVirtualEdgeNetworkGatewayRouteTable", func(t *testing.T) {
+        input := &ec2.CreateVirtualEdgeNetworkGatewayRouteTableInput{}
+        output := &ec2.CreateVirtualEdgeNetworkGatewayRouteTableOutput{}
+
+        mockClient.On("CreateVirtualEdgeNetworkGatewayRouteTable", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateVirtualEdgeNetworkGatewayRouteTable(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateVirtualEdgeNetworkGatewayRouteTableAssociation", func(t *testing.T) {
+        input := &ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationInput{}
+        output := &ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationOutput{}
+
+        mockClient.On("CreateVirtualEdgeNetworkGatewayRouteTableAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateVirtualEdgeNetworkGatewayRouteTableAssociation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateVirtualEdgeNetworkGatewayRoutes", func(t *testing.T) {
+        input := &ec2.CreateVirtualEdgeNetworkGatewayRoutesInput{}
+        output := &ec2.CreateVirtualEdgeNetworkGatewayRoutesOutput{}
+
+        mockClient.On("CreateVirtualEdgeNetworkGatewayRoutes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateVirtualEdgeNetworkGatewayRoutes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateVirtualEdgeNetworkRouteServerPeer", func(t *testing.T) {
+        input := &ec2.CreateVirtualEdgeNetworkRouteServerPeerInput{}
+        output := &ec2.CreateVirtualEdgeNetworkRouteServerPeerOutput{}
+
+        mockClient.On("CreateVirtualEdgeNetworkRouteServerPeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateVirtualEdgeNetworkRouteServerPeer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -3128,6 +3258,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteSecondaryNetworkAcl", func(t *testing.T) {
+        input := &ec2.DeleteSecondaryNetworkAclInput{}
+        output := &ec2.DeleteSecondaryNetworkAclOutput{}
+
+        mockClient.On("DeleteSecondaryNetworkAcl", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSecondaryNetworkAcl(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteSecondaryNetworkAclAssociation", func(t *testing.T) {
+        input := &ec2.DeleteSecondaryNetworkAclAssociationInput{}
+        output := &ec2.DeleteSecondaryNetworkAclAssociationOutput{}
+
+        mockClient.On("DeleteSecondaryNetworkAclAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSecondaryNetworkAclAssociation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteSecondaryNetworkAclEntries", func(t *testing.T) {
+        input := &ec2.DeleteSecondaryNetworkAclEntriesInput{}
+        output := &ec2.DeleteSecondaryNetworkAclEntriesOutput{}
+
+        mockClient.On("DeleteSecondaryNetworkAclEntries", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteSecondaryNetworkAclEntries(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteSecondarySubnet", func(t *testing.T) {
         input := &ec2.DeleteSecondarySubnetInput{}
         output := &ec2.DeleteSecondarySubnetOutput{}
@@ -3525,6 +3694,84 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteVerifiedAccessTrustProvider", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteVerifiedAccessTrustProvider(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteVirtualEdgeNetworkGateway", func(t *testing.T) {
+        input := &ec2.DeleteVirtualEdgeNetworkGatewayInput{}
+        output := &ec2.DeleteVirtualEdgeNetworkGatewayOutput{}
+
+        mockClient.On("DeleteVirtualEdgeNetworkGateway", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteVirtualEdgeNetworkGateway(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteVirtualEdgeNetworkGatewayAllowedAdvertisement", func(t *testing.T) {
+        input := &ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementInput{}
+        output := &ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementOutput{}
+
+        mockClient.On("DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteVirtualEdgeNetworkGatewayRouteTable", func(t *testing.T) {
+        input := &ec2.DeleteVirtualEdgeNetworkGatewayRouteTableInput{}
+        output := &ec2.DeleteVirtualEdgeNetworkGatewayRouteTableOutput{}
+
+        mockClient.On("DeleteVirtualEdgeNetworkGatewayRouteTable", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteVirtualEdgeNetworkGatewayRouteTable(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteVirtualEdgeNetworkGatewayRouteTableAssociation", func(t *testing.T) {
+        input := &ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationInput{}
+        output := &ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationOutput{}
+
+        mockClient.On("DeleteVirtualEdgeNetworkGatewayRouteTableAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteVirtualEdgeNetworkGatewayRouteTableAssociation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteVirtualEdgeNetworkGatewayRoutes", func(t *testing.T) {
+        input := &ec2.DeleteVirtualEdgeNetworkGatewayRoutesInput{}
+        output := &ec2.DeleteVirtualEdgeNetworkGatewayRoutesOutput{}
+
+        mockClient.On("DeleteVirtualEdgeNetworkGatewayRoutes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteVirtualEdgeNetworkGatewayRoutes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteVirtualEdgeNetworkRouteServerPeer", func(t *testing.T) {
+        input := &ec2.DeleteVirtualEdgeNetworkRouteServerPeerInput{}
+        output := &ec2.DeleteVirtualEdgeNetworkRouteServerPeerOutput{}
+
+        mockClient.On("DeleteVirtualEdgeNetworkRouteServerPeer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteVirtualEdgeNetworkRouteServerPeer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -5520,6 +5767,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDescribeSecondaryNetworkAclAssociations", func(t *testing.T) {
+        input := &ec2.DescribeSecondaryNetworkAclAssociationsInput{}
+        output := &ec2.DescribeSecondaryNetworkAclAssociationsOutput{}
+
+        mockClient.On("DescribeSecondaryNetworkAclAssociations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeSecondaryNetworkAclAssociations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeSecondaryNetworkAclEntries", func(t *testing.T) {
+        input := &ec2.DescribeSecondaryNetworkAclEntriesInput{}
+        output := &ec2.DescribeSecondaryNetworkAclEntriesOutput{}
+
+        mockClient.On("DescribeSecondaryNetworkAclEntries", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeSecondaryNetworkAclEntries(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeSecondaryNetworkAcls", func(t *testing.T) {
+        input := &ec2.DescribeSecondaryNetworkAclsInput{}
+        output := &ec2.DescribeSecondaryNetworkAclsOutput{}
+
+        mockClient.On("DescribeSecondaryNetworkAcls", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeSecondaryNetworkAcls(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDescribeSecondaryNetworks", func(t *testing.T) {
         input := &ec2.DescribeSecondaryNetworksInput{}
         output := &ec2.DescribeSecondaryNetworksOutput{}
@@ -6060,6 +6346,110 @@ func TestIClient(t *testing.T) {
         mockClient.On("DescribeVerifiedAccessTrustProviders", ctx, input).Return(output, nil)
 
         result, err := mockClient.DescribeVerifiedAccessTrustProviders(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkGatewayAllowedAdvertisements", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkGatewayRouteTableAssociations", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkGatewayRouteTableAssociations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkGatewayRouteTableAssociations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkGatewayRouteTableFib", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkGatewayRouteTableFib", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkGatewayRouteTableFib(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkGatewayRouteTableRib", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkGatewayRouteTableRib", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkGatewayRouteTableRib(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkGatewayRouteTables", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkGatewayRouteTables", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkGatewayRouteTables(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkGatewayRoutes", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkGatewayRoutesInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkGatewayRoutesOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkGatewayRoutes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkGatewayRoutes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkGateways", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkGatewaysInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkGatewaysOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkGateways", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkGateways(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeVirtualEdgeNetworkRouteServerPeers", func(t *testing.T) {
+        input := &ec2.DescribeVirtualEdgeNetworkRouteServerPeersInput{}
+        output := &ec2.DescribeVirtualEdgeNetworkRouteServerPeersOutput{}
+
+        mockClient.On("DescribeVirtualEdgeNetworkRouteServerPeers", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeVirtualEdgeNetworkRouteServerPeers(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -7386,6 +7776,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ExportVerifiedAccessInstanceClientConfiguration", ctx, input).Return(output, nil)
 
         result, err := mockClient.ExportVerifiedAccessInstanceClientConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestFailoverVolumes", func(t *testing.T) {
+        input := &ec2.FailoverVolumesInput{}
+        output := &ec2.FailoverVolumesOutput{}
+
+        mockClient.On("FailoverVolumes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.FailoverVolumes(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -10038,6 +10441,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("RejectTransitGatewayPeeringAttachment", ctx, input).Return(output, nil)
 
         result, err := mockClient.RejectTransitGatewayPeeringAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestRejectTransitGatewaySseConnectAttachment", func(t *testing.T) {
+        input := &ec2.RejectTransitGatewaySseConnectAttachmentInput{}
+        output := &ec2.RejectTransitGatewaySseConnectAttachmentOutput{}
+
+        mockClient.On("RejectTransitGatewaySseConnectAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RejectTransitGatewaySseConnectAttachment(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

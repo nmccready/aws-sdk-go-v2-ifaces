@@ -25,6 +25,8 @@ type IClient interface {
  DescribeBudgetActionsForBudget(ctx context.Context, params *DescribeBudgetActionsForBudgetInput, optFns ...func(*Options)) (*DescribeBudgetActionsForBudgetOutput, error) 
  DescribeBudgetNotificationsForAccount(ctx context.Context, params *DescribeBudgetNotificationsForAccountInput, optFns ...func(*Options)) (*DescribeBudgetNotificationsForAccountOutput, error) 
  DescribeBudgetPerformanceHistory(ctx context.Context, params *DescribeBudgetPerformanceHistoryInput, optFns ...func(*Options)) (*DescribeBudgetPerformanceHistoryOutput, error) 
+ DescribeBudgetSpend(ctx context.Context, params *DescribeBudgetSpendInput, optFns ...func(*Options)) (*DescribeBudgetSpendOutput, error) 
+ DescribeBudgetSpendForPrincipal(ctx context.Context, params *DescribeBudgetSpendForPrincipalInput, optFns ...func(*Options)) (*DescribeBudgetSpendForPrincipalOutput, error) 
  DescribeBudgets(ctx context.Context, params *DescribeBudgetsInput, optFns ...func(*Options)) (*DescribeBudgetsOutput, error) 
  DescribeNotificationsForBudget(ctx context.Context, params *DescribeNotificationsForBudgetInput, optFns ...func(*Options)) (*DescribeNotificationsForBudgetOutput, error) 
  DescribeSubscribersForNotification(ctx context.Context, params *DescribeSubscribersForNotificationInput, optFns ...func(*Options)) (*DescribeSubscribersForNotificationOutput, error) 

@@ -51,6 +51,80 @@ func (_m *IClient) AcceptAccountLinkInvitation(ctx context.Context, params *work
 	return r0, r1
 }
 
+// AssociateAccountModels provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateAccountModels(ctx context.Context, params *workspaces.AssociateAccountModelsInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateAccountModelsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateAccountModels")
+	}
+
+	var r0 *workspaces.AssociateAccountModelsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateAccountModelsInput, ...func(*workspaces.Options)) (*workspaces.AssociateAccountModelsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateAccountModelsInput, ...func(*workspaces.Options)) *workspaces.AssociateAccountModelsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.AssociateAccountModelsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.AssociateAccountModelsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// AssociateAgentEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateAgentEnforcedPolicy(ctx context.Context, params *workspaces.AssociateAgentEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateAgentEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateAgentEnforcedPolicy")
+	}
+
+	var r0 *workspaces.AssociateAgentEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateAgentEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.AssociateAgentEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateAgentEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.AssociateAgentEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.AssociateAgentEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.AssociateAgentEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AssociateConnectionAlias provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AssociateConnectionAlias(ctx context.Context, params *workspaces.AssociateConnectionAliasInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateConnectionAliasOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -125,6 +199,80 @@ func (_m *IClient) AssociateIpGroups(ctx context.Context, params *workspaces.Ass
 	return r0, r1
 }
 
+// AssociateWorkspaceAgenticConnectors provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateWorkspaceAgenticConnectors(ctx context.Context, params *workspaces.AssociateWorkspaceAgenticConnectorsInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceAgenticConnectorsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateWorkspaceAgenticConnectors")
+	}
+
+	var r0 *workspaces.AssociateWorkspaceAgenticConnectorsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceAgenticConnectorsInput, ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceAgenticConnectorsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceAgenticConnectorsInput, ...func(*workspaces.Options)) *workspaces.AssociateWorkspaceAgenticConnectorsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.AssociateWorkspaceAgenticConnectorsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.AssociateWorkspaceAgenticConnectorsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// AssociateWorkspaceAgenticContexts provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateWorkspaceAgenticContexts(ctx context.Context, params *workspaces.AssociateWorkspaceAgenticContextsInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceAgenticContextsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateWorkspaceAgenticContexts")
+	}
+
+	var r0 *workspaces.AssociateWorkspaceAgenticContextsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceAgenticContextsInput, ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceAgenticContextsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceAgenticContextsInput, ...func(*workspaces.Options)) *workspaces.AssociateWorkspaceAgenticContextsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.AssociateWorkspaceAgenticContextsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.AssociateWorkspaceAgenticContextsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AssociateWorkspaceApplication provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AssociateWorkspaceApplication(ctx context.Context, params *workspaces.AssociateWorkspaceApplicationInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceApplicationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -162,6 +310,80 @@ func (_m *IClient) AssociateWorkspaceApplication(ctx context.Context, params *wo
 	return r0, r1
 }
 
+// AssociateWorkspaceEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateWorkspaceEnforcedPolicy(ctx context.Context, params *workspaces.AssociateWorkspaceEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateWorkspaceEnforcedPolicy")
+	}
+
+	var r0 *workspaces.AssociateWorkspaceEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.AssociateWorkspaceEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.AssociateWorkspaceEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.AssociateWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// AssociateWorkspaceModels provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateWorkspaceModels(ctx context.Context, params *workspaces.AssociateWorkspaceModelsInput, optFns ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceModelsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateWorkspaceModels")
+	}
+
+	var r0 *workspaces.AssociateWorkspaceModelsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceModelsInput, ...func(*workspaces.Options)) (*workspaces.AssociateWorkspaceModelsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.AssociateWorkspaceModelsInput, ...func(*workspaces.Options)) *workspaces.AssociateWorkspaceModelsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.AssociateWorkspaceModelsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.AssociateWorkspaceModelsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AuthorizeIpRules provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AuthorizeIpRules(ctx context.Context, params *workspaces.AuthorizeIpRulesInput, optFns ...func(*workspaces.Options)) (*workspaces.AuthorizeIpRulesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -191,6 +413,265 @@ func (_m *IClient) AuthorizeIpRules(ctx context.Context, params *workspaces.Auth
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.AuthorizeIpRulesInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetAgentEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetAgentEnforcedPolicy(ctx context.Context, params *workspaces.BatchGetAgentEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.BatchGetAgentEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetAgentEnforcedPolicy")
+	}
+
+	var r0 *workspaces.BatchGetAgentEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgentEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.BatchGetAgentEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgentEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.BatchGetAgentEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.BatchGetAgentEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.BatchGetAgentEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetAgentRuntime provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetAgentRuntime(ctx context.Context, params *workspaces.BatchGetAgentRuntimeInput, optFns ...func(*workspaces.Options)) (*workspaces.BatchGetAgentRuntimeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetAgentRuntime")
+	}
+
+	var r0 *workspaces.BatchGetAgentRuntimeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgentRuntimeInput, ...func(*workspaces.Options)) (*workspaces.BatchGetAgentRuntimeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgentRuntimeInput, ...func(*workspaces.Options)) *workspaces.BatchGetAgentRuntimeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.BatchGetAgentRuntimeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.BatchGetAgentRuntimeInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetAgenticConnector provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetAgenticConnector(ctx context.Context, params *workspaces.BatchGetAgenticConnectorInput, optFns ...func(*workspaces.Options)) (*workspaces.BatchGetAgenticConnectorOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetAgenticConnector")
+	}
+
+	var r0 *workspaces.BatchGetAgenticConnectorOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgenticConnectorInput, ...func(*workspaces.Options)) (*workspaces.BatchGetAgenticConnectorOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgenticConnectorInput, ...func(*workspaces.Options)) *workspaces.BatchGetAgenticConnectorOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.BatchGetAgenticConnectorOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.BatchGetAgenticConnectorInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetAgenticContextMetadata provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetAgenticContextMetadata(ctx context.Context, params *workspaces.BatchGetAgenticContextMetadataInput, optFns ...func(*workspaces.Options)) (*workspaces.BatchGetAgenticContextMetadataOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetAgenticContextMetadata")
+	}
+
+	var r0 *workspaces.BatchGetAgenticContextMetadataOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgenticContextMetadataInput, ...func(*workspaces.Options)) (*workspaces.BatchGetAgenticContextMetadataOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgenticContextMetadataInput, ...func(*workspaces.Options)) *workspaces.BatchGetAgenticContextMetadataOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.BatchGetAgenticContextMetadataOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.BatchGetAgenticContextMetadataInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetAgenticPersonaConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetAgenticPersonaConfiguration(ctx context.Context, params *workspaces.BatchGetAgenticPersonaConfigurationInput, optFns ...func(*workspaces.Options)) (*workspaces.BatchGetAgenticPersonaConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetAgenticPersonaConfiguration")
+	}
+
+	var r0 *workspaces.BatchGetAgenticPersonaConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) (*workspaces.BatchGetAgenticPersonaConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) *workspaces.BatchGetAgenticPersonaConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.BatchGetAgenticPersonaConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.BatchGetAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetModel provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetModel(ctx context.Context, params *workspaces.BatchGetModelInput, optFns ...func(*workspaces.Options)) (*workspaces.BatchGetModelOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetModel")
+	}
+
+	var r0 *workspaces.BatchGetModelOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetModelInput, ...func(*workspaces.Options)) (*workspaces.BatchGetModelOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetModelInput, ...func(*workspaces.Options)) *workspaces.BatchGetModelOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.BatchGetModelOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.BatchGetModelInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetWorkspaceEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetWorkspaceEnforcedPolicy(ctx context.Context, params *workspaces.BatchGetWorkspaceEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.BatchGetWorkspaceEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetWorkspaceEnforcedPolicy")
+	}
+
+	var r0 *workspaces.BatchGetWorkspaceEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.BatchGetWorkspaceEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.BatchGetWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.BatchGetWorkspaceEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.BatchGetWorkspaceEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.BatchGetWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -265,6 +746,117 @@ func (_m *IClient) CreateAccountLinkInvitation(ctx context.Context, params *work
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.CreateAccountLinkInvitationInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateAgentEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateAgentEnforcedPolicy(ctx context.Context, params *workspaces.CreateAgentEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.CreateAgentEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateAgentEnforcedPolicy")
+	}
+
+	var r0 *workspaces.CreateAgentEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateAgentEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.CreateAgentEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateAgentEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.CreateAgentEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.CreateAgentEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.CreateAgentEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateAgenticContext provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateAgenticContext(ctx context.Context, params *workspaces.CreateAgenticContextInput, optFns ...func(*workspaces.Options)) (*workspaces.CreateAgenticContextOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateAgenticContext")
+	}
+
+	var r0 *workspaces.CreateAgenticContextOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateAgenticContextInput, ...func(*workspaces.Options)) (*workspaces.CreateAgenticContextOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateAgenticContextInput, ...func(*workspaces.Options)) *workspaces.CreateAgenticContextOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.CreateAgenticContextOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.CreateAgenticContextInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateAgenticPersonaConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateAgenticPersonaConfiguration(ctx context.Context, params *workspaces.CreateAgenticPersonaConfigurationInput, optFns ...func(*workspaces.Options)) (*workspaces.CreateAgenticPersonaConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateAgenticPersonaConfiguration")
+	}
+
+	var r0 *workspaces.CreateAgenticPersonaConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) (*workspaces.CreateAgenticPersonaConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) *workspaces.CreateAgenticPersonaConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.CreateAgenticPersonaConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.CreateAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -532,6 +1124,43 @@ func (_m *IClient) CreateWorkspaceBundle(ctx context.Context, params *workspaces
 	return r0, r1
 }
 
+// CreateWorkspaceEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateWorkspaceEnforcedPolicy(ctx context.Context, params *workspaces.CreateWorkspaceEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.CreateWorkspaceEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateWorkspaceEnforcedPolicy")
+	}
+
+	var r0 *workspaces.CreateWorkspaceEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.CreateWorkspaceEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.CreateWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.CreateWorkspaceEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.CreateWorkspaceEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.CreateWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateWorkspaceImage provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateWorkspaceImage(ctx context.Context, params *workspaces.CreateWorkspaceImageInput, optFns ...func(*workspaces.Options)) (*workspaces.CreateWorkspaceImageOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -672,6 +1301,117 @@ func (_m *IClient) DeleteAccountLinkInvitation(ctx context.Context, params *work
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DeleteAccountLinkInvitationInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteAgentEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteAgentEnforcedPolicy(ctx context.Context, params *workspaces.DeleteAgentEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.DeleteAgentEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteAgentEnforcedPolicy")
+	}
+
+	var r0 *workspaces.DeleteAgentEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteAgentEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.DeleteAgentEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteAgentEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.DeleteAgentEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DeleteAgentEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DeleteAgentEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteAgenticContext provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteAgenticContext(ctx context.Context, params *workspaces.DeleteAgenticContextInput, optFns ...func(*workspaces.Options)) (*workspaces.DeleteAgenticContextOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteAgenticContext")
+	}
+
+	var r0 *workspaces.DeleteAgenticContextOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteAgenticContextInput, ...func(*workspaces.Options)) (*workspaces.DeleteAgenticContextOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteAgenticContextInput, ...func(*workspaces.Options)) *workspaces.DeleteAgenticContextOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DeleteAgenticContextOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DeleteAgenticContextInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteAgenticPersonaConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteAgenticPersonaConfiguration(ctx context.Context, params *workspaces.DeleteAgenticPersonaConfigurationInput, optFns ...func(*workspaces.Options)) (*workspaces.DeleteAgenticPersonaConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteAgenticPersonaConfiguration")
+	}
+
+	var r0 *workspaces.DeleteAgenticPersonaConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) (*workspaces.DeleteAgenticPersonaConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) *workspaces.DeleteAgenticPersonaConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DeleteAgenticPersonaConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DeleteAgenticPersonaConfigurationInput, ...func(*workspaces.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -894,6 +1634,43 @@ func (_m *IClient) DeleteWorkspaceBundle(ctx context.Context, params *workspaces
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DeleteWorkspaceBundleInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteWorkspaceEnforcedPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteWorkspaceEnforcedPolicy(ctx context.Context, params *workspaces.DeleteWorkspaceEnforcedPolicyInput, optFns ...func(*workspaces.Options)) (*workspaces.DeleteWorkspaceEnforcedPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteWorkspaceEnforcedPolicy")
+	}
+
+	var r0 *workspaces.DeleteWorkspaceEnforcedPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) (*workspaces.DeleteWorkspaceEnforcedPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DeleteWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) *workspaces.DeleteWorkspaceEnforcedPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DeleteWorkspaceEnforcedPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DeleteWorkspaceEnforcedPolicyInput, ...func(*workspaces.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1901,6 +2678,43 @@ func (_m *IClient) DescribeWorkspacesPools(ctx context.Context, params *workspac
 	return r0, r1
 }
 
+// DisassociateAccountModels provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateAccountModels(ctx context.Context, params *workspaces.DisassociateAccountModelsInput, optFns ...func(*workspaces.Options)) (*workspaces.DisassociateAccountModelsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateAccountModels")
+	}
+
+	var r0 *workspaces.DisassociateAccountModelsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateAccountModelsInput, ...func(*workspaces.Options)) (*workspaces.DisassociateAccountModelsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateAccountModelsInput, ...func(*workspaces.Options)) *workspaces.DisassociateAccountModelsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DisassociateAccountModelsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DisassociateAccountModelsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DisassociateConnectionAlias provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DisassociateConnectionAlias(ctx context.Context, params *workspaces.DisassociateConnectionAliasInput, optFns ...func(*workspaces.Options)) (*workspaces.DisassociateConnectionAliasOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1975,6 +2789,80 @@ func (_m *IClient) DisassociateIpGroups(ctx context.Context, params *workspaces.
 	return r0, r1
 }
 
+// DisassociateWorkspaceAgenticConnectors provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateWorkspaceAgenticConnectors(ctx context.Context, params *workspaces.DisassociateWorkspaceAgenticConnectorsInput, optFns ...func(*workspaces.Options)) (*workspaces.DisassociateWorkspaceAgenticConnectorsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateWorkspaceAgenticConnectors")
+	}
+
+	var r0 *workspaces.DisassociateWorkspaceAgenticConnectorsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateWorkspaceAgenticConnectorsInput, ...func(*workspaces.Options)) (*workspaces.DisassociateWorkspaceAgenticConnectorsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateWorkspaceAgenticConnectorsInput, ...func(*workspaces.Options)) *workspaces.DisassociateWorkspaceAgenticConnectorsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DisassociateWorkspaceAgenticConnectorsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DisassociateWorkspaceAgenticConnectorsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DisassociateWorkspaceAgenticContexts provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateWorkspaceAgenticContexts(ctx context.Context, params *workspaces.DisassociateWorkspaceAgenticContextsInput, optFns ...func(*workspaces.Options)) (*workspaces.DisassociateWorkspaceAgenticContextsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateWorkspaceAgenticContexts")
+	}
+
+	var r0 *workspaces.DisassociateWorkspaceAgenticContextsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateWorkspaceAgenticContextsInput, ...func(*workspaces.Options)) (*workspaces.DisassociateWorkspaceAgenticContextsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateWorkspaceAgenticContextsInput, ...func(*workspaces.Options)) *workspaces.DisassociateWorkspaceAgenticContextsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DisassociateWorkspaceAgenticContextsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DisassociateWorkspaceAgenticContextsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DisassociateWorkspaceApplication provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DisassociateWorkspaceApplication(ctx context.Context, params *workspaces.DisassociateWorkspaceApplicationInput, optFns ...func(*workspaces.Options)) (*workspaces.DisassociateWorkspaceApplicationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2012,6 +2900,43 @@ func (_m *IClient) DisassociateWorkspaceApplication(ctx context.Context, params 
 	return r0, r1
 }
 
+// DisassociateWorkspaceModels provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateWorkspaceModels(ctx context.Context, params *workspaces.DisassociateWorkspaceModelsInput, optFns ...func(*workspaces.Options)) (*workspaces.DisassociateWorkspaceModelsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateWorkspaceModels")
+	}
+
+	var r0 *workspaces.DisassociateWorkspaceModelsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateWorkspaceModelsInput, ...func(*workspaces.Options)) (*workspaces.DisassociateWorkspaceModelsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.DisassociateWorkspaceModelsInput, ...func(*workspaces.Options)) *workspaces.DisassociateWorkspaceModelsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.DisassociateWorkspaceModelsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.DisassociateWorkspaceModelsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetAccountLink provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetAccountLink(ctx context.Context, params *workspaces.GetAccountLinkInput, optFns ...func(*workspaces.Options)) (*workspaces.GetAccountLinkOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2041,6 +2966,117 @@ func (_m *IClient) GetAccountLink(ctx context.Context, params *workspaces.GetAcc
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.GetAccountLinkInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetAgenticAccountSetup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetAgenticAccountSetup(ctx context.Context, params *workspaces.GetAgenticAccountSetupInput, optFns ...func(*workspaces.Options)) (*workspaces.GetAgenticAccountSetupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetAgenticAccountSetup")
+	}
+
+	var r0 *workspaces.GetAgenticAccountSetupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.GetAgenticAccountSetupInput, ...func(*workspaces.Options)) (*workspaces.GetAgenticAccountSetupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.GetAgenticAccountSetupInput, ...func(*workspaces.Options)) *workspaces.GetAgenticAccountSetupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.GetAgenticAccountSetupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.GetAgenticAccountSetupInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetAgenticContext provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetAgenticContext(ctx context.Context, params *workspaces.GetAgenticContextInput, optFns ...func(*workspaces.Options)) (*workspaces.GetAgenticContextOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetAgenticContext")
+	}
+
+	var r0 *workspaces.GetAgenticContextOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.GetAgenticContextInput, ...func(*workspaces.Options)) (*workspaces.GetAgenticContextOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.GetAgenticContextInput, ...func(*workspaces.Options)) *workspaces.GetAgenticContextOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.GetAgenticContextOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.GetAgenticContextInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetAgenticWorkspaceConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetAgenticWorkspaceConfiguration(ctx context.Context, params *workspaces.GetAgenticWorkspaceConfigurationInput, optFns ...func(*workspaces.Options)) (*workspaces.GetAgenticWorkspaceConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetAgenticWorkspaceConfiguration")
+	}
+
+	var r0 *workspaces.GetAgenticWorkspaceConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.GetAgenticWorkspaceConfigurationInput, ...func(*workspaces.Options)) (*workspaces.GetAgenticWorkspaceConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.GetAgenticWorkspaceConfigurationInput, ...func(*workspaces.Options)) *workspaces.GetAgenticWorkspaceConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.GetAgenticWorkspaceConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.GetAgenticWorkspaceConfigurationInput, ...func(*workspaces.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2197,6 +3233,191 @@ func (_m *IClient) ListAccountLinks(ctx context.Context, params *workspaces.List
 	return r0, r1
 }
 
+// ListAccountModels provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAccountModels(ctx context.Context, params *workspaces.ListAccountModelsInput, optFns ...func(*workspaces.Options)) (*workspaces.ListAccountModelsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAccountModels")
+	}
+
+	var r0 *workspaces.ListAccountModelsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAccountModelsInput, ...func(*workspaces.Options)) (*workspaces.ListAccountModelsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAccountModelsInput, ...func(*workspaces.Options)) *workspaces.ListAccountModelsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.ListAccountModelsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListAccountModelsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListAgentEnforcedPolicies provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAgentEnforcedPolicies(ctx context.Context, params *workspaces.ListAgentEnforcedPoliciesInput, optFns ...func(*workspaces.Options)) (*workspaces.ListAgentEnforcedPoliciesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAgentEnforcedPolicies")
+	}
+
+	var r0 *workspaces.ListAgentEnforcedPoliciesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgentEnforcedPoliciesInput, ...func(*workspaces.Options)) (*workspaces.ListAgentEnforcedPoliciesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgentEnforcedPoliciesInput, ...func(*workspaces.Options)) *workspaces.ListAgentEnforcedPoliciesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.ListAgentEnforcedPoliciesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListAgentEnforcedPoliciesInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListAgenticConnectors provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAgenticConnectors(ctx context.Context, params *workspaces.ListAgenticConnectorsInput, optFns ...func(*workspaces.Options)) (*workspaces.ListAgenticConnectorsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAgenticConnectors")
+	}
+
+	var r0 *workspaces.ListAgenticConnectorsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgenticConnectorsInput, ...func(*workspaces.Options)) (*workspaces.ListAgenticConnectorsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgenticConnectorsInput, ...func(*workspaces.Options)) *workspaces.ListAgenticConnectorsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.ListAgenticConnectorsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListAgenticConnectorsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListAgenticContexts provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAgenticContexts(ctx context.Context, params *workspaces.ListAgenticContextsInput, optFns ...func(*workspaces.Options)) (*workspaces.ListAgenticContextsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAgenticContexts")
+	}
+
+	var r0 *workspaces.ListAgenticContextsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgenticContextsInput, ...func(*workspaces.Options)) (*workspaces.ListAgenticContextsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgenticContextsInput, ...func(*workspaces.Options)) *workspaces.ListAgenticContextsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.ListAgenticContextsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListAgenticContextsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListAgenticPersonaConfigurations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAgenticPersonaConfigurations(ctx context.Context, params *workspaces.ListAgenticPersonaConfigurationsInput, optFns ...func(*workspaces.Options)) (*workspaces.ListAgenticPersonaConfigurationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAgenticPersonaConfigurations")
+	}
+
+	var r0 *workspaces.ListAgenticPersonaConfigurationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgenticPersonaConfigurationsInput, ...func(*workspaces.Options)) (*workspaces.ListAgenticPersonaConfigurationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListAgenticPersonaConfigurationsInput, ...func(*workspaces.Options)) *workspaces.ListAgenticPersonaConfigurationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.ListAgenticPersonaConfigurationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListAgenticPersonaConfigurationsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListAvailableManagementCidrRanges provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListAvailableManagementCidrRanges(ctx context.Context, params *workspaces.ListAvailableManagementCidrRangesInput, optFns ...func(*workspaces.Options)) (*workspaces.ListAvailableManagementCidrRangesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2226,6 +3447,80 @@ func (_m *IClient) ListAvailableManagementCidrRanges(ctx context.Context, params
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListAvailableManagementCidrRangesInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListSupportedModels provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListSupportedModels(ctx context.Context, params *workspaces.ListSupportedModelsInput, optFns ...func(*workspaces.Options)) (*workspaces.ListSupportedModelsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListSupportedModels")
+	}
+
+	var r0 *workspaces.ListSupportedModelsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListSupportedModelsInput, ...func(*workspaces.Options)) (*workspaces.ListSupportedModelsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListSupportedModelsInput, ...func(*workspaces.Options)) *workspaces.ListSupportedModelsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.ListSupportedModelsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListSupportedModelsInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListWorkspaceEnforcedPolicies provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListWorkspaceEnforcedPolicies(ctx context.Context, params *workspaces.ListWorkspaceEnforcedPoliciesInput, optFns ...func(*workspaces.Options)) (*workspaces.ListWorkspaceEnforcedPoliciesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListWorkspaceEnforcedPolicies")
+	}
+
+	var r0 *workspaces.ListWorkspaceEnforcedPoliciesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListWorkspaceEnforcedPoliciesInput, ...func(*workspaces.Options)) (*workspaces.ListWorkspaceEnforcedPoliciesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.ListWorkspaceEnforcedPoliciesInput, ...func(*workspaces.Options)) *workspaces.ListWorkspaceEnforcedPoliciesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.ListWorkspaceEnforcedPoliciesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.ListWorkspaceEnforcedPoliciesInput, ...func(*workspaces.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2918,6 +4213,43 @@ func (_m *IClient) RevokeIpRules(ctx context.Context, params *workspaces.RevokeI
 	return r0, r1
 }
 
+// StartAgenticAccountSetup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartAgenticAccountSetup(ctx context.Context, params *workspaces.StartAgenticAccountSetupInput, optFns ...func(*workspaces.Options)) (*workspaces.StartAgenticAccountSetupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartAgenticAccountSetup")
+	}
+
+	var r0 *workspaces.StartAgenticAccountSetupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.StartAgenticAccountSetupInput, ...func(*workspaces.Options)) (*workspaces.StartAgenticAccountSetupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.StartAgenticAccountSetupInput, ...func(*workspaces.Options)) *workspaces.StartAgenticAccountSetupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.StartAgenticAccountSetupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.StartAgenticAccountSetupInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // StartWorkspaces provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) StartWorkspaces(ctx context.Context, params *workspaces.StartWorkspacesInput, optFns ...func(*workspaces.Options)) (*workspaces.StartWorkspacesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3169,6 +4501,43 @@ func (_m *IClient) TerminateWorkspacesPoolSession(ctx context.Context, params *w
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.TerminateWorkspacesPoolSessionInput, ...func(*workspaces.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateAgenticConnectorActivationStatus provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateAgenticConnectorActivationStatus(ctx context.Context, params *workspaces.UpdateAgenticConnectorActivationStatusInput, optFns ...func(*workspaces.Options)) (*workspaces.UpdateAgenticConnectorActivationStatusOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateAgenticConnectorActivationStatus")
+	}
+
+	var r0 *workspaces.UpdateAgenticConnectorActivationStatusOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.UpdateAgenticConnectorActivationStatusInput, ...func(*workspaces.Options)) (*workspaces.UpdateAgenticConnectorActivationStatusOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *workspaces.UpdateAgenticConnectorActivationStatusInput, ...func(*workspaces.Options)) *workspaces.UpdateAgenticConnectorActivationStatusOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*workspaces.UpdateAgenticConnectorActivationStatusOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *workspaces.UpdateAgenticConnectorActivationStatusInput, ...func(*workspaces.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

@@ -126,6 +126,43 @@ func (_m *IClient) BatchGetCalculatedAttributeForProfile(ctx context.Context, pa
 	return r0, r1
 }
 
+// BatchGetIntentForProfile provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetIntentForProfile(ctx context.Context, params *customerprofiles.BatchGetIntentForProfileInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.BatchGetIntentForProfileOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetIntentForProfile")
+	}
+
+	var r0 *customerprofiles.BatchGetIntentForProfileOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.BatchGetIntentForProfileInput, ...func(*customerprofiles.Options)) (*customerprofiles.BatchGetIntentForProfileOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.BatchGetIntentForProfileInput, ...func(*customerprofiles.Options)) *customerprofiles.BatchGetIntentForProfileOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.BatchGetIntentForProfileOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.BatchGetIntentForProfileInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // BatchGetProfile provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) BatchGetProfile(ctx context.Context, params *customerprofiles.BatchGetProfileInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.BatchGetProfileOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -977,6 +1014,43 @@ func (_m *IClient) DeleteIntegration(ctx context.Context, params *customerprofil
 	return r0, r1
 }
 
+// DeleteIntentDefinition provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteIntentDefinition(ctx context.Context, params *customerprofiles.DeleteIntentDefinitionInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.DeleteIntentDefinitionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteIntentDefinition")
+	}
+
+	var r0 *customerprofiles.DeleteIntentDefinitionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.DeleteIntentDefinitionInput, ...func(*customerprofiles.Options)) (*customerprofiles.DeleteIntentDefinitionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.DeleteIntentDefinitionInput, ...func(*customerprofiles.Options)) *customerprofiles.DeleteIntentDefinitionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.DeleteIntentDefinitionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.DeleteIntentDefinitionInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteProfile provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteProfile(ctx context.Context, params *customerprofiles.DeleteProfileInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.DeleteProfileOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1783,6 +1857,43 @@ func (_m *IClient) GetIntegration(ctx context.Context, params *customerprofiles.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.GetIntegrationInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetIntentDefinition provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetIntentDefinition(ctx context.Context, params *customerprofiles.GetIntentDefinitionInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.GetIntentDefinitionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetIntentDefinition")
+	}
+
+	var r0 *customerprofiles.GetIntentDefinitionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.GetIntentDefinitionInput, ...func(*customerprofiles.Options)) (*customerprofiles.GetIntentDefinitionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.GetIntentDefinitionInput, ...func(*customerprofiles.Options)) *customerprofiles.GetIntentDefinitionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.GetIntentDefinitionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.GetIntentDefinitionInput, ...func(*customerprofiles.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2901,6 +3012,43 @@ func (_m *IClient) ListIntegrations(ctx context.Context, params *customerprofile
 	return r0, r1
 }
 
+// ListIntentTypes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListIntentTypes(ctx context.Context, params *customerprofiles.ListIntentTypesInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.ListIntentTypesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListIntentTypes")
+	}
+
+	var r0 *customerprofiles.ListIntentTypesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.ListIntentTypesInput, ...func(*customerprofiles.Options)) (*customerprofiles.ListIntentTypesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.ListIntentTypesInput, ...func(*customerprofiles.Options)) *customerprofiles.ListIntentTypesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.ListIntentTypesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.ListIntentTypesInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListObjectTypeAttributeValues provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListObjectTypeAttributeValues(ctx context.Context, params *customerprofiles.ListObjectTypeAttributeValuesInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.ListObjectTypeAttributeValuesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3651,6 +3799,43 @@ func (_m *IClient) PutIntegration(ctx context.Context, params *customerprofiles.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.PutIntegrationInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutIntentDefinition provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutIntentDefinition(ctx context.Context, params *customerprofiles.PutIntentDefinitionInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.PutIntentDefinitionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutIntentDefinition")
+	}
+
+	var r0 *customerprofiles.PutIntentDefinitionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.PutIntentDefinitionInput, ...func(*customerprofiles.Options)) (*customerprofiles.PutIntentDefinitionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.PutIntentDefinitionInput, ...func(*customerprofiles.Options)) *customerprofiles.PutIntentDefinitionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.PutIntentDefinitionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.PutIntentDefinitionInput, ...func(*customerprofiles.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

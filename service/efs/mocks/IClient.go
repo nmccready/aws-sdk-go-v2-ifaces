@@ -89,6 +89,43 @@ func (_m *IClient) CreateFileSystem(ctx context.Context, params *efs.CreateFileS
 	return r0, r1
 }
 
+// CreateMountSession provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateMountSession(ctx context.Context, params *efs.CreateMountSessionInput, optFns ...func(*efs.Options)) (*efs.CreateMountSessionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateMountSession")
+	}
+
+	var r0 *efs.CreateMountSessionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *efs.CreateMountSessionInput, ...func(*efs.Options)) (*efs.CreateMountSessionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *efs.CreateMountSessionInput, ...func(*efs.Options)) *efs.CreateMountSessionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*efs.CreateMountSessionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *efs.CreateMountSessionInput, ...func(*efs.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateMountTarget provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateMountTarget(ctx context.Context, params *efs.CreateMountTargetInput, optFns ...func(*efs.Options)) (*efs.CreateMountTargetOutput, error) {
 	_va := make([]interface{}, len(optFns))

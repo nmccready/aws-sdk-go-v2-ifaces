@@ -242,6 +242,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestQuarantineRegisteredWorkload", func(t *testing.T) {
+        input := &agentregistrycontrol.QuarantineRegisteredWorkloadInput{}
+        output := &agentregistrycontrol.QuarantineRegisteredWorkloadOutput{}
+
+        mockClient.On("QuarantineRegisteredWorkload", ctx, input).Return(output, nil)
+
+        result, err := mockClient.QuarantineRegisteredWorkload(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestSubmitRegistryRecordForApproval", func(t *testing.T) {
         input := &agentregistrycontrol.SubmitRegistryRecordForApprovalInput{}
         output := &agentregistrycontrol.SubmitRegistryRecordForApprovalOutput{}
@@ -262,6 +275,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("TagResource", ctx, input).Return(output, nil)
 
         result, err := mockClient.TagResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUnquarantineRegisteredWorkload", func(t *testing.T) {
+        input := &agentregistrycontrol.UnquarantineRegisteredWorkloadInput{}
+        output := &agentregistrycontrol.UnquarantineRegisteredWorkloadOutput{}
+
+        mockClient.On("UnquarantineRegisteredWorkload", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UnquarantineRegisteredWorkload(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

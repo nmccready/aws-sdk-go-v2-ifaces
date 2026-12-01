@@ -237,6 +237,43 @@ func (_m *IClient) AcceptTransitGatewayPeeringAttachment(ctx context.Context, pa
 	return r0, r1
 }
 
+// AcceptTransitGatewaySseConnectAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AcceptTransitGatewaySseConnectAttachment(ctx context.Context, params *ec2.AcceptTransitGatewaySseConnectAttachmentInput, optFns ...func(*ec2.Options)) (*ec2.AcceptTransitGatewaySseConnectAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AcceptTransitGatewaySseConnectAttachment")
+	}
+
+	var r0 *ec2.AcceptTransitGatewaySseConnectAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.AcceptTransitGatewaySseConnectAttachmentInput, ...func(*ec2.Options)) (*ec2.AcceptTransitGatewaySseConnectAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.AcceptTransitGatewaySseConnectAttachmentInput, ...func(*ec2.Options)) *ec2.AcceptTransitGatewaySseConnectAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.AcceptTransitGatewaySseConnectAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.AcceptTransitGatewaySseConnectAttachmentInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AcceptTransitGatewayVpcAttachment provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AcceptTransitGatewayVpcAttachment(ctx context.Context, params *ec2.AcceptTransitGatewayVpcAttachmentInput, optFns ...func(*ec2.Options)) (*ec2.AcceptTransitGatewayVpcAttachmentOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -5047,6 +5084,117 @@ func (_m *IClient) CreateSecondaryNetwork(ctx context.Context, params *ec2.Creat
 	return r0, r1
 }
 
+// CreateSecondaryNetworkAcl provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSecondaryNetworkAcl(ctx context.Context, params *ec2.CreateSecondaryNetworkAclInput, optFns ...func(*ec2.Options)) (*ec2.CreateSecondaryNetworkAclOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSecondaryNetworkAcl")
+	}
+
+	var r0 *ec2.CreateSecondaryNetworkAclOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateSecondaryNetworkAclInput, ...func(*ec2.Options)) (*ec2.CreateSecondaryNetworkAclOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateSecondaryNetworkAclInput, ...func(*ec2.Options)) *ec2.CreateSecondaryNetworkAclOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateSecondaryNetworkAclOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateSecondaryNetworkAclInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateSecondaryNetworkAclAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSecondaryNetworkAclAssociation(ctx context.Context, params *ec2.CreateSecondaryNetworkAclAssociationInput, optFns ...func(*ec2.Options)) (*ec2.CreateSecondaryNetworkAclAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSecondaryNetworkAclAssociation")
+	}
+
+	var r0 *ec2.CreateSecondaryNetworkAclAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateSecondaryNetworkAclAssociationInput, ...func(*ec2.Options)) (*ec2.CreateSecondaryNetworkAclAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateSecondaryNetworkAclAssociationInput, ...func(*ec2.Options)) *ec2.CreateSecondaryNetworkAclAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateSecondaryNetworkAclAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateSecondaryNetworkAclAssociationInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateSecondaryNetworkAclEntries provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSecondaryNetworkAclEntries(ctx context.Context, params *ec2.CreateSecondaryNetworkAclEntriesInput, optFns ...func(*ec2.Options)) (*ec2.CreateSecondaryNetworkAclEntriesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSecondaryNetworkAclEntries")
+	}
+
+	var r0 *ec2.CreateSecondaryNetworkAclEntriesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) (*ec2.CreateSecondaryNetworkAclEntriesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) *ec2.CreateSecondaryNetworkAclEntriesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateSecondaryNetworkAclEntriesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateSecondarySubnet provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateSecondarySubnet(ctx context.Context, params *ec2.CreateSecondarySubnetInput, optFns ...func(*ec2.Options)) (*ec2.CreateSecondarySubnetOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -6223,6 +6371,228 @@ func (_m *IClient) CreateVerifiedAccessTrustProvider(ctx context.Context, params
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateVerifiedAccessTrustProviderInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateVirtualEdgeNetworkGateway provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateVirtualEdgeNetworkGateway(ctx context.Context, params *ec2.CreateVirtualEdgeNetworkGatewayInput, optFns ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateVirtualEdgeNetworkGateway")
+	}
+
+	var r0 *ec2.CreateVirtualEdgeNetworkGatewayOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayInput, ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayInput, ...func(*ec2.Options)) *ec2.CreateVirtualEdgeNetworkGatewayOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateVirtualEdgeNetworkGatewayOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateVirtualEdgeNetworkGatewayAllowedAdvertisement provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateVirtualEdgeNetworkGatewayAllowedAdvertisement(ctx context.Context, params *ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementInput, optFns ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateVirtualEdgeNetworkGatewayAllowedAdvertisement")
+	}
+
+	var r0 *ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementInput, ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementInput, ...func(*ec2.Options)) *ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayAllowedAdvertisementInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateVirtualEdgeNetworkGatewayRouteTable provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateVirtualEdgeNetworkGatewayRouteTable(ctx context.Context, params *ec2.CreateVirtualEdgeNetworkGatewayRouteTableInput, optFns ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayRouteTableOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateVirtualEdgeNetworkGatewayRouteTable")
+	}
+
+	var r0 *ec2.CreateVirtualEdgeNetworkGatewayRouteTableOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRouteTableInput, ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayRouteTableOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRouteTableInput, ...func(*ec2.Options)) *ec2.CreateVirtualEdgeNetworkGatewayRouteTableOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateVirtualEdgeNetworkGatewayRouteTableOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRouteTableInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateVirtualEdgeNetworkGatewayRouteTableAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateVirtualEdgeNetworkGatewayRouteTableAssociation(ctx context.Context, params *ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationInput, optFns ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateVirtualEdgeNetworkGatewayRouteTableAssociation")
+	}
+
+	var r0 *ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationInput, ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationInput, ...func(*ec2.Options)) *ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRouteTableAssociationInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateVirtualEdgeNetworkGatewayRoutes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateVirtualEdgeNetworkGatewayRoutes(ctx context.Context, params *ec2.CreateVirtualEdgeNetworkGatewayRoutesInput, optFns ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayRoutesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateVirtualEdgeNetworkGatewayRoutes")
+	}
+
+	var r0 *ec2.CreateVirtualEdgeNetworkGatewayRoutesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkGatewayRoutesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) *ec2.CreateVirtualEdgeNetworkGatewayRoutesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateVirtualEdgeNetworkGatewayRoutesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateVirtualEdgeNetworkRouteServerPeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateVirtualEdgeNetworkRouteServerPeer(ctx context.Context, params *ec2.CreateVirtualEdgeNetworkRouteServerPeerInput, optFns ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkRouteServerPeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateVirtualEdgeNetworkRouteServerPeer")
+	}
+
+	var r0 *ec2.CreateVirtualEdgeNetworkRouteServerPeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkRouteServerPeerInput, ...func(*ec2.Options)) (*ec2.CreateVirtualEdgeNetworkRouteServerPeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.CreateVirtualEdgeNetworkRouteServerPeerInput, ...func(*ec2.Options)) *ec2.CreateVirtualEdgeNetworkRouteServerPeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.CreateVirtualEdgeNetworkRouteServerPeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.CreateVirtualEdgeNetworkRouteServerPeerInput, ...func(*ec2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -8821,6 +9191,117 @@ func (_m *IClient) DeleteSecondaryNetwork(ctx context.Context, params *ec2.Delet
 	return r0, r1
 }
 
+// DeleteSecondaryNetworkAcl provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSecondaryNetworkAcl(ctx context.Context, params *ec2.DeleteSecondaryNetworkAclInput, optFns ...func(*ec2.Options)) (*ec2.DeleteSecondaryNetworkAclOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSecondaryNetworkAcl")
+	}
+
+	var r0 *ec2.DeleteSecondaryNetworkAclOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteSecondaryNetworkAclInput, ...func(*ec2.Options)) (*ec2.DeleteSecondaryNetworkAclOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteSecondaryNetworkAclInput, ...func(*ec2.Options)) *ec2.DeleteSecondaryNetworkAclOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteSecondaryNetworkAclOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteSecondaryNetworkAclInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteSecondaryNetworkAclAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSecondaryNetworkAclAssociation(ctx context.Context, params *ec2.DeleteSecondaryNetworkAclAssociationInput, optFns ...func(*ec2.Options)) (*ec2.DeleteSecondaryNetworkAclAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSecondaryNetworkAclAssociation")
+	}
+
+	var r0 *ec2.DeleteSecondaryNetworkAclAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteSecondaryNetworkAclAssociationInput, ...func(*ec2.Options)) (*ec2.DeleteSecondaryNetworkAclAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteSecondaryNetworkAclAssociationInput, ...func(*ec2.Options)) *ec2.DeleteSecondaryNetworkAclAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteSecondaryNetworkAclAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteSecondaryNetworkAclAssociationInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteSecondaryNetworkAclEntries provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSecondaryNetworkAclEntries(ctx context.Context, params *ec2.DeleteSecondaryNetworkAclEntriesInput, optFns ...func(*ec2.Options)) (*ec2.DeleteSecondaryNetworkAclEntriesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSecondaryNetworkAclEntries")
+	}
+
+	var r0 *ec2.DeleteSecondaryNetworkAclEntriesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) (*ec2.DeleteSecondaryNetworkAclEntriesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) *ec2.DeleteSecondaryNetworkAclEntriesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteSecondaryNetworkAclEntriesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteSecondarySubnet provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteSecondarySubnet(ctx context.Context, params *ec2.DeleteSecondarySubnetInput, optFns ...func(*ec2.Options)) (*ec2.DeleteSecondarySubnetOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -9960,6 +10441,228 @@ func (_m *IClient) DeleteVerifiedAccessTrustProvider(ctx context.Context, params
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteVerifiedAccessTrustProviderInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteVirtualEdgeNetworkGateway provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteVirtualEdgeNetworkGateway(ctx context.Context, params *ec2.DeleteVirtualEdgeNetworkGatewayInput, optFns ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteVirtualEdgeNetworkGateway")
+	}
+
+	var r0 *ec2.DeleteVirtualEdgeNetworkGatewayOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayInput, ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayInput, ...func(*ec2.Options)) *ec2.DeleteVirtualEdgeNetworkGatewayOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteVirtualEdgeNetworkGatewayOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement(ctx context.Context, params *ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementInput, optFns ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement")
+	}
+
+	var r0 *ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementInput, ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementInput, ...func(*ec2.Options)) *ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisementInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteVirtualEdgeNetworkGatewayRouteTable provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteVirtualEdgeNetworkGatewayRouteTable(ctx context.Context, params *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableInput, optFns ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayRouteTableOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteVirtualEdgeNetworkGatewayRouteTable")
+	}
+
+	var r0 *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableInput, ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayRouteTableOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableInput, ...func(*ec2.Options)) *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteVirtualEdgeNetworkGatewayRouteTableOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteVirtualEdgeNetworkGatewayRouteTableAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteVirtualEdgeNetworkGatewayRouteTableAssociation(ctx context.Context, params *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationInput, optFns ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteVirtualEdgeNetworkGatewayRouteTableAssociation")
+	}
+
+	var r0 *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationInput, ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationInput, ...func(*ec2.Options)) *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRouteTableAssociationInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteVirtualEdgeNetworkGatewayRoutes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteVirtualEdgeNetworkGatewayRoutes(ctx context.Context, params *ec2.DeleteVirtualEdgeNetworkGatewayRoutesInput, optFns ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayRoutesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteVirtualEdgeNetworkGatewayRoutes")
+	}
+
+	var r0 *ec2.DeleteVirtualEdgeNetworkGatewayRoutesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkGatewayRoutesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) *ec2.DeleteVirtualEdgeNetworkGatewayRoutesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteVirtualEdgeNetworkGatewayRoutesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteVirtualEdgeNetworkRouteServerPeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteVirtualEdgeNetworkRouteServerPeer(ctx context.Context, params *ec2.DeleteVirtualEdgeNetworkRouteServerPeerInput, optFns ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkRouteServerPeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteVirtualEdgeNetworkRouteServerPeer")
+	}
+
+	var r0 *ec2.DeleteVirtualEdgeNetworkRouteServerPeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkRouteServerPeerInput, ...func(*ec2.Options)) (*ec2.DeleteVirtualEdgeNetworkRouteServerPeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkRouteServerPeerInput, ...func(*ec2.Options)) *ec2.DeleteVirtualEdgeNetworkRouteServerPeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DeleteVirtualEdgeNetworkRouteServerPeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DeleteVirtualEdgeNetworkRouteServerPeerInput, ...func(*ec2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -15629,6 +16332,117 @@ func (_m *IClient) DescribeSecondaryInterfaces(ctx context.Context, params *ec2.
 	return r0, r1
 }
 
+// DescribeSecondaryNetworkAclAssociations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeSecondaryNetworkAclAssociations(ctx context.Context, params *ec2.DescribeSecondaryNetworkAclAssociationsInput, optFns ...func(*ec2.Options)) (*ec2.DescribeSecondaryNetworkAclAssociationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeSecondaryNetworkAclAssociations")
+	}
+
+	var r0 *ec2.DescribeSecondaryNetworkAclAssociationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeSecondaryNetworkAclAssociationsInput, ...func(*ec2.Options)) (*ec2.DescribeSecondaryNetworkAclAssociationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeSecondaryNetworkAclAssociationsInput, ...func(*ec2.Options)) *ec2.DescribeSecondaryNetworkAclAssociationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeSecondaryNetworkAclAssociationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeSecondaryNetworkAclAssociationsInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeSecondaryNetworkAclEntries provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeSecondaryNetworkAclEntries(ctx context.Context, params *ec2.DescribeSecondaryNetworkAclEntriesInput, optFns ...func(*ec2.Options)) (*ec2.DescribeSecondaryNetworkAclEntriesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeSecondaryNetworkAclEntries")
+	}
+
+	var r0 *ec2.DescribeSecondaryNetworkAclEntriesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) (*ec2.DescribeSecondaryNetworkAclEntriesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) *ec2.DescribeSecondaryNetworkAclEntriesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeSecondaryNetworkAclEntriesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeSecondaryNetworkAclEntriesInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeSecondaryNetworkAcls provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeSecondaryNetworkAcls(ctx context.Context, params *ec2.DescribeSecondaryNetworkAclsInput, optFns ...func(*ec2.Options)) (*ec2.DescribeSecondaryNetworkAclsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeSecondaryNetworkAcls")
+	}
+
+	var r0 *ec2.DescribeSecondaryNetworkAclsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeSecondaryNetworkAclsInput, ...func(*ec2.Options)) (*ec2.DescribeSecondaryNetworkAclsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeSecondaryNetworkAclsInput, ...func(*ec2.Options)) *ec2.DescribeSecondaryNetworkAclsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeSecondaryNetworkAclsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeSecondaryNetworkAclsInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DescribeSecondaryNetworks provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DescribeSecondaryNetworks(ctx context.Context, params *ec2.DescribeSecondaryNetworksInput, optFns ...func(*ec2.Options)) (*ec2.DescribeSecondaryNetworksOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -17175,6 +17989,302 @@ func (_m *IClient) DescribeVerifiedAccessTrustProviders(ctx context.Context, par
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVerifiedAccessTrustProvidersInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisementsInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkGatewayRouteTableAssociations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkGatewayRouteTableAssociations(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkGatewayRouteTableAssociations")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableAssociationsInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkGatewayRouteTableFib provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkGatewayRouteTableFib(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkGatewayRouteTableFib")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableFibInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkGatewayRouteTableRib provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkGatewayRouteTableRib(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkGatewayRouteTableRib")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTableRibInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkGatewayRouteTables provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkGatewayRouteTables(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkGatewayRouteTables")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRouteTablesInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkGatewayRoutes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkGatewayRoutes(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkGatewayRoutesInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRoutesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkGatewayRoutes")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkGatewayRoutesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewayRoutesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkGatewayRoutesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkGatewayRoutesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewayRoutesInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkGateways provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkGateways(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkGatewaysInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewaysOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkGateways")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkGatewaysOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewaysInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkGatewaysOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewaysInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkGatewaysOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkGatewaysOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkGatewaysInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeVirtualEdgeNetworkRouteServerPeers provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeVirtualEdgeNetworkRouteServerPeers(ctx context.Context, params *ec2.DescribeVirtualEdgeNetworkRouteServerPeersInput, optFns ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkRouteServerPeersOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeVirtualEdgeNetworkRouteServerPeers")
+	}
+
+	var r0 *ec2.DescribeVirtualEdgeNetworkRouteServerPeersOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkRouteServerPeersInput, ...func(*ec2.Options)) (*ec2.DescribeVirtualEdgeNetworkRouteServerPeersOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkRouteServerPeersInput, ...func(*ec2.Options)) *ec2.DescribeVirtualEdgeNetworkRouteServerPeersOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DescribeVirtualEdgeNetworkRouteServerPeersOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DescribeVirtualEdgeNetworkRouteServerPeersInput, ...func(*ec2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -20949,6 +22059,43 @@ func (_m *IClient) ExportVerifiedAccessInstanceClientConfiguration(ctx context.C
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ec2.ExportVerifiedAccessInstanceClientConfigurationInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// FailoverVolumes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) FailoverVolumes(ctx context.Context, params *ec2.FailoverVolumesInput, optFns ...func(*ec2.Options)) (*ec2.FailoverVolumesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for FailoverVolumes")
+	}
+
+	var r0 *ec2.FailoverVolumesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.FailoverVolumesInput, ...func(*ec2.Options)) (*ec2.FailoverVolumesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.FailoverVolumesInput, ...func(*ec2.Options)) *ec2.FailoverVolumesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.FailoverVolumesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.FailoverVolumesInput, ...func(*ec2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -28515,6 +29662,43 @@ func (_m *IClient) RejectTransitGatewayPeeringAttachment(ctx context.Context, pa
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ec2.RejectTransitGatewayPeeringAttachmentInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// RejectTransitGatewaySseConnectAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RejectTransitGatewaySseConnectAttachment(ctx context.Context, params *ec2.RejectTransitGatewaySseConnectAttachmentInput, optFns ...func(*ec2.Options)) (*ec2.RejectTransitGatewaySseConnectAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RejectTransitGatewaySseConnectAttachment")
+	}
+
+	var r0 *ec2.RejectTransitGatewaySseConnectAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.RejectTransitGatewaySseConnectAttachmentInput, ...func(*ec2.Options)) (*ec2.RejectTransitGatewaySseConnectAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.RejectTransitGatewaySseConnectAttachmentInput, ...func(*ec2.Options)) *ec2.RejectTransitGatewaySseConnectAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.RejectTransitGatewaySseConnectAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.RejectTransitGatewaySseConnectAttachmentInput, ...func(*ec2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

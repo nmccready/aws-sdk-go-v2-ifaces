@@ -41,6 +41,7 @@ type IClient interface {
  GetNotebookMetadata(ctx context.Context, params *GetNotebookMetadataInput, optFns ...func(*Options)) (*GetNotebookMetadataOutput, error) 
  GetPreparedStatement(ctx context.Context, params *GetPreparedStatementInput, optFns ...func(*Options)) (*GetPreparedStatementOutput, error) 
  GetQueryExecution(ctx context.Context, params *GetQueryExecutionInput, optFns ...func(*Options)) (*GetQueryExecutionOutput, error) 
+ GetQueryResultStream(ctx context.Context, params *GetQueryResultStreamInput, optFns ...func(*Options)) (*GetQueryResultStreamOutput, error) 
  GetQueryResults(ctx context.Context, params *GetQueryResultsInput, optFns ...func(*Options)) (*GetQueryResultsOutput, error) 
  GetQueryRuntimeStatistics(ctx context.Context, params *GetQueryRuntimeStatisticsInput, optFns ...func(*Options)) (*GetQueryRuntimeStatisticsOutput, error) 
  GetResourceDashboard(ctx context.Context, params *GetResourceDashboardInput, optFns ...func(*Options)) (*GetResourceDashboardOutput, error) 

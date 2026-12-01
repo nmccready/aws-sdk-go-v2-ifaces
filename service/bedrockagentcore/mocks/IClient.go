@@ -15,6 +15,43 @@ type IClient struct {
 	mock.Mock
 }
 
+// AuthorizePaymentIntent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AuthorizePaymentIntent(ctx context.Context, params *bedrockagentcore.AuthorizePaymentIntentInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.AuthorizePaymentIntentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AuthorizePaymentIntent")
+	}
+
+	var r0 *bedrockagentcore.AuthorizePaymentIntentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.AuthorizePaymentIntentInput, ...func(*bedrockagentcore.Options)) (*bedrockagentcore.AuthorizePaymentIntentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.AuthorizePaymentIntentInput, ...func(*bedrockagentcore.Options)) *bedrockagentcore.AuthorizePaymentIntentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*bedrockagentcore.AuthorizePaymentIntentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.AuthorizePaymentIntentInput, ...func(*bedrockagentcore.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // BatchCreateMemoryRecords provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) BatchCreateMemoryRecords(ctx context.Context, params *bedrockagentcore.BatchCreateMemoryRecordsInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.BatchCreateMemoryRecordsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -126,6 +163,80 @@ func (_m *IClient) BatchUpdateMemoryRecords(ctx context.Context, params *bedrock
 	return r0, r1
 }
 
+// CancelPaymentIntent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CancelPaymentIntent(ctx context.Context, params *bedrockagentcore.CancelPaymentIntentInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CancelPaymentIntentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CancelPaymentIntent")
+	}
+
+	var r0 *bedrockagentcore.CancelPaymentIntentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CancelPaymentIntentInput, ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CancelPaymentIntentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CancelPaymentIntentInput, ...func(*bedrockagentcore.Options)) *bedrockagentcore.CancelPaymentIntentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*bedrockagentcore.CancelPaymentIntentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.CancelPaymentIntentInput, ...func(*bedrockagentcore.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CapturePaymentIntent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CapturePaymentIntent(ctx context.Context, params *bedrockagentcore.CapturePaymentIntentInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CapturePaymentIntentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CapturePaymentIntent")
+	}
+
+	var r0 *bedrockagentcore.CapturePaymentIntentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CapturePaymentIntentInput, ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CapturePaymentIntentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CapturePaymentIntentInput, ...func(*bedrockagentcore.Options)) *bedrockagentcore.CapturePaymentIntentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*bedrockagentcore.CapturePaymentIntentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.CapturePaymentIntentInput, ...func(*bedrockagentcore.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CompleteResourceTokenAuth provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CompleteResourceTokenAuth(ctx context.Context, params *bedrockagentcore.CompleteResourceTokenAuthInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CompleteResourceTokenAuthOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -200,6 +311,43 @@ func (_m *IClient) CreateABTest(ctx context.Context, params *bedrockagentcore.Cr
 	return r0, r1
 }
 
+// CreateBuyerApprovalUrl provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateBuyerApprovalUrl(ctx context.Context, params *bedrockagentcore.CreateBuyerApprovalUrlInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CreateBuyerApprovalUrlOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateBuyerApprovalUrl")
+	}
+
+	var r0 *bedrockagentcore.CreateBuyerApprovalUrlOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CreateBuyerApprovalUrlInput, ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CreateBuyerApprovalUrlOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CreateBuyerApprovalUrlInput, ...func(*bedrockagentcore.Options)) *bedrockagentcore.CreateBuyerApprovalUrlOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*bedrockagentcore.CreateBuyerApprovalUrlOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.CreateBuyerApprovalUrlInput, ...func(*bedrockagentcore.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateEvent provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateEvent(ctx context.Context, params *bedrockagentcore.CreateEventInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CreateEventOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -266,6 +414,43 @@ func (_m *IClient) CreatePaymentInstrument(ctx context.Context, params *bedrocka
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.CreatePaymentInstrumentInput, ...func(*bedrockagentcore.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreatePaymentIntent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreatePaymentIntent(ctx context.Context, params *bedrockagentcore.CreatePaymentIntentInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CreatePaymentIntentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreatePaymentIntent")
+	}
+
+	var r0 *bedrockagentcore.CreatePaymentIntentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CreatePaymentIntentInput, ...func(*bedrockagentcore.Options)) (*bedrockagentcore.CreatePaymentIntentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.CreatePaymentIntentInput, ...func(*bedrockagentcore.Options)) *bedrockagentcore.CreatePaymentIntentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*bedrockagentcore.CreatePaymentIntentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.CreatePaymentIntentInput, ...func(*bedrockagentcore.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1088,6 +1273,43 @@ func (_m *IClient) GetPaymentInstrumentBalance(ctx context.Context, params *bedr
 	return r0, r1
 }
 
+// GetPaymentIntent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPaymentIntent(ctx context.Context, params *bedrockagentcore.GetPaymentIntentInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.GetPaymentIntentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPaymentIntent")
+	}
+
+	var r0 *bedrockagentcore.GetPaymentIntentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.GetPaymentIntentInput, ...func(*bedrockagentcore.Options)) (*bedrockagentcore.GetPaymentIntentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.GetPaymentIntentInput, ...func(*bedrockagentcore.Options)) *bedrockagentcore.GetPaymentIntentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*bedrockagentcore.GetPaymentIntentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.GetPaymentIntentInput, ...func(*bedrockagentcore.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetPaymentSession provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetPaymentSession(ctx context.Context, params *bedrockagentcore.GetPaymentSessionInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.GetPaymentSessionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1413,6 +1635,43 @@ func (_m *IClient) IngestData(ctx context.Context, params *bedrockagentcore.Inge
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.IngestDataInput, ...func(*bedrockagentcore.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// InitiatePaymentIntent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) InitiatePaymentIntent(ctx context.Context, params *bedrockagentcore.InitiatePaymentIntentInput, optFns ...func(*bedrockagentcore.Options)) (*bedrockagentcore.InitiatePaymentIntentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for InitiatePaymentIntent")
+	}
+
+	var r0 *bedrockagentcore.InitiatePaymentIntentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.InitiatePaymentIntentInput, ...func(*bedrockagentcore.Options)) (*bedrockagentcore.InitiatePaymentIntentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *bedrockagentcore.InitiatePaymentIntentInput, ...func(*bedrockagentcore.Options)) *bedrockagentcore.InitiatePaymentIntentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*bedrockagentcore.InitiatePaymentIntentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *bedrockagentcore.InitiatePaymentIntentInput, ...func(*bedrockagentcore.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

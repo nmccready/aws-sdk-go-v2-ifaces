@@ -34,6 +34,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAuthorizePaymentIntent", func(t *testing.T) {
+        input := &bedrockagentcore.AuthorizePaymentIntentInput{}
+        output := &bedrockagentcore.AuthorizePaymentIntentOutput{}
+
+        mockClient.On("AuthorizePaymentIntent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AuthorizePaymentIntent(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestBatchCreateMemoryRecords", func(t *testing.T) {
         input := &bedrockagentcore.BatchCreateMemoryRecordsInput{}
         output := &bedrockagentcore.BatchCreateMemoryRecordsOutput{}
@@ -73,6 +86,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCancelPaymentIntent", func(t *testing.T) {
+        input := &bedrockagentcore.CancelPaymentIntentInput{}
+        output := &bedrockagentcore.CancelPaymentIntentOutput{}
+
+        mockClient.On("CancelPaymentIntent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CancelPaymentIntent(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCapturePaymentIntent", func(t *testing.T) {
+        input := &bedrockagentcore.CapturePaymentIntentInput{}
+        output := &bedrockagentcore.CapturePaymentIntentOutput{}
+
+        mockClient.On("CapturePaymentIntent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CapturePaymentIntent(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCompleteResourceTokenAuth", func(t *testing.T) {
         input := &bedrockagentcore.CompleteResourceTokenAuthInput{}
         output := &bedrockagentcore.CompleteResourceTokenAuthOutput{}
@@ -99,6 +138,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateBuyerApprovalUrl", func(t *testing.T) {
+        input := &bedrockagentcore.CreateBuyerApprovalUrlInput{}
+        output := &bedrockagentcore.CreateBuyerApprovalUrlOutput{}
+
+        mockClient.On("CreateBuyerApprovalUrl", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateBuyerApprovalUrl(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateEvent", func(t *testing.T) {
         input := &bedrockagentcore.CreateEventInput{}
         output := &bedrockagentcore.CreateEventOutput{}
@@ -119,6 +171,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreatePaymentInstrument", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreatePaymentInstrument(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreatePaymentIntent", func(t *testing.T) {
+        input := &bedrockagentcore.CreatePaymentIntentInput{}
+        output := &bedrockagentcore.CreatePaymentIntentOutput{}
+
+        mockClient.On("CreatePaymentIntent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreatePaymentIntent(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -411,6 +476,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetPaymentIntent", func(t *testing.T) {
+        input := &bedrockagentcore.GetPaymentIntentInput{}
+        output := &bedrockagentcore.GetPaymentIntentOutput{}
+
+        mockClient.On("GetPaymentIntent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPaymentIntent(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetPaymentSession", func(t *testing.T) {
         input := &bedrockagentcore.GetPaymentSessionInput{}
         output := &bedrockagentcore.GetPaymentSessionOutput{}
@@ -522,6 +600,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("IngestData", ctx, input).Return(output, nil)
 
         result, err := mockClient.IngestData(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestInitiatePaymentIntent", func(t *testing.T) {
+        input := &bedrockagentcore.InitiatePaymentIntentInput{}
+        output := &bedrockagentcore.InitiatePaymentIntentOutput{}
+
+        mockClient.On("InitiatePaymentIntent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.InitiatePaymentIntent(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

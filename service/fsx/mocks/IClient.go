@@ -237,6 +237,43 @@ func (_m *IClient) CreateBackup(ctx context.Context, params *fsx.CreateBackupInp
 	return r0, r1
 }
 
+// CreateClusterPeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateClusterPeer(ctx context.Context, params *fsx.CreateClusterPeerInput, optFns ...func(*fsx.Options)) (*fsx.CreateClusterPeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateClusterPeer")
+	}
+
+	var r0 *fsx.CreateClusterPeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateClusterPeerInput, ...func(*fsx.Options)) (*fsx.CreateClusterPeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateClusterPeerInput, ...func(*fsx.Options)) *fsx.CreateClusterPeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.CreateClusterPeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.CreateClusterPeerInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateDataRepositoryAssociation provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateDataRepositoryAssociation(ctx context.Context, params *fsx.CreateDataRepositoryAssociationInput, optFns ...func(*fsx.Options)) (*fsx.CreateDataRepositoryAssociationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -422,6 +459,80 @@ func (_m *IClient) CreateFileSystemFromBackup(ctx context.Context, params *fsx.C
 	return r0, r1
 }
 
+// CreateSnapmirrorPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSnapmirrorPolicy(ctx context.Context, params *fsx.CreateSnapmirrorPolicyInput, optFns ...func(*fsx.Options)) (*fsx.CreateSnapmirrorPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSnapmirrorPolicy")
+	}
+
+	var r0 *fsx.CreateSnapmirrorPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateSnapmirrorPolicyInput, ...func(*fsx.Options)) (*fsx.CreateSnapmirrorPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateSnapmirrorPolicyInput, ...func(*fsx.Options)) *fsx.CreateSnapmirrorPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.CreateSnapmirrorPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.CreateSnapmirrorPolicyInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateSnapmirrorRelationship provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSnapmirrorRelationship(ctx context.Context, params *fsx.CreateSnapmirrorRelationshipInput, optFns ...func(*fsx.Options)) (*fsx.CreateSnapmirrorRelationshipOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSnapmirrorRelationship")
+	}
+
+	var r0 *fsx.CreateSnapmirrorRelationshipOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateSnapmirrorRelationshipInput, ...func(*fsx.Options)) (*fsx.CreateSnapmirrorRelationshipOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateSnapmirrorRelationshipInput, ...func(*fsx.Options)) *fsx.CreateSnapmirrorRelationshipOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.CreateSnapmirrorRelationshipOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.CreateSnapmirrorRelationshipInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateSnapshot provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateSnapshot(ctx context.Context, params *fsx.CreateSnapshotInput, optFns ...func(*fsx.Options)) (*fsx.CreateSnapshotOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -459,6 +570,43 @@ func (_m *IClient) CreateSnapshot(ctx context.Context, params *fsx.CreateSnapsho
 	return r0, r1
 }
 
+// CreateSnapshotPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateSnapshotPolicy(ctx context.Context, params *fsx.CreateSnapshotPolicyInput, optFns ...func(*fsx.Options)) (*fsx.CreateSnapshotPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateSnapshotPolicy")
+	}
+
+	var r0 *fsx.CreateSnapshotPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateSnapshotPolicyInput, ...func(*fsx.Options)) (*fsx.CreateSnapshotPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateSnapshotPolicyInput, ...func(*fsx.Options)) *fsx.CreateSnapshotPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.CreateSnapshotPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.CreateSnapshotPolicyInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateStorageVirtualMachine provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateStorageVirtualMachine(ctx context.Context, params *fsx.CreateStorageVirtualMachineInput, optFns ...func(*fsx.Options)) (*fsx.CreateStorageVirtualMachineOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -488,6 +636,43 @@ func (_m *IClient) CreateStorageVirtualMachine(ctx context.Context, params *fsx.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *fsx.CreateStorageVirtualMachineInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateStorageVirtualMachinePeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateStorageVirtualMachinePeer(ctx context.Context, params *fsx.CreateStorageVirtualMachinePeerInput, optFns ...func(*fsx.Options)) (*fsx.CreateStorageVirtualMachinePeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateStorageVirtualMachinePeer")
+	}
+
+	var r0 *fsx.CreateStorageVirtualMachinePeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateStorageVirtualMachinePeerInput, ...func(*fsx.Options)) (*fsx.CreateStorageVirtualMachinePeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.CreateStorageVirtualMachinePeerInput, ...func(*fsx.Options)) *fsx.CreateStorageVirtualMachinePeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.CreateStorageVirtualMachinePeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.CreateStorageVirtualMachinePeerInput, ...func(*fsx.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -607,6 +792,43 @@ func (_m *IClient) DeleteBackup(ctx context.Context, params *fsx.DeleteBackupInp
 	return r0, r1
 }
 
+// DeleteClusterPeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteClusterPeer(ctx context.Context, params *fsx.DeleteClusterPeerInput, optFns ...func(*fsx.Options)) (*fsx.DeleteClusterPeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteClusterPeer")
+	}
+
+	var r0 *fsx.DeleteClusterPeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteClusterPeerInput, ...func(*fsx.Options)) (*fsx.DeleteClusterPeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteClusterPeerInput, ...func(*fsx.Options)) *fsx.DeleteClusterPeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DeleteClusterPeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DeleteClusterPeerInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteDataRepositoryAssociation provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteDataRepositoryAssociation(ctx context.Context, params *fsx.DeleteDataRepositoryAssociationInput, optFns ...func(*fsx.Options)) (*fsx.DeleteDataRepositoryAssociationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -718,6 +940,80 @@ func (_m *IClient) DeleteFileSystem(ctx context.Context, params *fsx.DeleteFileS
 	return r0, r1
 }
 
+// DeleteSnapmirrorPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSnapmirrorPolicy(ctx context.Context, params *fsx.DeleteSnapmirrorPolicyInput, optFns ...func(*fsx.Options)) (*fsx.DeleteSnapmirrorPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSnapmirrorPolicy")
+	}
+
+	var r0 *fsx.DeleteSnapmirrorPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteSnapmirrorPolicyInput, ...func(*fsx.Options)) (*fsx.DeleteSnapmirrorPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteSnapmirrorPolicyInput, ...func(*fsx.Options)) *fsx.DeleteSnapmirrorPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DeleteSnapmirrorPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DeleteSnapmirrorPolicyInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteSnapmirrorRelationship provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSnapmirrorRelationship(ctx context.Context, params *fsx.DeleteSnapmirrorRelationshipInput, optFns ...func(*fsx.Options)) (*fsx.DeleteSnapmirrorRelationshipOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSnapmirrorRelationship")
+	}
+
+	var r0 *fsx.DeleteSnapmirrorRelationshipOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteSnapmirrorRelationshipInput, ...func(*fsx.Options)) (*fsx.DeleteSnapmirrorRelationshipOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteSnapmirrorRelationshipInput, ...func(*fsx.Options)) *fsx.DeleteSnapmirrorRelationshipOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DeleteSnapmirrorRelationshipOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DeleteSnapmirrorRelationshipInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteSnapshot provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteSnapshot(ctx context.Context, params *fsx.DeleteSnapshotInput, optFns ...func(*fsx.Options)) (*fsx.DeleteSnapshotOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -755,6 +1051,43 @@ func (_m *IClient) DeleteSnapshot(ctx context.Context, params *fsx.DeleteSnapsho
 	return r0, r1
 }
 
+// DeleteSnapshotPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteSnapshotPolicy(ctx context.Context, params *fsx.DeleteSnapshotPolicyInput, optFns ...func(*fsx.Options)) (*fsx.DeleteSnapshotPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteSnapshotPolicy")
+	}
+
+	var r0 *fsx.DeleteSnapshotPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteSnapshotPolicyInput, ...func(*fsx.Options)) (*fsx.DeleteSnapshotPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteSnapshotPolicyInput, ...func(*fsx.Options)) *fsx.DeleteSnapshotPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DeleteSnapshotPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DeleteSnapshotPolicyInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteStorageVirtualMachine provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteStorageVirtualMachine(ctx context.Context, params *fsx.DeleteStorageVirtualMachineInput, optFns ...func(*fsx.Options)) (*fsx.DeleteStorageVirtualMachineOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -784,6 +1117,43 @@ func (_m *IClient) DeleteStorageVirtualMachine(ctx context.Context, params *fsx.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DeleteStorageVirtualMachineInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteStorageVirtualMachinePeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteStorageVirtualMachinePeer(ctx context.Context, params *fsx.DeleteStorageVirtualMachinePeerInput, optFns ...func(*fsx.Options)) (*fsx.DeleteStorageVirtualMachinePeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteStorageVirtualMachinePeer")
+	}
+
+	var r0 *fsx.DeleteStorageVirtualMachinePeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteStorageVirtualMachinePeerInput, ...func(*fsx.Options)) (*fsx.DeleteStorageVirtualMachinePeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DeleteStorageVirtualMachinePeerInput, ...func(*fsx.Options)) *fsx.DeleteStorageVirtualMachinePeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DeleteStorageVirtualMachinePeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DeleteStorageVirtualMachinePeerInput, ...func(*fsx.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -858,6 +1228,43 @@ func (_m *IClient) DescribeBackups(ctx context.Context, params *fsx.DescribeBack
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DescribeBackupsInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeClusterPeers provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeClusterPeers(ctx context.Context, params *fsx.DescribeClusterPeersInput, optFns ...func(*fsx.Options)) (*fsx.DescribeClusterPeersOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeClusterPeers")
+	}
+
+	var r0 *fsx.DescribeClusterPeersOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeClusterPeersInput, ...func(*fsx.Options)) (*fsx.DescribeClusterPeersOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeClusterPeersInput, ...func(*fsx.Options)) *fsx.DescribeClusterPeersOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DescribeClusterPeersOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DescribeClusterPeersInput, ...func(*fsx.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1125,6 +1532,117 @@ func (_m *IClient) DescribeSharedVpcConfiguration(ctx context.Context, params *f
 	return r0, r1
 }
 
+// DescribeSnapmirrorPolicies provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeSnapmirrorPolicies(ctx context.Context, params *fsx.DescribeSnapmirrorPoliciesInput, optFns ...func(*fsx.Options)) (*fsx.DescribeSnapmirrorPoliciesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeSnapmirrorPolicies")
+	}
+
+	var r0 *fsx.DescribeSnapmirrorPoliciesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeSnapmirrorPoliciesInput, ...func(*fsx.Options)) (*fsx.DescribeSnapmirrorPoliciesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeSnapmirrorPoliciesInput, ...func(*fsx.Options)) *fsx.DescribeSnapmirrorPoliciesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DescribeSnapmirrorPoliciesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DescribeSnapmirrorPoliciesInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeSnapmirrorRelationships provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeSnapmirrorRelationships(ctx context.Context, params *fsx.DescribeSnapmirrorRelationshipsInput, optFns ...func(*fsx.Options)) (*fsx.DescribeSnapmirrorRelationshipsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeSnapmirrorRelationships")
+	}
+
+	var r0 *fsx.DescribeSnapmirrorRelationshipsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeSnapmirrorRelationshipsInput, ...func(*fsx.Options)) (*fsx.DescribeSnapmirrorRelationshipsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeSnapmirrorRelationshipsInput, ...func(*fsx.Options)) *fsx.DescribeSnapmirrorRelationshipsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DescribeSnapmirrorRelationshipsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DescribeSnapmirrorRelationshipsInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeSnapshotPolicies provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeSnapshotPolicies(ctx context.Context, params *fsx.DescribeSnapshotPoliciesInput, optFns ...func(*fsx.Options)) (*fsx.DescribeSnapshotPoliciesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeSnapshotPolicies")
+	}
+
+	var r0 *fsx.DescribeSnapshotPoliciesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeSnapshotPoliciesInput, ...func(*fsx.Options)) (*fsx.DescribeSnapshotPoliciesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeSnapshotPoliciesInput, ...func(*fsx.Options)) *fsx.DescribeSnapshotPoliciesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DescribeSnapshotPoliciesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DescribeSnapshotPoliciesInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DescribeSnapshots provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DescribeSnapshots(ctx context.Context, params *fsx.DescribeSnapshotsInput, optFns ...func(*fsx.Options)) (*fsx.DescribeSnapshotsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1154,6 +1672,43 @@ func (_m *IClient) DescribeSnapshots(ctx context.Context, params *fsx.DescribeSn
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DescribeSnapshotsInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeStorageVirtualMachinePeers provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeStorageVirtualMachinePeers(ctx context.Context, params *fsx.DescribeStorageVirtualMachinePeersInput, optFns ...func(*fsx.Options)) (*fsx.DescribeStorageVirtualMachinePeersOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeStorageVirtualMachinePeers")
+	}
+
+	var r0 *fsx.DescribeStorageVirtualMachinePeersOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeStorageVirtualMachinePeersInput, ...func(*fsx.Options)) (*fsx.DescribeStorageVirtualMachinePeersOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.DescribeStorageVirtualMachinePeersInput, ...func(*fsx.Options)) *fsx.DescribeStorageVirtualMachinePeersOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.DescribeStorageVirtualMachinePeersOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.DescribeStorageVirtualMachinePeersInput, ...func(*fsx.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1550,6 +2105,43 @@ func (_m *IClient) UntagResource(ctx context.Context, params *fsx.UntagResourceI
 	return r0, r1
 }
 
+// UpdateClusterPeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateClusterPeer(ctx context.Context, params *fsx.UpdateClusterPeerInput, optFns ...func(*fsx.Options)) (*fsx.UpdateClusterPeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateClusterPeer")
+	}
+
+	var r0 *fsx.UpdateClusterPeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateClusterPeerInput, ...func(*fsx.Options)) (*fsx.UpdateClusterPeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateClusterPeerInput, ...func(*fsx.Options)) *fsx.UpdateClusterPeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.UpdateClusterPeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.UpdateClusterPeerInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateDataRepositoryAssociation provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateDataRepositoryAssociation(ctx context.Context, params *fsx.UpdateDataRepositoryAssociationInput, optFns ...func(*fsx.Options)) (*fsx.UpdateDataRepositoryAssociationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1698,6 +2290,80 @@ func (_m *IClient) UpdateSharedVpcConfiguration(ctx context.Context, params *fsx
 	return r0, r1
 }
 
+// UpdateSnapmirrorPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSnapmirrorPolicy(ctx context.Context, params *fsx.UpdateSnapmirrorPolicyInput, optFns ...func(*fsx.Options)) (*fsx.UpdateSnapmirrorPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSnapmirrorPolicy")
+	}
+
+	var r0 *fsx.UpdateSnapmirrorPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateSnapmirrorPolicyInput, ...func(*fsx.Options)) (*fsx.UpdateSnapmirrorPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateSnapmirrorPolicyInput, ...func(*fsx.Options)) *fsx.UpdateSnapmirrorPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.UpdateSnapmirrorPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.UpdateSnapmirrorPolicyInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateSnapmirrorRelationship provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSnapmirrorRelationship(ctx context.Context, params *fsx.UpdateSnapmirrorRelationshipInput, optFns ...func(*fsx.Options)) (*fsx.UpdateSnapmirrorRelationshipOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSnapmirrorRelationship")
+	}
+
+	var r0 *fsx.UpdateSnapmirrorRelationshipOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateSnapmirrorRelationshipInput, ...func(*fsx.Options)) (*fsx.UpdateSnapmirrorRelationshipOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateSnapmirrorRelationshipInput, ...func(*fsx.Options)) *fsx.UpdateSnapmirrorRelationshipOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.UpdateSnapmirrorRelationshipOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.UpdateSnapmirrorRelationshipInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateSnapshot provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateSnapshot(ctx context.Context, params *fsx.UpdateSnapshotInput, optFns ...func(*fsx.Options)) (*fsx.UpdateSnapshotOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1735,6 +2401,43 @@ func (_m *IClient) UpdateSnapshot(ctx context.Context, params *fsx.UpdateSnapsho
 	return r0, r1
 }
 
+// UpdateSnapshotPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSnapshotPolicy(ctx context.Context, params *fsx.UpdateSnapshotPolicyInput, optFns ...func(*fsx.Options)) (*fsx.UpdateSnapshotPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSnapshotPolicy")
+	}
+
+	var r0 *fsx.UpdateSnapshotPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateSnapshotPolicyInput, ...func(*fsx.Options)) (*fsx.UpdateSnapshotPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateSnapshotPolicyInput, ...func(*fsx.Options)) *fsx.UpdateSnapshotPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.UpdateSnapshotPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.UpdateSnapshotPolicyInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateStorageVirtualMachine provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateStorageVirtualMachine(ctx context.Context, params *fsx.UpdateStorageVirtualMachineInput, optFns ...func(*fsx.Options)) (*fsx.UpdateStorageVirtualMachineOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1764,6 +2467,43 @@ func (_m *IClient) UpdateStorageVirtualMachine(ctx context.Context, params *fsx.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *fsx.UpdateStorageVirtualMachineInput, ...func(*fsx.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateStorageVirtualMachinePeer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateStorageVirtualMachinePeer(ctx context.Context, params *fsx.UpdateStorageVirtualMachinePeerInput, optFns ...func(*fsx.Options)) (*fsx.UpdateStorageVirtualMachinePeerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateStorageVirtualMachinePeer")
+	}
+
+	var r0 *fsx.UpdateStorageVirtualMachinePeerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateStorageVirtualMachinePeerInput, ...func(*fsx.Options)) (*fsx.UpdateStorageVirtualMachinePeerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *fsx.UpdateStorageVirtualMachinePeerInput, ...func(*fsx.Options)) *fsx.UpdateStorageVirtualMachinePeerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*fsx.UpdateStorageVirtualMachinePeerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *fsx.UpdateStorageVirtualMachinePeerInput, ...func(*fsx.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

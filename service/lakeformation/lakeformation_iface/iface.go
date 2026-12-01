@@ -11,6 +11,7 @@ import (
 type IClient interface {
  Options() Options 
  AddLFTagsToResource(ctx context.Context, params *AddLFTagsToResourceInput, optFns ...func(*Options)) (*AddLFTagsToResourceOutput, error) 
+ AnalyzeAccess(ctx context.Context, params *AnalyzeAccessInput, optFns ...func(*Options)) (*AnalyzeAccessOutput, error) 
  AssumeDecoratedRoleWithSAML(ctx context.Context, params *AssumeDecoratedRoleWithSAMLInput, optFns ...func(*Options)) (*AssumeDecoratedRoleWithSAMLOutput, error) 
  AttachRLSPolicy(ctx context.Context, params *AttachRLSPolicyInput, optFns ...func(*Options)) (*AttachRLSPolicyOutput, error) 
  BatchGrantPermissions(ctx context.Context, params *BatchGrantPermissionsInput, optFns ...func(*Options)) (*BatchGrantPermissionsOutput, error) 

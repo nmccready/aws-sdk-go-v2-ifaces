@@ -4085,6 +4085,43 @@ func (_m *IClient) GetCatalog(ctx context.Context, params *glue.GetCatalogInput,
 	return r0, r1
 }
 
+// GetCatalogDiscovery provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetCatalogDiscovery(ctx context.Context, params *glue.GetCatalogDiscoveryInput, optFns ...func(*glue.Options)) (*glue.GetCatalogDiscoveryOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetCatalogDiscovery")
+	}
+
+	var r0 *glue.GetCatalogDiscoveryOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.GetCatalogDiscoveryInput, ...func(*glue.Options)) (*glue.GetCatalogDiscoveryOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.GetCatalogDiscoveryInput, ...func(*glue.Options)) *glue.GetCatalogDiscoveryOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*glue.GetCatalogDiscoveryOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *glue.GetCatalogDiscoveryInput, ...func(*glue.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetCatalogImportStatus provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetCatalogImportStatus(ctx context.Context, params *glue.GetCatalogImportStatusInput, optFns ...func(*glue.Options)) (*glue.GetCatalogImportStatusOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -5713,6 +5750,43 @@ func (_m *IClient) GetJobs(ctx context.Context, params *glue.GetJobsInput, optFn
 	return r0, r1
 }
 
+// GetLineageNode provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetLineageNode(ctx context.Context, params *glue.GetLineageNodeInput, optFns ...func(*glue.Options)) (*glue.GetLineageNodeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetLineageNode")
+	}
+
+	var r0 *glue.GetLineageNodeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.GetLineageNodeInput, ...func(*glue.Options)) (*glue.GetLineageNodeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.GetLineageNodeInput, ...func(*glue.Options)) *glue.GetLineageNodeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*glue.GetLineageNodeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *glue.GetLineageNodeInput, ...func(*glue.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetMLTaskRun provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetMLTaskRun(ctx context.Context, params *glue.GetMLTaskRunInput, optFns ...func(*glue.Options)) (*glue.GetMLTaskRunOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -6593,6 +6667,43 @@ func (_m *IClient) GetSystemLogsForSession(ctx context.Context, params *glue.Get
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *glue.GetSystemLogsForSessionInput, ...func(*glue.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetSystemTable provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetSystemTable(ctx context.Context, params *glue.GetSystemTableInput, optFns ...func(*glue.Options)) (*glue.GetSystemTableOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetSystemTable")
+	}
+
+	var r0 *glue.GetSystemTableOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.GetSystemTableInput, ...func(*glue.Options)) (*glue.GetSystemTableOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.GetSystemTableInput, ...func(*glue.Options)) *glue.GetSystemTableOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*glue.GetSystemTableOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *glue.GetSystemTableInput, ...func(*glue.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -8654,6 +8765,43 @@ func (_m *IClient) Options() glue.Options {
 	return r0
 }
 
+// PostLineageEvent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PostLineageEvent(ctx context.Context, params *glue.PostLineageEventInput, optFns ...func(*glue.Options)) (*glue.PostLineageEventOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PostLineageEvent")
+	}
+
+	var r0 *glue.PostLineageEventOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.PostLineageEventInput, ...func(*glue.Options)) (*glue.PostLineageEventOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.PostLineageEventInput, ...func(*glue.Options)) *glue.PostLineageEventOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*glue.PostLineageEventOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *glue.PostLineageEventInput, ...func(*glue.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // PublishDataQualityResultV2 provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) PublishDataQualityResultV2(ctx context.Context, params *glue.PublishDataQualityResultV2Input, optFns ...func(*glue.Options)) (*glue.PublishDataQualityResultV2Output, error) {
 	_va := make([]interface{}, len(optFns))
@@ -8757,6 +8905,43 @@ func (_m *IClient) PutAttachment(ctx context.Context, params *glue.PutAttachment
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *glue.PutAttachmentInput, ...func(*glue.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutCatalogDiscovery provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutCatalogDiscovery(ctx context.Context, params *glue.PutCatalogDiscoveryInput, optFns ...func(*glue.Options)) (*glue.PutCatalogDiscoveryOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutCatalogDiscovery")
+	}
+
+	var r0 *glue.PutCatalogDiscoveryOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.PutCatalogDiscoveryInput, ...func(*glue.Options)) (*glue.PutCatalogDiscoveryOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.PutCatalogDiscoveryInput, ...func(*glue.Options)) *glue.PutCatalogDiscoveryOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*glue.PutCatalogDiscoveryOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *glue.PutCatalogDiscoveryInput, ...func(*glue.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -11347,6 +11532,43 @@ func (_m *IClient) UpdateSourceControlFromJob(ctx context.Context, params *glue.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *glue.UpdateSourceControlFromJobInput, ...func(*glue.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateSystemTable provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSystemTable(ctx context.Context, params *glue.UpdateSystemTableInput, optFns ...func(*glue.Options)) (*glue.UpdateSystemTableOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSystemTable")
+	}
+
+	var r0 *glue.UpdateSystemTableOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.UpdateSystemTableInput, ...func(*glue.Options)) (*glue.UpdateSystemTableOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *glue.UpdateSystemTableInput, ...func(*glue.Options)) *glue.UpdateSystemTableOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*glue.UpdateSystemTableOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *glue.UpdateSystemTableInput, ...func(*glue.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

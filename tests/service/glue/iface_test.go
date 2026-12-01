@@ -1464,6 +1464,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetCatalogDiscovery", func(t *testing.T) {
+        input := &glue.GetCatalogDiscoveryInput{}
+        output := &glue.GetCatalogDiscoveryOutput{}
+
+        mockClient.On("GetCatalogDiscovery", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetCatalogDiscovery(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetCatalogImportStatus", func(t *testing.T) {
         input := &glue.GetCatalogImportStatusInput{}
         output := &glue.GetCatalogImportStatusOutput{}
@@ -2036,6 +2049,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetLineageNode", func(t *testing.T) {
+        input := &glue.GetLineageNodeInput{}
+        output := &glue.GetLineageNodeOutput{}
+
+        mockClient.On("GetLineageNode", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetLineageNode(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetMLTaskRun", func(t *testing.T) {
         input := &glue.GetMLTaskRunInput{}
         output := &glue.GetMLTaskRunOutput{}
@@ -2342,6 +2368,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetSystemLogsForSession", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetSystemLogsForSession(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetSystemTable", func(t *testing.T) {
+        input := &glue.GetSystemTableInput{}
+        output := &glue.GetSystemTableOutput{}
+
+        mockClient.On("GetSystemTable", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetSystemTable(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -3063,6 +3102,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestPostLineageEvent", func(t *testing.T) {
+        input := &glue.PostLineageEventInput{}
+        output := &glue.PostLineageEventOutput{}
+
+        mockClient.On("PostLineageEvent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PostLineageEvent(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestPublishDataQualityResultV2", func(t *testing.T) {
         input := &glue.PublishDataQualityResultV2Input{}
         output := &glue.PublishDataQualityResultV2Output{}
@@ -3096,6 +3148,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutAttachment", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutCatalogDiscovery", func(t *testing.T) {
+        input := &glue.PutCatalogDiscoveryInput{}
+        output := &glue.PutCatalogDiscoveryOutput{}
+
+        mockClient.On("PutCatalogDiscovery", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutCatalogDiscovery(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -4006,6 +4071,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateSourceControlFromJob", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateSourceControlFromJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateSystemTable", func(t *testing.T) {
+        input := &glue.UpdateSystemTableInput{}
+        output := &glue.UpdateSystemTableOutput{}
+
+        mockClient.On("UpdateSystemTable", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSystemTable(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

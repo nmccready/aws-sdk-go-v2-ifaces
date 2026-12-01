@@ -10,10 +10,14 @@ import (
 // IClient defines the interface for acmpca
 type IClient interface {
  Options() Options 
+ BatchCreateCertificateAuthorityReplica(ctx context.Context, params *BatchCreateCertificateAuthorityReplicaInput, optFns ...func(*Options)) (*BatchCreateCertificateAuthorityReplicaOutput, error) 
  CreateCertificateAuthority(ctx context.Context, params *CreateCertificateAuthorityInput, optFns ...func(*Options)) (*CreateCertificateAuthorityOutput, error) 
+ CreateCertificateAuthorityAssociation(ctx context.Context, params *CreateCertificateAuthorityAssociationInput, optFns ...func(*Options)) (*CreateCertificateAuthorityAssociationOutput, error) 
  CreateCertificateAuthorityAuditReport(ctx context.Context, params *CreateCertificateAuthorityAuditReportInput, optFns ...func(*Options)) (*CreateCertificateAuthorityAuditReportOutput, error) 
+ CreateCertificateAuthorityReplica(ctx context.Context, params *CreateCertificateAuthorityReplicaInput, optFns ...func(*Options)) (*CreateCertificateAuthorityReplicaOutput, error) 
  CreatePermission(ctx context.Context, params *CreatePermissionInput, optFns ...func(*Options)) (*CreatePermissionOutput, error) 
  DeleteCertificateAuthority(ctx context.Context, params *DeleteCertificateAuthorityInput, optFns ...func(*Options)) (*DeleteCertificateAuthorityOutput, error) 
+ DeleteCertificateAuthorityAssociation(ctx context.Context, params *DeleteCertificateAuthorityAssociationInput, optFns ...func(*Options)) (*DeleteCertificateAuthorityAssociationOutput, error) 
  DeletePermission(ctx context.Context, params *DeletePermissionInput, optFns ...func(*Options)) (*DeletePermissionOutput, error) 
  DeletePolicy(ctx context.Context, params *DeletePolicyInput, optFns ...func(*Options)) (*DeletePolicyOutput, error) 
  DescribeCertificateAuthority(ctx context.Context, params *DescribeCertificateAuthorityInput, optFns ...func(*Options)) (*DescribeCertificateAuthorityOutput, error) 
@@ -25,6 +29,8 @@ type IClient interface {
  ImportCertificateAuthorityCertificate(ctx context.Context, params *ImportCertificateAuthorityCertificateInput, optFns ...func(*Options)) (*ImportCertificateAuthorityCertificateOutput, error) 
  IssueCertificate(ctx context.Context, params *IssueCertificateInput, optFns ...func(*Options)) (*IssueCertificateOutput, error) 
  ListCertificateAuthorities(ctx context.Context, params *ListCertificateAuthoritiesInput, optFns ...func(*Options)) (*ListCertificateAuthoritiesOutput, error) 
+ ListCertificateAuthorityAssociations(ctx context.Context, params *ListCertificateAuthorityAssociationsInput, optFns ...func(*Options)) (*ListCertificateAuthorityAssociationsOutput, error) 
+ ListCertificateAuthorityReplicas(ctx context.Context, params *ListCertificateAuthorityReplicasInput, optFns ...func(*Options)) (*ListCertificateAuthorityReplicasOutput, error) 
  ListPermissions(ctx context.Context, params *ListPermissionsInput, optFns ...func(*Options)) (*ListPermissionsOutput, error) 
  ListTags(ctx context.Context, params *ListTagsInput, optFns ...func(*Options)) (*ListTagsOutput, error) 
  PutPolicy(ctx context.Context, params *PutPolicyInput, optFns ...func(*Options)) (*PutPolicyOutput, error) 

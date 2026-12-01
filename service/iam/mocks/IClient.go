@@ -940,6 +940,117 @@ func (_m *IClient) CreateVirtualMFADevice(ctx context.Context, params *iam.Creat
 	return r0, r1
 }
 
+// CreateWorkloadIdentityProvider provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateWorkloadIdentityProvider(ctx context.Context, params *iam.CreateWorkloadIdentityProviderInput, optFns ...func(*iam.Options)) (*iam.CreateWorkloadIdentityProviderOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateWorkloadIdentityProvider")
+	}
+
+	var r0 *iam.CreateWorkloadIdentityProviderOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.CreateWorkloadIdentityProviderInput, ...func(*iam.Options)) (*iam.CreateWorkloadIdentityProviderOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.CreateWorkloadIdentityProviderInput, ...func(*iam.Options)) *iam.CreateWorkloadIdentityProviderOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.CreateWorkloadIdentityProviderOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.CreateWorkloadIdentityProviderInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateWorkloadIdentityProviderOutboundSigner provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateWorkloadIdentityProviderOutboundSigner(ctx context.Context, params *iam.CreateWorkloadIdentityProviderOutboundSignerInput, optFns ...func(*iam.Options)) (*iam.CreateWorkloadIdentityProviderOutboundSignerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateWorkloadIdentityProviderOutboundSigner")
+	}
+
+	var r0 *iam.CreateWorkloadIdentityProviderOutboundSignerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.CreateWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) (*iam.CreateWorkloadIdentityProviderOutboundSignerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.CreateWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) *iam.CreateWorkloadIdentityProviderOutboundSignerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.CreateWorkloadIdentityProviderOutboundSignerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.CreateWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateWorkloadIdentityTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateWorkloadIdentityTemplate(ctx context.Context, params *iam.CreateWorkloadIdentityTemplateInput, optFns ...func(*iam.Options)) (*iam.CreateWorkloadIdentityTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateWorkloadIdentityTemplate")
+	}
+
+	var r0 *iam.CreateWorkloadIdentityTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.CreateWorkloadIdentityTemplateInput, ...func(*iam.Options)) (*iam.CreateWorkloadIdentityTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.CreateWorkloadIdentityTemplateInput, ...func(*iam.Options)) *iam.CreateWorkloadIdentityTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.CreateWorkloadIdentityTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.CreateWorkloadIdentityTemplateInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeactivateMFADevice provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeactivateMFADevice(ctx context.Context, params *iam.DeactivateMFADeviceInput, optFns ...func(*iam.Options)) (*iam.DeactivateMFADeviceOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1828,6 +1939,191 @@ func (_m *IClient) DeleteVirtualMFADevice(ctx context.Context, params *iam.Delet
 	return r0, r1
 }
 
+// DeleteWorkloadIdentityProvider provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteWorkloadIdentityProvider(ctx context.Context, params *iam.DeleteWorkloadIdentityProviderInput, optFns ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityProviderOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteWorkloadIdentityProvider")
+	}
+
+	var r0 *iam.DeleteWorkloadIdentityProviderOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityProviderInput, ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityProviderOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityProviderInput, ...func(*iam.Options)) *iam.DeleteWorkloadIdentityProviderOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.DeleteWorkloadIdentityProviderOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.DeleteWorkloadIdentityProviderInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteWorkloadIdentityProviderOutboundSigner provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteWorkloadIdentityProviderOutboundSigner(ctx context.Context, params *iam.DeleteWorkloadIdentityProviderOutboundSignerInput, optFns ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityProviderOutboundSignerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteWorkloadIdentityProviderOutboundSigner")
+	}
+
+	var r0 *iam.DeleteWorkloadIdentityProviderOutboundSignerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityProviderOutboundSignerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) *iam.DeleteWorkloadIdentityProviderOutboundSignerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.DeleteWorkloadIdentityProviderOutboundSignerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.DeleteWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteWorkloadIdentityProviderResourcePolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteWorkloadIdentityProviderResourcePolicy(ctx context.Context, params *iam.DeleteWorkloadIdentityProviderResourcePolicyInput, optFns ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityProviderResourcePolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteWorkloadIdentityProviderResourcePolicy")
+	}
+
+	var r0 *iam.DeleteWorkloadIdentityProviderResourcePolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityProviderResourcePolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) *iam.DeleteWorkloadIdentityProviderResourcePolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.DeleteWorkloadIdentityProviderResourcePolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.DeleteWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteWorkloadIdentityTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteWorkloadIdentityTemplate(ctx context.Context, params *iam.DeleteWorkloadIdentityTemplateInput, optFns ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteWorkloadIdentityTemplate")
+	}
+
+	var r0 *iam.DeleteWorkloadIdentityTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityTemplateInput, ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityTemplateInput, ...func(*iam.Options)) *iam.DeleteWorkloadIdentityTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.DeleteWorkloadIdentityTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.DeleteWorkloadIdentityTemplateInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteWorkloadIdentityTemplateAttestationPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteWorkloadIdentityTemplateAttestationPolicy(ctx context.Context, params *iam.DeleteWorkloadIdentityTemplateAttestationPolicyInput, optFns ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityTemplateAttestationPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteWorkloadIdentityTemplateAttestationPolicy")
+	}
+
+	var r0 *iam.DeleteWorkloadIdentityTemplateAttestationPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) (*iam.DeleteWorkloadIdentityTemplateAttestationPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DeleteWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) *iam.DeleteWorkloadIdentityTemplateAttestationPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.DeleteWorkloadIdentityTemplateAttestationPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.DeleteWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DetachGroupPolicy provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DetachGroupPolicy(ctx context.Context, params *iam.DetachGroupPolicyInput, optFns ...func(*iam.Options)) (*iam.DetachGroupPolicyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1931,6 +2227,43 @@ func (_m *IClient) DetachUserPolicy(ctx context.Context, params *iam.DetachUserP
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iam.DetachUserPolicyInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DisableOrganizationLevelResources provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisableOrganizationLevelResources(ctx context.Context, params *iam.DisableOrganizationLevelResourcesInput, optFns ...func(*iam.Options)) (*iam.DisableOrganizationLevelResourcesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisableOrganizationLevelResources")
+	}
+
+	var r0 *iam.DisableOrganizationLevelResourcesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DisableOrganizationLevelResourcesInput, ...func(*iam.Options)) (*iam.DisableOrganizationLevelResourcesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DisableOrganizationLevelResourcesInput, ...func(*iam.Options)) *iam.DisableOrganizationLevelResourcesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.DisableOrganizationLevelResourcesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.DisableOrganizationLevelResourcesInput, ...func(*iam.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2050,6 +2383,43 @@ func (_m *IClient) DisableOutboundWebIdentityFederation(ctx context.Context, par
 	return r0, r1
 }
 
+// DisableWorkloadIdentityProviderOutboundSigner provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisableWorkloadIdentityProviderOutboundSigner(ctx context.Context, params *iam.DisableWorkloadIdentityProviderOutboundSignerInput, optFns ...func(*iam.Options)) (*iam.DisableWorkloadIdentityProviderOutboundSignerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisableWorkloadIdentityProviderOutboundSigner")
+	}
+
+	var r0 *iam.DisableWorkloadIdentityProviderOutboundSignerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DisableWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) (*iam.DisableWorkloadIdentityProviderOutboundSignerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.DisableWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) *iam.DisableWorkloadIdentityProviderOutboundSignerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.DisableWorkloadIdentityProviderOutboundSignerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.DisableWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // EnableMFADevice provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) EnableMFADevice(ctx context.Context, params *iam.EnableMFADeviceInput, optFns ...func(*iam.Options)) (*iam.EnableMFADeviceOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2079,6 +2449,43 @@ func (_m *IClient) EnableMFADevice(ctx context.Context, params *iam.EnableMFADev
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iam.EnableMFADeviceInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// EnableOrganizationLevelResources provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) EnableOrganizationLevelResources(ctx context.Context, params *iam.EnableOrganizationLevelResourcesInput, optFns ...func(*iam.Options)) (*iam.EnableOrganizationLevelResourcesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for EnableOrganizationLevelResources")
+	}
+
+	var r0 *iam.EnableOrganizationLevelResourcesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.EnableOrganizationLevelResourcesInput, ...func(*iam.Options)) (*iam.EnableOrganizationLevelResourcesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.EnableOrganizationLevelResourcesInput, ...func(*iam.Options)) *iam.EnableOrganizationLevelResourcesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.EnableOrganizationLevelResourcesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.EnableOrganizationLevelResourcesInput, ...func(*iam.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2190,6 +2597,43 @@ func (_m *IClient) EnableOutboundWebIdentityFederation(ctx context.Context, para
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iam.EnableOutboundWebIdentityFederationInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// EnableWorkloadIdentityProviderOutboundSigner provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) EnableWorkloadIdentityProviderOutboundSigner(ctx context.Context, params *iam.EnableWorkloadIdentityProviderOutboundSignerInput, optFns ...func(*iam.Options)) (*iam.EnableWorkloadIdentityProviderOutboundSignerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for EnableWorkloadIdentityProviderOutboundSigner")
+	}
+
+	var r0 *iam.EnableWorkloadIdentityProviderOutboundSignerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.EnableWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) (*iam.EnableWorkloadIdentityProviderOutboundSignerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.EnableWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) *iam.EnableWorkloadIdentityProviderOutboundSignerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.EnableWorkloadIdentityProviderOutboundSignerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.EnableWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -3448,6 +3892,191 @@ func (_m *IClient) GetUserPolicy(ctx context.Context, params *iam.GetUserPolicyI
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iam.GetUserPolicyInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetWorkloadIdentityProvider provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetWorkloadIdentityProvider(ctx context.Context, params *iam.GetWorkloadIdentityProviderInput, optFns ...func(*iam.Options)) (*iam.GetWorkloadIdentityProviderOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetWorkloadIdentityProvider")
+	}
+
+	var r0 *iam.GetWorkloadIdentityProviderOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityProviderInput, ...func(*iam.Options)) (*iam.GetWorkloadIdentityProviderOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityProviderInput, ...func(*iam.Options)) *iam.GetWorkloadIdentityProviderOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.GetWorkloadIdentityProviderOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.GetWorkloadIdentityProviderInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetWorkloadIdentityProviderDeletionStatus provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetWorkloadIdentityProviderDeletionStatus(ctx context.Context, params *iam.GetWorkloadIdentityProviderDeletionStatusInput, optFns ...func(*iam.Options)) (*iam.GetWorkloadIdentityProviderDeletionStatusOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetWorkloadIdentityProviderDeletionStatus")
+	}
+
+	var r0 *iam.GetWorkloadIdentityProviderDeletionStatusOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityProviderDeletionStatusInput, ...func(*iam.Options)) (*iam.GetWorkloadIdentityProviderDeletionStatusOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityProviderDeletionStatusInput, ...func(*iam.Options)) *iam.GetWorkloadIdentityProviderDeletionStatusOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.GetWorkloadIdentityProviderDeletionStatusOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.GetWorkloadIdentityProviderDeletionStatusInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetWorkloadIdentityProviderResourcePolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetWorkloadIdentityProviderResourcePolicy(ctx context.Context, params *iam.GetWorkloadIdentityProviderResourcePolicyInput, optFns ...func(*iam.Options)) (*iam.GetWorkloadIdentityProviderResourcePolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetWorkloadIdentityProviderResourcePolicy")
+	}
+
+	var r0 *iam.GetWorkloadIdentityProviderResourcePolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) (*iam.GetWorkloadIdentityProviderResourcePolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) *iam.GetWorkloadIdentityProviderResourcePolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.GetWorkloadIdentityProviderResourcePolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.GetWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetWorkloadIdentityTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetWorkloadIdentityTemplate(ctx context.Context, params *iam.GetWorkloadIdentityTemplateInput, optFns ...func(*iam.Options)) (*iam.GetWorkloadIdentityTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetWorkloadIdentityTemplate")
+	}
+
+	var r0 *iam.GetWorkloadIdentityTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityTemplateInput, ...func(*iam.Options)) (*iam.GetWorkloadIdentityTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityTemplateInput, ...func(*iam.Options)) *iam.GetWorkloadIdentityTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.GetWorkloadIdentityTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.GetWorkloadIdentityTemplateInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetWorkloadIdentityTemplateAttestationPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetWorkloadIdentityTemplateAttestationPolicy(ctx context.Context, params *iam.GetWorkloadIdentityTemplateAttestationPolicyInput, optFns ...func(*iam.Options)) (*iam.GetWorkloadIdentityTemplateAttestationPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetWorkloadIdentityTemplateAttestationPolicy")
+	}
+
+	var r0 *iam.GetWorkloadIdentityTemplateAttestationPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) (*iam.GetWorkloadIdentityTemplateAttestationPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.GetWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) *iam.GetWorkloadIdentityTemplateAttestationPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.GetWorkloadIdentityTemplateAttestationPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.GetWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -4788,6 +5417,191 @@ func (_m *IClient) ListVirtualMFADevices(ctx context.Context, params *iam.ListVi
 	return r0, r1
 }
 
+// ListWorkloadIdentityProviderOutboundSigners provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListWorkloadIdentityProviderOutboundSigners(ctx context.Context, params *iam.ListWorkloadIdentityProviderOutboundSignersInput, optFns ...func(*iam.Options)) (*iam.ListWorkloadIdentityProviderOutboundSignersOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListWorkloadIdentityProviderOutboundSigners")
+	}
+
+	var r0 *iam.ListWorkloadIdentityProviderOutboundSignersOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityProviderOutboundSignersInput, ...func(*iam.Options)) (*iam.ListWorkloadIdentityProviderOutboundSignersOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityProviderOutboundSignersInput, ...func(*iam.Options)) *iam.ListWorkloadIdentityProviderOutboundSignersOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.ListWorkloadIdentityProviderOutboundSignersOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.ListWorkloadIdentityProviderOutboundSignersInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListWorkloadIdentityProviderTags provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListWorkloadIdentityProviderTags(ctx context.Context, params *iam.ListWorkloadIdentityProviderTagsInput, optFns ...func(*iam.Options)) (*iam.ListWorkloadIdentityProviderTagsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListWorkloadIdentityProviderTags")
+	}
+
+	var r0 *iam.ListWorkloadIdentityProviderTagsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityProviderTagsInput, ...func(*iam.Options)) (*iam.ListWorkloadIdentityProviderTagsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityProviderTagsInput, ...func(*iam.Options)) *iam.ListWorkloadIdentityProviderTagsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.ListWorkloadIdentityProviderTagsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.ListWorkloadIdentityProviderTagsInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListWorkloadIdentityProviders provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListWorkloadIdentityProviders(ctx context.Context, params *iam.ListWorkloadIdentityProvidersInput, optFns ...func(*iam.Options)) (*iam.ListWorkloadIdentityProvidersOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListWorkloadIdentityProviders")
+	}
+
+	var r0 *iam.ListWorkloadIdentityProvidersOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityProvidersInput, ...func(*iam.Options)) (*iam.ListWorkloadIdentityProvidersOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityProvidersInput, ...func(*iam.Options)) *iam.ListWorkloadIdentityProvidersOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.ListWorkloadIdentityProvidersOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.ListWorkloadIdentityProvidersInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListWorkloadIdentityTemplateTags provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListWorkloadIdentityTemplateTags(ctx context.Context, params *iam.ListWorkloadIdentityTemplateTagsInput, optFns ...func(*iam.Options)) (*iam.ListWorkloadIdentityTemplateTagsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListWorkloadIdentityTemplateTags")
+	}
+
+	var r0 *iam.ListWorkloadIdentityTemplateTagsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityTemplateTagsInput, ...func(*iam.Options)) (*iam.ListWorkloadIdentityTemplateTagsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityTemplateTagsInput, ...func(*iam.Options)) *iam.ListWorkloadIdentityTemplateTagsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.ListWorkloadIdentityTemplateTagsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.ListWorkloadIdentityTemplateTagsInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListWorkloadIdentityTemplates provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListWorkloadIdentityTemplates(ctx context.Context, params *iam.ListWorkloadIdentityTemplatesInput, optFns ...func(*iam.Options)) (*iam.ListWorkloadIdentityTemplatesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListWorkloadIdentityTemplates")
+	}
+
+	var r0 *iam.ListWorkloadIdentityTemplatesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityTemplatesInput, ...func(*iam.Options)) (*iam.ListWorkloadIdentityTemplatesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.ListWorkloadIdentityTemplatesInput, ...func(*iam.Options)) *iam.ListWorkloadIdentityTemplatesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.ListWorkloadIdentityTemplatesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.ListWorkloadIdentityTemplatesInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // Options provides a mock function with no fields
 func (_m *IClient) Options() iam.Options {
 	ret := _m.Called()
@@ -5020,6 +5834,80 @@ func (_m *IClient) PutUserPolicy(ctx context.Context, params *iam.PutUserPolicyI
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iam.PutUserPolicyInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutWorkloadIdentityProviderResourcePolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutWorkloadIdentityProviderResourcePolicy(ctx context.Context, params *iam.PutWorkloadIdentityProviderResourcePolicyInput, optFns ...func(*iam.Options)) (*iam.PutWorkloadIdentityProviderResourcePolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutWorkloadIdentityProviderResourcePolicy")
+	}
+
+	var r0 *iam.PutWorkloadIdentityProviderResourcePolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.PutWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) (*iam.PutWorkloadIdentityProviderResourcePolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.PutWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) *iam.PutWorkloadIdentityProviderResourcePolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.PutWorkloadIdentityProviderResourcePolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.PutWorkloadIdentityProviderResourcePolicyInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutWorkloadIdentityTemplateAttestationPolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutWorkloadIdentityTemplateAttestationPolicy(ctx context.Context, params *iam.PutWorkloadIdentityTemplateAttestationPolicyInput, optFns ...func(*iam.Options)) (*iam.PutWorkloadIdentityTemplateAttestationPolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutWorkloadIdentityTemplateAttestationPolicy")
+	}
+
+	var r0 *iam.PutWorkloadIdentityTemplateAttestationPolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.PutWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) (*iam.PutWorkloadIdentityTemplateAttestationPolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.PutWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) *iam.PutWorkloadIdentityTemplateAttestationPolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.PutWorkloadIdentityTemplateAttestationPolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.PutWorkloadIdentityTemplateAttestationPolicyInput, ...func(*iam.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -5731,6 +6619,80 @@ func (_m *IClient) TagUser(ctx context.Context, params *iam.TagUserInput, optFns
 	return r0, r1
 }
 
+// TagWorkloadIdentityProvider provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) TagWorkloadIdentityProvider(ctx context.Context, params *iam.TagWorkloadIdentityProviderInput, optFns ...func(*iam.Options)) (*iam.TagWorkloadIdentityProviderOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for TagWorkloadIdentityProvider")
+	}
+
+	var r0 *iam.TagWorkloadIdentityProviderOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.TagWorkloadIdentityProviderInput, ...func(*iam.Options)) (*iam.TagWorkloadIdentityProviderOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.TagWorkloadIdentityProviderInput, ...func(*iam.Options)) *iam.TagWorkloadIdentityProviderOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.TagWorkloadIdentityProviderOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.TagWorkloadIdentityProviderInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// TagWorkloadIdentityTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) TagWorkloadIdentityTemplate(ctx context.Context, params *iam.TagWorkloadIdentityTemplateInput, optFns ...func(*iam.Options)) (*iam.TagWorkloadIdentityTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for TagWorkloadIdentityTemplate")
+	}
+
+	var r0 *iam.TagWorkloadIdentityTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.TagWorkloadIdentityTemplateInput, ...func(*iam.Options)) (*iam.TagWorkloadIdentityTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.TagWorkloadIdentityTemplateInput, ...func(*iam.Options)) *iam.TagWorkloadIdentityTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.TagWorkloadIdentityTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.TagWorkloadIdentityTemplateInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UntagInstanceProfile provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UntagInstanceProfile(ctx context.Context, params *iam.UntagInstanceProfileInput, optFns ...func(*iam.Options)) (*iam.UntagInstanceProfileOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -6019,6 +6981,80 @@ func (_m *IClient) UntagUser(ctx context.Context, params *iam.UntagUserInput, op
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iam.UntagUserInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UntagWorkloadIdentityProvider provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UntagWorkloadIdentityProvider(ctx context.Context, params *iam.UntagWorkloadIdentityProviderInput, optFns ...func(*iam.Options)) (*iam.UntagWorkloadIdentityProviderOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UntagWorkloadIdentityProvider")
+	}
+
+	var r0 *iam.UntagWorkloadIdentityProviderOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.UntagWorkloadIdentityProviderInput, ...func(*iam.Options)) (*iam.UntagWorkloadIdentityProviderOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.UntagWorkloadIdentityProviderInput, ...func(*iam.Options)) *iam.UntagWorkloadIdentityProviderOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.UntagWorkloadIdentityProviderOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.UntagWorkloadIdentityProviderInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UntagWorkloadIdentityTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UntagWorkloadIdentityTemplate(ctx context.Context, params *iam.UntagWorkloadIdentityTemplateInput, optFns ...func(*iam.Options)) (*iam.UntagWorkloadIdentityTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UntagWorkloadIdentityTemplate")
+	}
+
+	var r0 *iam.UntagWorkloadIdentityTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.UntagWorkloadIdentityTemplateInput, ...func(*iam.Options)) (*iam.UntagWorkloadIdentityTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.UntagWorkloadIdentityTemplateInput, ...func(*iam.Options)) *iam.UntagWorkloadIdentityTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.UntagWorkloadIdentityTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.UntagWorkloadIdentityTemplateInput, ...func(*iam.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -6611,6 +7647,43 @@ func (_m *IClient) UpdateUser(ctx context.Context, params *iam.UpdateUserInput, 
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iam.UpdateUserInput, ...func(*iam.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateWorkloadIdentityProviderOutboundSigner provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateWorkloadIdentityProviderOutboundSigner(ctx context.Context, params *iam.UpdateWorkloadIdentityProviderOutboundSignerInput, optFns ...func(*iam.Options)) (*iam.UpdateWorkloadIdentityProviderOutboundSignerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateWorkloadIdentityProviderOutboundSigner")
+	}
+
+	var r0 *iam.UpdateWorkloadIdentityProviderOutboundSignerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.UpdateWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) (*iam.UpdateWorkloadIdentityProviderOutboundSignerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iam.UpdateWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) *iam.UpdateWorkloadIdentityProviderOutboundSignerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iam.UpdateWorkloadIdentityProviderOutboundSignerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iam.UpdateWorkloadIdentityProviderOutboundSignerInput, ...func(*iam.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

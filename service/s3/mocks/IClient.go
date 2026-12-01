@@ -1235,6 +1235,43 @@ func (_m *IClient) GetBucketCors(ctx context.Context, params *s3.GetBucketCorsIn
 	return r0, r1
 }
 
+// GetBucketDefaultStorageClass provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBucketDefaultStorageClass(ctx context.Context, params *s3.GetBucketDefaultStorageClassInput, optFns ...func(*s3.Options)) (*s3.GetBucketDefaultStorageClassOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBucketDefaultStorageClass")
+	}
+
+	var r0 *s3.GetBucketDefaultStorageClassOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3.GetBucketDefaultStorageClassInput, ...func(*s3.Options)) (*s3.GetBucketDefaultStorageClassOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3.GetBucketDefaultStorageClassInput, ...func(*s3.Options)) *s3.GetBucketDefaultStorageClassOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3.GetBucketDefaultStorageClassOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3.GetBucketDefaultStorageClassInput, ...func(*s3.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetBucketEncryption provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetBucketEncryption(ctx context.Context, params *s3.GetBucketEncryptionInput, optFns ...func(*s3.Options)) (*s3.GetBucketEncryptionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2234,6 +2271,43 @@ func (_m *IClient) GetObjectTorrent(ctx context.Context, params *s3.GetObjectTor
 	return r0, r1
 }
 
+// GetPart provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPart(ctx context.Context, params *s3.GetPartInput, optFns ...func(*s3.Options)) (*s3.GetPartOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPart")
+	}
+
+	var r0 *s3.GetPartOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3.GetPartInput, ...func(*s3.Options)) (*s3.GetPartOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3.GetPartInput, ...func(*s3.Options)) *s3.GetPartOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3.GetPartOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3.GetPartInput, ...func(*s3.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetPublicAccessBlock provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetPublicAccessBlock(ctx context.Context, params *s3.GetPublicAccessBlockInput, optFns ...func(*s3.Options)) (*s3.GetPublicAccessBlockOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2984,6 +3058,43 @@ func (_m *IClient) PutBucketCors(ctx context.Context, params *s3.PutBucketCorsIn
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *s3.PutBucketCorsInput, ...func(*s3.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutBucketDefaultStorageClass provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutBucketDefaultStorageClass(ctx context.Context, params *s3.PutBucketDefaultStorageClassInput, optFns ...func(*s3.Options)) (*s3.PutBucketDefaultStorageClassOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutBucketDefaultStorageClass")
+	}
+
+	var r0 *s3.PutBucketDefaultStorageClassOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3.PutBucketDefaultStorageClassInput, ...func(*s3.Options)) (*s3.PutBucketDefaultStorageClassOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3.PutBucketDefaultStorageClassInput, ...func(*s3.Options)) *s3.PutBucketDefaultStorageClassOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3.PutBucketDefaultStorageClassOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3.PutBucketDefaultStorageClassInput, ...func(*s3.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

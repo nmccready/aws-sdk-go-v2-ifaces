@@ -15,6 +15,43 @@ type IClient struct {
 	mock.Mock
 }
 
+// BatchCreateCertificateAuthorityReplica provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchCreateCertificateAuthorityReplica(ctx context.Context, params *acmpca.BatchCreateCertificateAuthorityReplicaInput, optFns ...func(*acmpca.Options)) (*acmpca.BatchCreateCertificateAuthorityReplicaOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchCreateCertificateAuthorityReplica")
+	}
+
+	var r0 *acmpca.BatchCreateCertificateAuthorityReplicaOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.BatchCreateCertificateAuthorityReplicaInput, ...func(*acmpca.Options)) (*acmpca.BatchCreateCertificateAuthorityReplicaOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.BatchCreateCertificateAuthorityReplicaInput, ...func(*acmpca.Options)) *acmpca.BatchCreateCertificateAuthorityReplicaOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acmpca.BatchCreateCertificateAuthorityReplicaOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.BatchCreateCertificateAuthorityReplicaInput, ...func(*acmpca.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateCertificateAuthority provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateCertificateAuthority(ctx context.Context, params *acmpca.CreateCertificateAuthorityInput, optFns ...func(*acmpca.Options)) (*acmpca.CreateCertificateAuthorityOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -52,6 +89,43 @@ func (_m *IClient) CreateCertificateAuthority(ctx context.Context, params *acmpc
 	return r0, r1
 }
 
+// CreateCertificateAuthorityAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateCertificateAuthorityAssociation(ctx context.Context, params *acmpca.CreateCertificateAuthorityAssociationInput, optFns ...func(*acmpca.Options)) (*acmpca.CreateCertificateAuthorityAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateCertificateAuthorityAssociation")
+	}
+
+	var r0 *acmpca.CreateCertificateAuthorityAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.CreateCertificateAuthorityAssociationInput, ...func(*acmpca.Options)) (*acmpca.CreateCertificateAuthorityAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.CreateCertificateAuthorityAssociationInput, ...func(*acmpca.Options)) *acmpca.CreateCertificateAuthorityAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acmpca.CreateCertificateAuthorityAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.CreateCertificateAuthorityAssociationInput, ...func(*acmpca.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateCertificateAuthorityAuditReport provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateCertificateAuthorityAuditReport(ctx context.Context, params *acmpca.CreateCertificateAuthorityAuditReportInput, optFns ...func(*acmpca.Options)) (*acmpca.CreateCertificateAuthorityAuditReportOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -81,6 +155,43 @@ func (_m *IClient) CreateCertificateAuthorityAuditReport(ctx context.Context, pa
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.CreateCertificateAuthorityAuditReportInput, ...func(*acmpca.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateCertificateAuthorityReplica provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateCertificateAuthorityReplica(ctx context.Context, params *acmpca.CreateCertificateAuthorityReplicaInput, optFns ...func(*acmpca.Options)) (*acmpca.CreateCertificateAuthorityReplicaOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateCertificateAuthorityReplica")
+	}
+
+	var r0 *acmpca.CreateCertificateAuthorityReplicaOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.CreateCertificateAuthorityReplicaInput, ...func(*acmpca.Options)) (*acmpca.CreateCertificateAuthorityReplicaOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.CreateCertificateAuthorityReplicaInput, ...func(*acmpca.Options)) *acmpca.CreateCertificateAuthorityReplicaOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acmpca.CreateCertificateAuthorityReplicaOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.CreateCertificateAuthorityReplicaInput, ...func(*acmpca.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -155,6 +266,43 @@ func (_m *IClient) DeleteCertificateAuthority(ctx context.Context, params *acmpc
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.DeleteCertificateAuthorityInput, ...func(*acmpca.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteCertificateAuthorityAssociation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteCertificateAuthorityAssociation(ctx context.Context, params *acmpca.DeleteCertificateAuthorityAssociationInput, optFns ...func(*acmpca.Options)) (*acmpca.DeleteCertificateAuthorityAssociationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteCertificateAuthorityAssociation")
+	}
+
+	var r0 *acmpca.DeleteCertificateAuthorityAssociationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.DeleteCertificateAuthorityAssociationInput, ...func(*acmpca.Options)) (*acmpca.DeleteCertificateAuthorityAssociationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.DeleteCertificateAuthorityAssociationInput, ...func(*acmpca.Options)) *acmpca.DeleteCertificateAuthorityAssociationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acmpca.DeleteCertificateAuthorityAssociationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.DeleteCertificateAuthorityAssociationInput, ...func(*acmpca.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -562,6 +710,80 @@ func (_m *IClient) ListCertificateAuthorities(ctx context.Context, params *acmpc
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.ListCertificateAuthoritiesInput, ...func(*acmpca.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListCertificateAuthorityAssociations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListCertificateAuthorityAssociations(ctx context.Context, params *acmpca.ListCertificateAuthorityAssociationsInput, optFns ...func(*acmpca.Options)) (*acmpca.ListCertificateAuthorityAssociationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListCertificateAuthorityAssociations")
+	}
+
+	var r0 *acmpca.ListCertificateAuthorityAssociationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.ListCertificateAuthorityAssociationsInput, ...func(*acmpca.Options)) (*acmpca.ListCertificateAuthorityAssociationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.ListCertificateAuthorityAssociationsInput, ...func(*acmpca.Options)) *acmpca.ListCertificateAuthorityAssociationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acmpca.ListCertificateAuthorityAssociationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.ListCertificateAuthorityAssociationsInput, ...func(*acmpca.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListCertificateAuthorityReplicas provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListCertificateAuthorityReplicas(ctx context.Context, params *acmpca.ListCertificateAuthorityReplicasInput, optFns ...func(*acmpca.Options)) (*acmpca.ListCertificateAuthorityReplicasOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListCertificateAuthorityReplicas")
+	}
+
+	var r0 *acmpca.ListCertificateAuthorityReplicasOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.ListCertificateAuthorityReplicasInput, ...func(*acmpca.Options)) (*acmpca.ListCertificateAuthorityReplicasOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acmpca.ListCertificateAuthorityReplicasInput, ...func(*acmpca.Options)) *acmpca.ListCertificateAuthorityReplicasOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acmpca.ListCertificateAuthorityReplicasOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acmpca.ListCertificateAuthorityReplicasInput, ...func(*acmpca.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

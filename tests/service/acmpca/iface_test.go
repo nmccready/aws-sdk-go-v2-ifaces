@@ -34,6 +34,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestBatchCreateCertificateAuthorityReplica", func(t *testing.T) {
+        input := &acmpca.BatchCreateCertificateAuthorityReplicaInput{}
+        output := &acmpca.BatchCreateCertificateAuthorityReplicaOutput{}
+
+        mockClient.On("BatchCreateCertificateAuthorityReplica", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchCreateCertificateAuthorityReplica(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateCertificateAuthority", func(t *testing.T) {
         input := &acmpca.CreateCertificateAuthorityInput{}
         output := &acmpca.CreateCertificateAuthorityOutput{}
@@ -47,6 +60,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateCertificateAuthorityAssociation", func(t *testing.T) {
+        input := &acmpca.CreateCertificateAuthorityAssociationInput{}
+        output := &acmpca.CreateCertificateAuthorityAssociationOutput{}
+
+        mockClient.On("CreateCertificateAuthorityAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateCertificateAuthorityAssociation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateCertificateAuthorityAuditReport", func(t *testing.T) {
         input := &acmpca.CreateCertificateAuthorityAuditReportInput{}
         output := &acmpca.CreateCertificateAuthorityAuditReportOutput{}
@@ -54,6 +80,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateCertificateAuthorityAuditReport", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateCertificateAuthorityAuditReport(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateCertificateAuthorityReplica", func(t *testing.T) {
+        input := &acmpca.CreateCertificateAuthorityReplicaInput{}
+        output := &acmpca.CreateCertificateAuthorityReplicaOutput{}
+
+        mockClient.On("CreateCertificateAuthorityReplica", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateCertificateAuthorityReplica(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -80,6 +119,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteCertificateAuthority", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteCertificateAuthority(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteCertificateAuthorityAssociation", func(t *testing.T) {
+        input := &acmpca.DeleteCertificateAuthorityAssociationInput{}
+        output := &acmpca.DeleteCertificateAuthorityAssociationOutput{}
+
+        mockClient.On("DeleteCertificateAuthorityAssociation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteCertificateAuthorityAssociation(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -223,6 +275,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListCertificateAuthorities", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListCertificateAuthorities(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListCertificateAuthorityAssociations", func(t *testing.T) {
+        input := &acmpca.ListCertificateAuthorityAssociationsInput{}
+        output := &acmpca.ListCertificateAuthorityAssociationsOutput{}
+
+        mockClient.On("ListCertificateAuthorityAssociations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListCertificateAuthorityAssociations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListCertificateAuthorityReplicas", func(t *testing.T) {
+        input := &acmpca.ListCertificateAuthorityReplicasInput{}
+        output := &acmpca.ListCertificateAuthorityReplicasOutput{}
+
+        mockClient.On("ListCertificateAuthorityReplicas", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListCertificateAuthorityReplicas(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

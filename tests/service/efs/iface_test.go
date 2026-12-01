@@ -60,6 +60,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateMountSession", func(t *testing.T) {
+        input := &efs.CreateMountSessionInput{}
+        output := &efs.CreateMountSessionOutput{}
+
+        mockClient.On("CreateMountSession", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateMountSession(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateMountTarget", func(t *testing.T) {
         input := &efs.CreateMountTargetInput{}
         output := &efs.CreateMountTargetOutput{}

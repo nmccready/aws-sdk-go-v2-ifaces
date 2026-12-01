@@ -51,6 +51,43 @@ func (_m *IClient) AddAssociation(ctx context.Context, params *sagemaker.AddAsso
 	return r0, r1
 }
 
+// AddCandidate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AddCandidate(ctx context.Context, params *sagemaker.AddCandidateInput, optFns ...func(*sagemaker.Options)) (*sagemaker.AddCandidateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AddCandidate")
+	}
+
+	var r0 *sagemaker.AddCandidateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.AddCandidateInput, ...func(*sagemaker.Options)) (*sagemaker.AddCandidateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.AddCandidateInput, ...func(*sagemaker.Options)) *sagemaker.AddCandidateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.AddCandidateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.AddCandidateInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AddInferenceGateway provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AddInferenceGateway(ctx context.Context, params *sagemaker.AddInferenceGatewayInput, optFns ...func(*sagemaker.Options)) (*sagemaker.AddInferenceGatewayOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1975,6 +2012,43 @@ func (_m *IClient) CreateLabelingJob(ctx context.Context, params *sagemaker.Crea
 	return r0, r1
 }
 
+// CreateLeaderboard provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateLeaderboard(ctx context.Context, params *sagemaker.CreateLeaderboardInput, optFns ...func(*sagemaker.Options)) (*sagemaker.CreateLeaderboardOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateLeaderboard")
+	}
+
+	var r0 *sagemaker.CreateLeaderboardOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.CreateLeaderboardInput, ...func(*sagemaker.Options)) (*sagemaker.CreateLeaderboardOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.CreateLeaderboardInput, ...func(*sagemaker.Options)) *sagemaker.CreateLeaderboardOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.CreateLeaderboardOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.CreateLeaderboardInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateMlflowApp provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateMlflowApp(ctx context.Context, params *sagemaker.CreateMlflowAppInput, optFns ...func(*sagemaker.Options)) (*sagemaker.CreateMlflowAppOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2226,6 +2300,43 @@ func (_m *IClient) CreateModelExplainabilityJobDefinition(ctx context.Context, p
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.CreateModelExplainabilityJobDefinitionInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateModelMonitorConfig provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateModelMonitorConfig(ctx context.Context, params *sagemaker.CreateModelMonitorConfigInput, optFns ...func(*sagemaker.Options)) (*sagemaker.CreateModelMonitorConfigOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateModelMonitorConfig")
+	}
+
+	var r0 *sagemaker.CreateModelMonitorConfigOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.CreateModelMonitorConfigInput, ...func(*sagemaker.Options)) (*sagemaker.CreateModelMonitorConfigOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.CreateModelMonitorConfigInput, ...func(*sagemaker.Options)) *sagemaker.CreateModelMonitorConfigOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.CreateModelMonitorConfigOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.CreateModelMonitorConfigInput, ...func(*sagemaker.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -3566,6 +3677,43 @@ func (_m *IClient) DeleteAssociation(ctx context.Context, params *sagemaker.Dele
 	return r0, r1
 }
 
+// DeleteCandidate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteCandidate(ctx context.Context, params *sagemaker.DeleteCandidateInput, optFns ...func(*sagemaker.Options)) (*sagemaker.DeleteCandidateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteCandidate")
+	}
+
+	var r0 *sagemaker.DeleteCandidateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.DeleteCandidateInput, ...func(*sagemaker.Options)) (*sagemaker.DeleteCandidateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.DeleteCandidateInput, ...func(*sagemaker.Options)) *sagemaker.DeleteCandidateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.DeleteCandidateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.DeleteCandidateInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteCluster provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteCluster(ctx context.Context, params *sagemaker.DeleteClusterInput, optFns ...func(*sagemaker.Options)) (*sagemaker.DeleteClusterOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -4676,6 +4824,43 @@ func (_m *IClient) DeleteJob(ctx context.Context, params *sagemaker.DeleteJobInp
 	return r0, r1
 }
 
+// DeleteLeaderboard provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteLeaderboard(ctx context.Context, params *sagemaker.DeleteLeaderboardInput, optFns ...func(*sagemaker.Options)) (*sagemaker.DeleteLeaderboardOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteLeaderboard")
+	}
+
+	var r0 *sagemaker.DeleteLeaderboardOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.DeleteLeaderboardInput, ...func(*sagemaker.Options)) (*sagemaker.DeleteLeaderboardOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.DeleteLeaderboardInput, ...func(*sagemaker.Options)) *sagemaker.DeleteLeaderboardOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.DeleteLeaderboardOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.DeleteLeaderboardInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteMlflowApp provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteMlflowApp(ctx context.Context, params *sagemaker.DeleteMlflowAppInput, optFns ...func(*sagemaker.Options)) (*sagemaker.DeleteMlflowAppOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -4890,6 +5075,43 @@ func (_m *IClient) DeleteModelExplainabilityJobDefinition(ctx context.Context, p
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.DeleteModelExplainabilityJobDefinitionInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteModelMonitorConfig provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteModelMonitorConfig(ctx context.Context, params *sagemaker.DeleteModelMonitorConfigInput, optFns ...func(*sagemaker.Options)) (*sagemaker.DeleteModelMonitorConfigOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteModelMonitorConfig")
+	}
+
+	var r0 *sagemaker.DeleteModelMonitorConfigOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.DeleteModelMonitorConfigInput, ...func(*sagemaker.Options)) (*sagemaker.DeleteModelMonitorConfigOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.DeleteModelMonitorConfigInput, ...func(*sagemaker.Options)) *sagemaker.DeleteModelMonitorConfigOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.DeleteModelMonitorConfigOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.DeleteModelMonitorConfigInput, ...func(*sagemaker.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -9005,6 +9227,43 @@ func (_m *IClient) ExtendTrainingPlan(ctx context.Context, params *sagemaker.Ext
 	return r0, r1
 }
 
+// GetCandidate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetCandidate(ctx context.Context, params *sagemaker.GetCandidateInput, optFns ...func(*sagemaker.Options)) (*sagemaker.GetCandidateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetCandidate")
+	}
+
+	var r0 *sagemaker.GetCandidateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetCandidateInput, ...func(*sagemaker.Options)) (*sagemaker.GetCandidateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetCandidateInput, ...func(*sagemaker.Options)) *sagemaker.GetCandidateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.GetCandidateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.GetCandidateInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetCapacityReservationUsage provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetCapacityReservationUsage(ctx context.Context, params *sagemaker.GetCapacityReservationUsageInput, optFns ...func(*sagemaker.Options)) (*sagemaker.GetCapacityReservationUsageOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -9116,6 +9375,43 @@ func (_m *IClient) GetEndpointPolicy(ctx context.Context, params *sagemaker.GetE
 	return r0, r1
 }
 
+// GetLeaderboard provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetLeaderboard(ctx context.Context, params *sagemaker.GetLeaderboardInput, optFns ...func(*sagemaker.Options)) (*sagemaker.GetLeaderboardOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetLeaderboard")
+	}
+
+	var r0 *sagemaker.GetLeaderboardOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetLeaderboardInput, ...func(*sagemaker.Options)) (*sagemaker.GetLeaderboardOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetLeaderboardInput, ...func(*sagemaker.Options)) *sagemaker.GetLeaderboardOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.GetLeaderboardOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.GetLeaderboardInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetLineageGroupPolicy provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetLineageGroupPolicy(ctx context.Context, params *sagemaker.GetLineageGroupPolicyInput, optFns ...func(*sagemaker.Options)) (*sagemaker.GetLineageGroupPolicyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -9145,6 +9441,80 @@ func (_m *IClient) GetLineageGroupPolicy(ctx context.Context, params *sagemaker.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.GetLineageGroupPolicyInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetModelMonitorConfig provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetModelMonitorConfig(ctx context.Context, params *sagemaker.GetModelMonitorConfigInput, optFns ...func(*sagemaker.Options)) (*sagemaker.GetModelMonitorConfigOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetModelMonitorConfig")
+	}
+
+	var r0 *sagemaker.GetModelMonitorConfigOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetModelMonitorConfigInput, ...func(*sagemaker.Options)) (*sagemaker.GetModelMonitorConfigOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetModelMonitorConfigInput, ...func(*sagemaker.Options)) *sagemaker.GetModelMonitorConfigOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.GetModelMonitorConfigOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.GetModelMonitorConfigInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetModelMonitorExecution provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetModelMonitorExecution(ctx context.Context, params *sagemaker.GetModelMonitorExecutionInput, optFns ...func(*sagemaker.Options)) (*sagemaker.GetModelMonitorExecutionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetModelMonitorExecution")
+	}
+
+	var r0 *sagemaker.GetModelMonitorExecutionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetModelMonitorExecutionInput, ...func(*sagemaker.Options)) (*sagemaker.GetModelMonitorExecutionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.GetModelMonitorExecutionInput, ...func(*sagemaker.Options)) *sagemaker.GetModelMonitorExecutionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.GetModelMonitorExecutionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.GetModelMonitorExecutionInput, ...func(*sagemaker.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -9737,6 +10107,43 @@ func (_m *IClient) ListAutoMLJobs(ctx context.Context, params *sagemaker.ListAut
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.ListAutoMLJobsInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListCandidates provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListCandidates(ctx context.Context, params *sagemaker.ListCandidatesInput, optFns ...func(*sagemaker.Options)) (*sagemaker.ListCandidatesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListCandidates")
+	}
+
+	var r0 *sagemaker.ListCandidatesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListCandidatesInput, ...func(*sagemaker.Options)) (*sagemaker.ListCandidatesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListCandidatesInput, ...func(*sagemaker.Options)) *sagemaker.ListCandidatesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.ListCandidatesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.ListCandidatesInput, ...func(*sagemaker.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -11299,6 +11706,43 @@ func (_m *IClient) ListLabelingJobsForWorkteam(ctx context.Context, params *sage
 	return r0, r1
 }
 
+// ListLeaderboards provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListLeaderboards(ctx context.Context, params *sagemaker.ListLeaderboardsInput, optFns ...func(*sagemaker.Options)) (*sagemaker.ListLeaderboardsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListLeaderboards")
+	}
+
+	var r0 *sagemaker.ListLeaderboardsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListLeaderboardsInput, ...func(*sagemaker.Options)) (*sagemaker.ListLeaderboardsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListLeaderboardsInput, ...func(*sagemaker.Options)) *sagemaker.ListLeaderboardsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.ListLeaderboardsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.ListLeaderboardsInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListLineageGroups provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListLineageGroups(ctx context.Context, params *sagemaker.ListLineageGroupsInput, optFns ...func(*sagemaker.Options)) (*sagemaker.ListLineageGroupsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -11624,6 +12068,80 @@ func (_m *IClient) ListModelMetadata(ctx context.Context, params *sagemaker.List
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.ListModelMetadataInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListModelMonitorConfigs provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListModelMonitorConfigs(ctx context.Context, params *sagemaker.ListModelMonitorConfigsInput, optFns ...func(*sagemaker.Options)) (*sagemaker.ListModelMonitorConfigsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListModelMonitorConfigs")
+	}
+
+	var r0 *sagemaker.ListModelMonitorConfigsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListModelMonitorConfigsInput, ...func(*sagemaker.Options)) (*sagemaker.ListModelMonitorConfigsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListModelMonitorConfigsInput, ...func(*sagemaker.Options)) *sagemaker.ListModelMonitorConfigsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.ListModelMonitorConfigsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.ListModelMonitorConfigsInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListModelMonitorExecutions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListModelMonitorExecutions(ctx context.Context, params *sagemaker.ListModelMonitorExecutionsInput, optFns ...func(*sagemaker.Options)) (*sagemaker.ListModelMonitorExecutionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListModelMonitorExecutions")
+	}
+
+	var r0 *sagemaker.ListModelMonitorExecutionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListModelMonitorExecutionsInput, ...func(*sagemaker.Options)) (*sagemaker.ListModelMonitorExecutionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.ListModelMonitorExecutionsInput, ...func(*sagemaker.Options)) *sagemaker.ListModelMonitorExecutionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.ListModelMonitorExecutionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.ListModelMonitorExecutionsInput, ...func(*sagemaker.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -15601,6 +16119,43 @@ func (_m *IClient) UpdateModelCard(ctx context.Context, params *sagemaker.Update
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.UpdateModelCardInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateModelMonitorConfig provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateModelMonitorConfig(ctx context.Context, params *sagemaker.UpdateModelMonitorConfigInput, optFns ...func(*sagemaker.Options)) (*sagemaker.UpdateModelMonitorConfigOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateModelMonitorConfig")
+	}
+
+	var r0 *sagemaker.UpdateModelMonitorConfigOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.UpdateModelMonitorConfigInput, ...func(*sagemaker.Options)) (*sagemaker.UpdateModelMonitorConfigOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.UpdateModelMonitorConfigInput, ...func(*sagemaker.Options)) *sagemaker.UpdateModelMonitorConfigOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.UpdateModelMonitorConfigOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.UpdateModelMonitorConfigInput, ...func(*sagemaker.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

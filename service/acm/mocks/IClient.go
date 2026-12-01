@@ -311,6 +311,80 @@ func (_m *IClient) DeleteCertificate(ctx context.Context, params *acm.DeleteCert
 	return r0, r1
 }
 
+// DeleteMemberCertificate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteMemberCertificate(ctx context.Context, params *acm.DeleteMemberCertificateInput, optFns ...func(*acm.Options)) (*acm.DeleteMemberCertificateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteMemberCertificate")
+	}
+
+	var r0 *acm.DeleteMemberCertificateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.DeleteMemberCertificateInput, ...func(*acm.Options)) (*acm.DeleteMemberCertificateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.DeleteMemberCertificateInput, ...func(*acm.Options)) *acm.DeleteMemberCertificateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.DeleteMemberCertificateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.DeleteMemberCertificateInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteMemberCertificateAuthority provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteMemberCertificateAuthority(ctx context.Context, params *acm.DeleteMemberCertificateAuthorityInput, optFns ...func(*acm.Options)) (*acm.DeleteMemberCertificateAuthorityOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteMemberCertificateAuthority")
+	}
+
+	var r0 *acm.DeleteMemberCertificateAuthorityOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.DeleteMemberCertificateAuthorityInput, ...func(*acm.Options)) (*acm.DeleteMemberCertificateAuthorityOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.DeleteMemberCertificateAuthorityInput, ...func(*acm.Options)) *acm.DeleteMemberCertificateAuthorityOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.DeleteMemberCertificateAuthorityOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.DeleteMemberCertificateAuthorityInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DescribeAcmeAccount provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DescribeAcmeAccount(ctx context.Context, params *acm.DescribeAcmeAccountInput, optFns ...func(*acm.Options)) (*acm.DescribeAcmeAccountOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -644,6 +718,80 @@ func (_m *IClient) GetCertificate(ctx context.Context, params *acm.GetCertificat
 	return r0, r1
 }
 
+// GetInventoryConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetInventoryConfiguration(ctx context.Context, params *acm.GetInventoryConfigurationInput, optFns ...func(*acm.Options)) (*acm.GetInventoryConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetInventoryConfiguration")
+	}
+
+	var r0 *acm.GetInventoryConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.GetInventoryConfigurationInput, ...func(*acm.Options)) (*acm.GetInventoryConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.GetInventoryConfigurationInput, ...func(*acm.Options)) *acm.GetInventoryConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.GetInventoryConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.GetInventoryConfigurationInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetInventoryInsights provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetInventoryInsights(ctx context.Context, params *acm.GetInventoryInsightsInput, optFns ...func(*acm.Options)) (*acm.GetInventoryInsightsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetInventoryInsights")
+	}
+
+	var r0 *acm.GetInventoryInsightsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.GetInventoryInsightsInput, ...func(*acm.Options)) (*acm.GetInventoryInsightsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.GetInventoryInsightsInput, ...func(*acm.Options)) *acm.GetInventoryInsightsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.GetInventoryInsightsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.GetInventoryInsightsInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ImportCertificate provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ImportCertificate(ctx context.Context, params *acm.ImportCertificateInput, optFns ...func(*acm.Options)) (*acm.ImportCertificateOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -903,6 +1051,117 @@ func (_m *IClient) ListCertificates(ctx context.Context, params *acm.ListCertifi
 	return r0, r1
 }
 
+// ListInventoryFindings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListInventoryFindings(ctx context.Context, params *acm.ListInventoryFindingsInput, optFns ...func(*acm.Options)) (*acm.ListInventoryFindingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListInventoryFindings")
+	}
+
+	var r0 *acm.ListInventoryFindingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.ListInventoryFindingsInput, ...func(*acm.Options)) (*acm.ListInventoryFindingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.ListInventoryFindingsInput, ...func(*acm.Options)) *acm.ListInventoryFindingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.ListInventoryFindingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.ListInventoryFindingsInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListInventoryRelatedResources provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListInventoryRelatedResources(ctx context.Context, params *acm.ListInventoryRelatedResourcesInput, optFns ...func(*acm.Options)) (*acm.ListInventoryRelatedResourcesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListInventoryRelatedResources")
+	}
+
+	var r0 *acm.ListInventoryRelatedResourcesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.ListInventoryRelatedResourcesInput, ...func(*acm.Options)) (*acm.ListInventoryRelatedResourcesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.ListInventoryRelatedResourcesInput, ...func(*acm.Options)) *acm.ListInventoryRelatedResourcesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.ListInventoryRelatedResourcesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.ListInventoryRelatedResourcesInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListInventoryUsages provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListInventoryUsages(ctx context.Context, params *acm.ListInventoryUsagesInput, optFns ...func(*acm.Options)) (*acm.ListInventoryUsagesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListInventoryUsages")
+	}
+
+	var r0 *acm.ListInventoryUsagesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.ListInventoryUsagesInput, ...func(*acm.Options)) (*acm.ListInventoryUsagesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.ListInventoryUsagesInput, ...func(*acm.Options)) *acm.ListInventoryUsagesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.ListInventoryUsagesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.ListInventoryUsagesInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListTagsForCertificate provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListTagsForCertificate(ctx context.Context, params *acm.ListTagsForCertificateInput, optFns ...func(*acm.Options)) (*acm.ListTagsForCertificateOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1032,6 +1291,43 @@ func (_m *IClient) PutAccountConfiguration(ctx context.Context, params *acm.PutA
 	return r0, r1
 }
 
+// PutInventoryConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutInventoryConfiguration(ctx context.Context, params *acm.PutInventoryConfigurationInput, optFns ...func(*acm.Options)) (*acm.PutInventoryConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutInventoryConfiguration")
+	}
+
+	var r0 *acm.PutInventoryConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.PutInventoryConfigurationInput, ...func(*acm.Options)) (*acm.PutInventoryConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.PutInventoryConfigurationInput, ...func(*acm.Options)) *acm.PutInventoryConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.PutInventoryConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.PutInventoryConfigurationInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // RemoveTagsFromCertificate provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) RemoveTagsFromCertificate(ctx context.Context, params *acm.RemoveTagsFromCertificateInput, optFns ...func(*acm.Options)) (*acm.RemoveTagsFromCertificateOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1106,6 +1402,43 @@ func (_m *IClient) RenewCertificate(ctx context.Context, params *acm.RenewCertif
 	return r0, r1
 }
 
+// RenewMemberCertificate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RenewMemberCertificate(ctx context.Context, params *acm.RenewMemberCertificateInput, optFns ...func(*acm.Options)) (*acm.RenewMemberCertificateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RenewMemberCertificate")
+	}
+
+	var r0 *acm.RenewMemberCertificateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RenewMemberCertificateInput, ...func(*acm.Options)) (*acm.RenewMemberCertificateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RenewMemberCertificateInput, ...func(*acm.Options)) *acm.RenewMemberCertificateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.RenewMemberCertificateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.RenewMemberCertificateInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // RequestCertificate provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) RequestCertificate(ctx context.Context, params *acm.RequestCertificateInput, optFns ...func(*acm.Options)) (*acm.RequestCertificateOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1172,6 +1505,43 @@ func (_m *IClient) ResendValidationEmail(ctx context.Context, params *acm.Resend
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *acm.ResendValidationEmailInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// RestoreMemberCertificateAuthority provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RestoreMemberCertificateAuthority(ctx context.Context, params *acm.RestoreMemberCertificateAuthorityInput, optFns ...func(*acm.Options)) (*acm.RestoreMemberCertificateAuthorityOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RestoreMemberCertificateAuthority")
+	}
+
+	var r0 *acm.RestoreMemberCertificateAuthorityOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RestoreMemberCertificateAuthorityInput, ...func(*acm.Options)) (*acm.RestoreMemberCertificateAuthorityOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RestoreMemberCertificateAuthorityInput, ...func(*acm.Options)) *acm.RestoreMemberCertificateAuthorityOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.RestoreMemberCertificateAuthorityOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.RestoreMemberCertificateAuthorityInput, ...func(*acm.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1291,6 +1661,80 @@ func (_m *IClient) RevokeCertificate(ctx context.Context, params *acm.RevokeCert
 	return r0, r1
 }
 
+// RevokeMemberCertificate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RevokeMemberCertificate(ctx context.Context, params *acm.RevokeMemberCertificateInput, optFns ...func(*acm.Options)) (*acm.RevokeMemberCertificateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RevokeMemberCertificate")
+	}
+
+	var r0 *acm.RevokeMemberCertificateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RevokeMemberCertificateInput, ...func(*acm.Options)) (*acm.RevokeMemberCertificateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RevokeMemberCertificateInput, ...func(*acm.Options)) *acm.RevokeMemberCertificateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.RevokeMemberCertificateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.RevokeMemberCertificateInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// RevokeMemberIssuedCertificate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RevokeMemberIssuedCertificate(ctx context.Context, params *acm.RevokeMemberIssuedCertificateInput, optFns ...func(*acm.Options)) (*acm.RevokeMemberIssuedCertificateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RevokeMemberIssuedCertificate")
+	}
+
+	var r0 *acm.RevokeMemberIssuedCertificateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RevokeMemberIssuedCertificateInput, ...func(*acm.Options)) (*acm.RevokeMemberIssuedCertificateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.RevokeMemberIssuedCertificateInput, ...func(*acm.Options)) *acm.RevokeMemberIssuedCertificateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.RevokeMemberIssuedCertificateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.RevokeMemberIssuedCertificateInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // SearchCertificates provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) SearchCertificates(ctx context.Context, params *acm.SearchCertificatesInput, optFns ...func(*acm.Options)) (*acm.SearchCertificatesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1320,6 +1764,43 @@ func (_m *IClient) SearchCertificates(ctx context.Context, params *acm.SearchCer
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *acm.SearchCertificatesInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// SearchInventory provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) SearchInventory(ctx context.Context, params *acm.SearchInventoryInput, optFns ...func(*acm.Options)) (*acm.SearchInventoryOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for SearchInventory")
+	}
+
+	var r0 *acm.SearchInventoryOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.SearchInventoryInput, ...func(*acm.Options)) (*acm.SearchInventoryOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.SearchInventoryInput, ...func(*acm.Options)) *acm.SearchInventoryOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.SearchInventoryOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.SearchInventoryInput, ...func(*acm.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1505,6 +1986,80 @@ func (_m *IClient) UpdateCertificateOptions(ctx context.Context, params *acm.Upd
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *acm.UpdateCertificateOptionsInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateMemberCertificateAuthority provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateMemberCertificateAuthority(ctx context.Context, params *acm.UpdateMemberCertificateAuthorityInput, optFns ...func(*acm.Options)) (*acm.UpdateMemberCertificateAuthorityOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateMemberCertificateAuthority")
+	}
+
+	var r0 *acm.UpdateMemberCertificateAuthorityOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.UpdateMemberCertificateAuthorityInput, ...func(*acm.Options)) (*acm.UpdateMemberCertificateAuthorityOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.UpdateMemberCertificateAuthorityInput, ...func(*acm.Options)) *acm.UpdateMemberCertificateAuthorityOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.UpdateMemberCertificateAuthorityOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.UpdateMemberCertificateAuthorityInput, ...func(*acm.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateMemberCertificateOptions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateMemberCertificateOptions(ctx context.Context, params *acm.UpdateMemberCertificateOptionsInput, optFns ...func(*acm.Options)) (*acm.UpdateMemberCertificateOptionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateMemberCertificateOptions")
+	}
+
+	var r0 *acm.UpdateMemberCertificateOptionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.UpdateMemberCertificateOptionsInput, ...func(*acm.Options)) (*acm.UpdateMemberCertificateOptionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *acm.UpdateMemberCertificateOptionsInput, ...func(*acm.Options)) *acm.UpdateMemberCertificateOptionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*acm.UpdateMemberCertificateOptionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *acm.UpdateMemberCertificateOptionsInput, ...func(*acm.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

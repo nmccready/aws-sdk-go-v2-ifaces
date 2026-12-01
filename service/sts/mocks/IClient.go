@@ -273,6 +273,43 @@ func (_m *IClient) GetCallerIdentity(ctx context.Context, params *sts.GetCallerI
 	return r0, r1
 }
 
+// GetCertificate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetCertificate(ctx context.Context, params *sts.GetCertificateInput, optFns ...func(*sts.Options)) (*sts.GetCertificateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetCertificate")
+	}
+
+	var r0 *sts.GetCertificateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sts.GetCertificateInput, ...func(*sts.Options)) (*sts.GetCertificateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sts.GetCertificateInput, ...func(*sts.Options)) *sts.GetCertificateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sts.GetCertificateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sts.GetCertificateInput, ...func(*sts.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetDelegatedAccessToken provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetDelegatedAccessToken(ctx context.Context, params *sts.GetDelegatedAccessTokenInput, optFns ...func(*sts.Options)) (*sts.GetDelegatedAccessTokenOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -421,6 +458,43 @@ func (_m *IClient) GetSessionToken(ctx context.Context, params *sts.GetSessionTo
 	return r0, r1
 }
 
+// GetTrustBundles provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetTrustBundles(ctx context.Context, params *sts.GetTrustBundlesInput, optFns ...func(*sts.Options)) (*sts.GetTrustBundlesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetTrustBundles")
+	}
+
+	var r0 *sts.GetTrustBundlesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sts.GetTrustBundlesInput, ...func(*sts.Options)) (*sts.GetTrustBundlesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sts.GetTrustBundlesInput, ...func(*sts.Options)) *sts.GetTrustBundlesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sts.GetTrustBundlesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sts.GetTrustBundlesInput, ...func(*sts.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetWebIdentityToken provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetWebIdentityToken(ctx context.Context, params *sts.GetWebIdentityTokenInput, optFns ...func(*sts.Options)) (*sts.GetWebIdentityTokenOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -450,6 +524,43 @@ func (_m *IClient) GetWebIdentityToken(ctx context.Context, params *sts.GetWebId
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sts.GetWebIdentityTokenInput, ...func(*sts.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// IssueWorkloadIdentityContext provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) IssueWorkloadIdentityContext(ctx context.Context, params *sts.IssueWorkloadIdentityContextInput, optFns ...func(*sts.Options)) (*sts.IssueWorkloadIdentityContextOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for IssueWorkloadIdentityContext")
+	}
+
+	var r0 *sts.IssueWorkloadIdentityContextOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sts.IssueWorkloadIdentityContextInput, ...func(*sts.Options)) (*sts.IssueWorkloadIdentityContextOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sts.IssueWorkloadIdentityContextInput, ...func(*sts.Options)) *sts.IssueWorkloadIdentityContextOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sts.IssueWorkloadIdentityContextOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sts.IssueWorkloadIdentityContextInput, ...func(*sts.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
