@@ -19,7 +19,9 @@ unresolved=$(go list -e -deps -f '{{if .Error}}{{.ImportPath}}{{end}}' ./... \
 
 for module in $unresolved; do
     echo "module proxy could not resolve $module, fetching from VCS"
-    GOPROXY=direct GONOPROXY= GOFLAGS=-mod=mod go get "$module@latest"
+    # The checksum DB lags the same way (sum.golang.org could not fetch
+    # service/context@v1.0.0 on 2026-11-29), so skip it for this one module too.
+    GOPROXY=direct GONOPROXY= GONOSUMDB="$module" GOFLAGS=-mod=mod go get "$module@latest"
 done
 
 if [ -n "$unresolved" ]; then
