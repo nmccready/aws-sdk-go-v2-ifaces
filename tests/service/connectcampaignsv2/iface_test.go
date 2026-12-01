@@ -5,7 +5,7 @@ package connectcampaignsv2_test
 // this ../../../service/connectcampaignsv2/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/connectcampaignsv2"
@@ -22,7 +22,7 @@ func TestConnectcampaignsv2ServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := connectcampaignsv2.Options{}

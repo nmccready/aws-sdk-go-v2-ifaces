@@ -5,7 +5,7 @@ package workspacesthinclient_test
 // this ../../../service/workspacesthinclient/iface.go
 
 import (
-	"context"
+	stdcontext "context" // aliased: AWS ships a service package named "context"
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/service/workspacesthinclient"
@@ -22,7 +22,7 @@ func TestWorkspacesthinclientServiceCanBeMocked(t *testing.T) {
 
 func TestIClient(t *testing.T) {
     mockClient := &mocks.IClient{}
-    ctx := context.TODO()
+    ctx := stdcontext.TODO()
 
     t.Run("TestOptions", func(t *testing.T) {
         output := workspacesthinclient.Options{}
