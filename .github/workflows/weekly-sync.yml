@@ -14,10 +14,19 @@ jobs:
   sync:
     runs-on: ubuntu-latest
 
+    env:
+      APP_CLIENT_ID: ${{ secrets.APP_CLIENT_ID }}
     steps:
+      - name: Mint GitHub App token
+        id: app
+        if: env.APP_CLIENT_ID != ''
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ env.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
       - uses: actions/checkout@v6
         with: # important, must be defined on checkout to kick publish (defining in setup/node doesn't work)
-          token: ${{ secrets.GH_TOKEN || github.token }}
+          token: ${{ steps.app.outputs.token || secrets.GH_TOKEN || github.token }}
           fetch-depth: 0 # Fetch all history to ensure branches are available
           ref: main # Ensure the workflow checks out the default branch
 
@@ -73,7 +82,7 @@ jobs:
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8
         with:
-          token: ${{ secrets.GH_TOKEN }} # Use PAT so PR triggers workflows
+          token: ${{ steps.app.outputs.token || secrets.GH_TOKEN }} # App token or PAT, so the PR triggers workflows
           commit-message: 'Automated sync'
           branch: 'automated-sync-aws-sdk-go-v2-${{ env.AWS_SDK_VERSION }}'
           title: 'Automated sync aws-sdk-go-v2-${{ env.AWS_SDK_VERSION }}'
