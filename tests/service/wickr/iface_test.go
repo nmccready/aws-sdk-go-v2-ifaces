@@ -346,6 +346,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetServerlessDataRetentionResources", func(t *testing.T) {
+        input := &wickr.GetServerlessDataRetentionResourcesInput{}
+        output := &wickr.GetServerlessDataRetentionResourcesOutput{}
+
+        mockClient.On("GetServerlessDataRetentionResources", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetServerlessDataRetentionResources(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetUser", func(t *testing.T) {
         input := &wickr.GetUserInput{}
         output := &wickr.GetUserOutput{}
@@ -463,6 +476,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListTagsForResource", func(t *testing.T) {
+        input := &wickr.ListTagsForResourceInput{}
+        output := &wickr.ListTagsForResourceOutput{}
+
+        mockClient.On("ListTagsForResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListTagsForResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListUsers", func(t *testing.T) {
         input := &wickr.ListUsersInput{}
         output := &wickr.ListUsersOutput{}
@@ -470,6 +496,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListUsers", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListUsers(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutServerlessDataRetentionResources", func(t *testing.T) {
+        input := &wickr.PutServerlessDataRetentionResourcesInput{}
+        output := &wickr.PutServerlessDataRetentionResourcesOutput{}
+
+        mockClient.On("PutServerlessDataRetentionResources", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutServerlessDataRetentionResources(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -509,6 +548,71 @@ func TestIClient(t *testing.T) {
         mockClient.On("RegisterOpentdfConfig", ctx, input).Return(output, nil)
 
         result, err := mockClient.RegisterOpentdfConfig(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestRegisterServerlessDataRetentionPortfolio", func(t *testing.T) {
+        input := &wickr.RegisterServerlessDataRetentionPortfolioInput{}
+        output := &wickr.RegisterServerlessDataRetentionPortfolioOutput{}
+
+        mockClient.On("RegisterServerlessDataRetentionPortfolio", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RegisterServerlessDataRetentionPortfolio(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartServerlessDataRetentionBotDevice", func(t *testing.T) {
+        input := &wickr.StartServerlessDataRetentionBotDeviceInput{}
+        output := &wickr.StartServerlessDataRetentionBotDeviceOutput{}
+
+        mockClient.On("StartServerlessDataRetentionBotDevice", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartServerlessDataRetentionBotDevice(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStopDataRetentionBotDevice", func(t *testing.T) {
+        input := &wickr.StopDataRetentionBotDeviceInput{}
+        output := &wickr.StopDataRetentionBotDeviceOutput{}
+
+        mockClient.On("StopDataRetentionBotDevice", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StopDataRetentionBotDevice(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestTagResource", func(t *testing.T) {
+        input := &wickr.TagResourceInput{}
+        output := &wickr.TagResourceOutput{}
+
+        mockClient.On("TagResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.TagResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUntagResource", func(t *testing.T) {
+        input := &wickr.UntagResourceInput{}
+        output := &wickr.UntagResourceOutput{}
+
+        mockClient.On("UntagResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UntagResource(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

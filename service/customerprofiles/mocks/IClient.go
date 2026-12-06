@@ -348,6 +348,43 @@ func (_m *IClient) CreateDomainLayout(ctx context.Context, params *customerprofi
 	return r0, r1
 }
 
+// CreateDomainReplicaDefinition provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateDomainReplicaDefinition(ctx context.Context, params *customerprofiles.CreateDomainReplicaDefinitionInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.CreateDomainReplicaDefinitionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateDomainReplicaDefinition")
+	}
+
+	var r0 *customerprofiles.CreateDomainReplicaDefinitionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.CreateDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) (*customerprofiles.CreateDomainReplicaDefinitionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.CreateDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) *customerprofiles.CreateDomainReplicaDefinitionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.CreateDomainReplicaDefinitionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.CreateDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateEventStream provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateEventStream(ctx context.Context, params *customerprofiles.CreateEventStreamInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.CreateEventStreamOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1717,6 +1754,43 @@ func (_m *IClient) GetDomainObjectType(ctx context.Context, params *customerprof
 	return r0, r1
 }
 
+// GetDomainReplicaDefinition provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetDomainReplicaDefinition(ctx context.Context, params *customerprofiles.GetDomainReplicaDefinitionInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.GetDomainReplicaDefinitionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetDomainReplicaDefinition")
+	}
+
+	var r0 *customerprofiles.GetDomainReplicaDefinitionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.GetDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) (*customerprofiles.GetDomainReplicaDefinitionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.GetDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) *customerprofiles.GetDomainReplicaDefinitionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.GetDomainReplicaDefinitionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.GetDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetEventStream provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetEventStream(ctx context.Context, params *customerprofiles.GetEventStreamInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.GetEventStreamOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2819,6 +2893,43 @@ func (_m *IClient) ListDomainObjectTypes(ctx context.Context, params *customerpr
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.ListDomainObjectTypesInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListDomainReplicaDefinitions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListDomainReplicaDefinitions(ctx context.Context, params *customerprofiles.ListDomainReplicaDefinitionsInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.ListDomainReplicaDefinitionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListDomainReplicaDefinitions")
+	}
+
+	var r0 *customerprofiles.ListDomainReplicaDefinitionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.ListDomainReplicaDefinitionsInput, ...func(*customerprofiles.Options)) (*customerprofiles.ListDomainReplicaDefinitionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.ListDomainReplicaDefinitionsInput, ...func(*customerprofiles.Options)) *customerprofiles.ListDomainReplicaDefinitionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.ListDomainReplicaDefinitionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.ListDomainReplicaDefinitionsInput, ...func(*customerprofiles.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -4354,6 +4465,43 @@ func (_m *IClient) UpdateDomainLayout(ctx context.Context, params *customerprofi
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.UpdateDomainLayoutInput, ...func(*customerprofiles.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateDomainReplicaDefinition provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateDomainReplicaDefinition(ctx context.Context, params *customerprofiles.UpdateDomainReplicaDefinitionInput, optFns ...func(*customerprofiles.Options)) (*customerprofiles.UpdateDomainReplicaDefinitionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateDomainReplicaDefinition")
+	}
+
+	var r0 *customerprofiles.UpdateDomainReplicaDefinitionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.UpdateDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) (*customerprofiles.UpdateDomainReplicaDefinitionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *customerprofiles.UpdateDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) *customerprofiles.UpdateDomainReplicaDefinitionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*customerprofiles.UpdateDomainReplicaDefinitionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *customerprofiles.UpdateDomainReplicaDefinitionInput, ...func(*customerprofiles.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

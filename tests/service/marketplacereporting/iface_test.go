@@ -34,6 +34,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateDataSubscription", func(t *testing.T) {
+        input := &marketplacereporting.CreateDataSubscriptionInput{}
+        output := &marketplacereporting.CreateDataSubscriptionOutput{}
+
+        mockClient.On("CreateDataSubscription", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateDataSubscription(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteDataSubscription", func(t *testing.T) {
+        input := &marketplacereporting.DeleteDataSubscriptionInput{}
+        output := &marketplacereporting.DeleteDataSubscriptionOutput{}
+
+        mockClient.On("DeleteDataSubscription", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteDataSubscription(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetBuyerDashboard", func(t *testing.T) {
         input := &marketplacereporting.GetBuyerDashboardInput{}
         output := &marketplacereporting.GetBuyerDashboardOutput{}
@@ -41,6 +67,71 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetBuyerDashboard", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetBuyerDashboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetDataSubscription", func(t *testing.T) {
+        input := &marketplacereporting.GetDataSubscriptionInput{}
+        output := &marketplacereporting.GetDataSubscriptionOutput{}
+
+        mockClient.On("GetDataSubscription", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetDataSubscription(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListDataSubscriptions", func(t *testing.T) {
+        input := &marketplacereporting.ListDataSubscriptionsInput{}
+        output := &marketplacereporting.ListDataSubscriptionsOutput{}
+
+        mockClient.On("ListDataSubscriptions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListDataSubscriptions(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListTagsForResource", func(t *testing.T) {
+        input := &marketplacereporting.ListTagsForResourceInput{}
+        output := &marketplacereporting.ListTagsForResourceOutput{}
+
+        mockClient.On("ListTagsForResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListTagsForResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestTagResource", func(t *testing.T) {
+        input := &marketplacereporting.TagResourceInput{}
+        output := &marketplacereporting.TagResourceOutput{}
+
+        mockClient.On("TagResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.TagResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUntagResource", func(t *testing.T) {
+        input := &marketplacereporting.UntagResourceInput{}
+        output := &marketplacereporting.UntagResourceOutput{}
+
+        mockClient.On("UntagResource", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UntagResource(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

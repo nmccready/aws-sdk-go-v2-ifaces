@@ -14,6 +14,43 @@ type IClient struct {
 	mock.Mock
 }
 
+// AddDBClusterToDBClusterGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AddDBClusterToDBClusterGroup(ctx context.Context, params *rds.AddDBClusterToDBClusterGroupInput, optFns ...func(*rds.Options)) (*rds.AddDBClusterToDBClusterGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AddDBClusterToDBClusterGroup")
+	}
+
+	var r0 *rds.AddDBClusterToDBClusterGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.AddDBClusterToDBClusterGroupInput, ...func(*rds.Options)) (*rds.AddDBClusterToDBClusterGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.AddDBClusterToDBClusterGroupInput, ...func(*rds.Options)) *rds.AddDBClusterToDBClusterGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.AddDBClusterToDBClusterGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.AddDBClusterToDBClusterGroupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AddRoleToDBCluster provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AddRoleToDBCluster(ctx context.Context, params *rds.AddRoleToDBClusterInput, optFns ...func(*rds.Options)) (*rds.AddRoleToDBClusterOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -569,6 +606,43 @@ func (_m *IClient) CreateBlueGreenDeployment(ctx context.Context, params *rds.Cr
 	return r0, r1
 }
 
+// CreateBranch provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateBranch(ctx context.Context, params *rds.CreateBranchInput, optFns ...func(*rds.Options)) (*rds.CreateBranchOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateBranch")
+	}
+
+	var r0 *rds.CreateBranchOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateBranchInput, ...func(*rds.Options)) (*rds.CreateBranchOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateBranchInput, ...func(*rds.Options)) *rds.CreateBranchOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.CreateBranchOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.CreateBranchInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateCustomDBEngineVersion provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateCustomDBEngineVersion(ctx context.Context, params *rds.CreateCustomDBEngineVersionInput, optFns ...func(*rds.Options)) (*rds.CreateCustomDBEngineVersionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -709,6 +783,80 @@ func (_m *IClient) CreateDBClusterEndpoint(ctx context.Context, params *rds.Crea
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *rds.CreateDBClusterEndpointInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateDBClusterGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateDBClusterGroup(ctx context.Context, params *rds.CreateDBClusterGroupInput, optFns ...func(*rds.Options)) (*rds.CreateDBClusterGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateDBClusterGroup")
+	}
+
+	var r0 *rds.CreateDBClusterGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateDBClusterGroupInput, ...func(*rds.Options)) (*rds.CreateDBClusterGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateDBClusterGroupInput, ...func(*rds.Options)) *rds.CreateDBClusterGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.CreateDBClusterGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.CreateDBClusterGroupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateDBClusterGroupSnapshot provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateDBClusterGroupSnapshot(ctx context.Context, params *rds.CreateDBClusterGroupSnapshotInput, optFns ...func(*rds.Options)) (*rds.CreateDBClusterGroupSnapshotOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateDBClusterGroupSnapshot")
+	}
+
+	var r0 *rds.CreateDBClusterGroupSnapshotOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateDBClusterGroupSnapshotInput, ...func(*rds.Options)) (*rds.CreateDBClusterGroupSnapshotOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateDBClusterGroupSnapshotInput, ...func(*rds.Options)) *rds.CreateDBClusterGroupSnapshotOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.CreateDBClusterGroupSnapshotOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.CreateDBClusterGroupSnapshotInput, ...func(*rds.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1124,6 +1272,43 @@ func (_m *IClient) CreateDBSubnetGroup(ctx context.Context, params *rds.CreateDB
 	return r0, r1
 }
 
+// CreateDataGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateDataGroup(ctx context.Context, params *rds.CreateDataGroupInput, optFns ...func(*rds.Options)) (*rds.CreateDataGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateDataGroup")
+	}
+
+	var r0 *rds.CreateDataGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateDataGroupInput, ...func(*rds.Options)) (*rds.CreateDataGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.CreateDataGroupInput, ...func(*rds.Options)) *rds.CreateDataGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.CreateDataGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.CreateDataGroupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateEventSubscription provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateEventSubscription(ctx context.Context, params *rds.CreateEventSubscriptionInput, optFns ...func(*rds.Options)) (*rds.CreateEventSubscriptionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1346,6 +1531,43 @@ func (_m *IClient) DeleteBlueGreenDeployment(ctx context.Context, params *rds.De
 	return r0, r1
 }
 
+// DeleteBranch provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteBranch(ctx context.Context, params *rds.DeleteBranchInput, optFns ...func(*rds.Options)) (*rds.DeleteBranchOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteBranch")
+	}
+
+	var r0 *rds.DeleteBranchOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteBranchInput, ...func(*rds.Options)) (*rds.DeleteBranchOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteBranchInput, ...func(*rds.Options)) *rds.DeleteBranchOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DeleteBranchOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DeleteBranchInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteCustomDBEngineVersion provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteCustomDBEngineVersion(ctx context.Context, params *rds.DeleteCustomDBEngineVersionInput, optFns ...func(*rds.Options)) (*rds.DeleteCustomDBEngineVersionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1486,6 +1708,117 @@ func (_m *IClient) DeleteDBClusterEndpoint(ctx context.Context, params *rds.Dele
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *rds.DeleteDBClusterEndpointInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteDBClusterGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteDBClusterGroup(ctx context.Context, params *rds.DeleteDBClusterGroupInput, optFns ...func(*rds.Options)) (*rds.DeleteDBClusterGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteDBClusterGroup")
+	}
+
+	var r0 *rds.DeleteDBClusterGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDBClusterGroupInput, ...func(*rds.Options)) (*rds.DeleteDBClusterGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDBClusterGroupInput, ...func(*rds.Options)) *rds.DeleteDBClusterGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DeleteDBClusterGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DeleteDBClusterGroupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteDBClusterGroupAutomatedBackup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteDBClusterGroupAutomatedBackup(ctx context.Context, params *rds.DeleteDBClusterGroupAutomatedBackupInput, optFns ...func(*rds.Options)) (*rds.DeleteDBClusterGroupAutomatedBackupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteDBClusterGroupAutomatedBackup")
+	}
+
+	var r0 *rds.DeleteDBClusterGroupAutomatedBackupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDBClusterGroupAutomatedBackupInput, ...func(*rds.Options)) (*rds.DeleteDBClusterGroupAutomatedBackupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDBClusterGroupAutomatedBackupInput, ...func(*rds.Options)) *rds.DeleteDBClusterGroupAutomatedBackupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DeleteDBClusterGroupAutomatedBackupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DeleteDBClusterGroupAutomatedBackupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteDBClusterGroupSnapshot provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteDBClusterGroupSnapshot(ctx context.Context, params *rds.DeleteDBClusterGroupSnapshotInput, optFns ...func(*rds.Options)) (*rds.DeleteDBClusterGroupSnapshotOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteDBClusterGroupSnapshot")
+	}
+
+	var r0 *rds.DeleteDBClusterGroupSnapshotOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDBClusterGroupSnapshotInput, ...func(*rds.Options)) (*rds.DeleteDBClusterGroupSnapshotOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDBClusterGroupSnapshotInput, ...func(*rds.Options)) *rds.DeleteDBClusterGroupSnapshotOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DeleteDBClusterGroupSnapshotOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DeleteDBClusterGroupSnapshotInput, ...func(*rds.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1901,6 +2234,43 @@ func (_m *IClient) DeleteDBSubnetGroup(ctx context.Context, params *rds.DeleteDB
 	return r0, r1
 }
 
+// DeleteDataGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteDataGroup(ctx context.Context, params *rds.DeleteDataGroupInput, optFns ...func(*rds.Options)) (*rds.DeleteDataGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteDataGroup")
+	}
+
+	var r0 *rds.DeleteDataGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDataGroupInput, ...func(*rds.Options)) (*rds.DeleteDataGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DeleteDataGroupInput, ...func(*rds.Options)) *rds.DeleteDataGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DeleteDataGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DeleteDataGroupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteEventSubscription provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteEventSubscription(ctx context.Context, params *rds.DeleteEventSubscriptionInput, optFns ...func(*rds.Options)) (*rds.DeleteEventSubscriptionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2197,6 +2567,43 @@ func (_m *IClient) DescribeBlueGreenDeployments(ctx context.Context, params *rds
 	return r0, r1
 }
 
+// DescribeBranches provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeBranches(ctx context.Context, params *rds.DescribeBranchesInput, optFns ...func(*rds.Options)) (*rds.DescribeBranchesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeBranches")
+	}
+
+	var r0 *rds.DescribeBranchesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeBranchesInput, ...func(*rds.Options)) (*rds.DescribeBranchesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeBranchesInput, ...func(*rds.Options)) *rds.DescribeBranchesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeBranchesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeBranchesInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DescribeCertificates provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DescribeCertificates(ctx context.Context, params *rds.DescribeCertificatesInput, optFns ...func(*rds.Options)) (*rds.DescribeCertificatesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2382,6 +2789,154 @@ func (_m *IClient) DescribeDBClusterEndpoints(ctx context.Context, params *rds.D
 	return r0, r1
 }
 
+// DescribeDBClusterGroupAutomatedBackupMembers provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeDBClusterGroupAutomatedBackupMembers(ctx context.Context, params *rds.DescribeDBClusterGroupAutomatedBackupMembersInput, optFns ...func(*rds.Options)) (*rds.DescribeDBClusterGroupAutomatedBackupMembersOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeDBClusterGroupAutomatedBackupMembers")
+	}
+
+	var r0 *rds.DescribeDBClusterGroupAutomatedBackupMembersOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupAutomatedBackupMembersInput, ...func(*rds.Options)) (*rds.DescribeDBClusterGroupAutomatedBackupMembersOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupAutomatedBackupMembersInput, ...func(*rds.Options)) *rds.DescribeDBClusterGroupAutomatedBackupMembersOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeDBClusterGroupAutomatedBackupMembersOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDBClusterGroupAutomatedBackupMembersInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeDBClusterGroupAutomatedBackups provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeDBClusterGroupAutomatedBackups(ctx context.Context, params *rds.DescribeDBClusterGroupAutomatedBackupsInput, optFns ...func(*rds.Options)) (*rds.DescribeDBClusterGroupAutomatedBackupsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeDBClusterGroupAutomatedBackups")
+	}
+
+	var r0 *rds.DescribeDBClusterGroupAutomatedBackupsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupAutomatedBackupsInput, ...func(*rds.Options)) (*rds.DescribeDBClusterGroupAutomatedBackupsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupAutomatedBackupsInput, ...func(*rds.Options)) *rds.DescribeDBClusterGroupAutomatedBackupsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeDBClusterGroupAutomatedBackupsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDBClusterGroupAutomatedBackupsInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeDBClusterGroupSnapshots provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeDBClusterGroupSnapshots(ctx context.Context, params *rds.DescribeDBClusterGroupSnapshotsInput, optFns ...func(*rds.Options)) (*rds.DescribeDBClusterGroupSnapshotsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeDBClusterGroupSnapshots")
+	}
+
+	var r0 *rds.DescribeDBClusterGroupSnapshotsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupSnapshotsInput, ...func(*rds.Options)) (*rds.DescribeDBClusterGroupSnapshotsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupSnapshotsInput, ...func(*rds.Options)) *rds.DescribeDBClusterGroupSnapshotsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeDBClusterGroupSnapshotsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDBClusterGroupSnapshotsInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeDBClusterGroups provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeDBClusterGroups(ctx context.Context, params *rds.DescribeDBClusterGroupsInput, optFns ...func(*rds.Options)) (*rds.DescribeDBClusterGroupsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeDBClusterGroups")
+	}
+
+	var r0 *rds.DescribeDBClusterGroupsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupsInput, ...func(*rds.Options)) (*rds.DescribeDBClusterGroupsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterGroupsInput, ...func(*rds.Options)) *rds.DescribeDBClusterGroupsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeDBClusterGroupsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDBClusterGroupsInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DescribeDBClusterParameterGroups provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DescribeDBClusterParameterGroups(ctx context.Context, params *rds.DescribeDBClusterParameterGroupsInput, optFns ...func(*rds.Options)) (*rds.DescribeDBClusterParameterGroupsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2485,6 +3040,43 @@ func (_m *IClient) DescribeDBClusterSnapshotAttributes(ctx context.Context, para
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDBClusterSnapshotAttributesInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeDBClusterSnapshotDataGroups provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeDBClusterSnapshotDataGroups(ctx context.Context, params *rds.DescribeDBClusterSnapshotDataGroupsInput, optFns ...func(*rds.Options)) (*rds.DescribeDBClusterSnapshotDataGroupsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeDBClusterSnapshotDataGroups")
+	}
+
+	var r0 *rds.DescribeDBClusterSnapshotDataGroupsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterSnapshotDataGroupsInput, ...func(*rds.Options)) (*rds.DescribeDBClusterSnapshotDataGroupsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDBClusterSnapshotDataGroupsInput, ...func(*rds.Options)) *rds.DescribeDBClusterSnapshotDataGroupsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeDBClusterSnapshotDataGroupsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDBClusterSnapshotDataGroupsInput, ...func(*rds.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -3225,6 +3817,80 @@ func (_m *IClient) DescribeDBSubnetGroups(ctx context.Context, params *rds.Descr
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDBSubnetGroupsInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeDataGroupRestoreWindows provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeDataGroupRestoreWindows(ctx context.Context, params *rds.DescribeDataGroupRestoreWindowsInput, optFns ...func(*rds.Options)) (*rds.DescribeDataGroupRestoreWindowsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeDataGroupRestoreWindows")
+	}
+
+	var r0 *rds.DescribeDataGroupRestoreWindowsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDataGroupRestoreWindowsInput, ...func(*rds.Options)) (*rds.DescribeDataGroupRestoreWindowsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDataGroupRestoreWindowsInput, ...func(*rds.Options)) *rds.DescribeDataGroupRestoreWindowsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeDataGroupRestoreWindowsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDataGroupRestoreWindowsInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeDataGroups provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeDataGroups(ctx context.Context, params *rds.DescribeDataGroupsInput, optFns ...func(*rds.Options)) (*rds.DescribeDataGroupsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeDataGroups")
+	}
+
+	var r0 *rds.DescribeDataGroupsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDataGroupsInput, ...func(*rds.Options)) (*rds.DescribeDataGroupsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.DescribeDataGroupsInput, ...func(*rds.Options)) *rds.DescribeDataGroupsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.DescribeDataGroupsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.DescribeDataGroupsInput, ...func(*rds.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -4380,6 +5046,43 @@ func (_m *IClient) ModifyDBClusterEndpoint(ctx context.Context, params *rds.Modi
 	return r0, r1
 }
 
+// ModifyDBClusterGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ModifyDBClusterGroup(ctx context.Context, params *rds.ModifyDBClusterGroupInput, optFns ...func(*rds.Options)) (*rds.ModifyDBClusterGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ModifyDBClusterGroup")
+	}
+
+	var r0 *rds.ModifyDBClusterGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.ModifyDBClusterGroupInput, ...func(*rds.Options)) (*rds.ModifyDBClusterGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.ModifyDBClusterGroupInput, ...func(*rds.Options)) *rds.ModifyDBClusterGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.ModifyDBClusterGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.ModifyDBClusterGroupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ModifyDBClusterParameterGroup provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ModifyDBClusterParameterGroup(ctx context.Context, params *rds.ModifyDBClusterParameterGroupInput, optFns ...func(*rds.Options)) (*rds.ModifyDBClusterParameterGroupOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -4824,6 +5527,43 @@ func (_m *IClient) ModifyDBSubnetGroup(ctx context.Context, params *rds.ModifyDB
 	return r0, r1
 }
 
+// ModifyDataGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ModifyDataGroup(ctx context.Context, params *rds.ModifyDataGroupInput, optFns ...func(*rds.Options)) (*rds.ModifyDataGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ModifyDataGroup")
+	}
+
+	var r0 *rds.ModifyDataGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.ModifyDataGroupInput, ...func(*rds.Options)) (*rds.ModifyDataGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.ModifyDataGroupInput, ...func(*rds.Options)) *rds.ModifyDataGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.ModifyDataGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.ModifyDataGroupInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ModifyEventSubscription provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ModifyEventSubscription(ctx context.Context, params *rds.ModifyEventSubscriptionInput, optFns ...func(*rds.Options)) (*rds.ModifyEventSubscriptionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -5001,6 +5741,43 @@ func (_m *IClient) ModifyTenantDatabase(ctx context.Context, params *rds.ModifyT
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *rds.ModifyTenantDatabaseInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// MoveDataGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) MoveDataGroup(ctx context.Context, params *rds.MoveDataGroupInput, optFns ...func(*rds.Options)) (*rds.MoveDataGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for MoveDataGroup")
+	}
+
+	var r0 *rds.MoveDataGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.MoveDataGroupInput, ...func(*rds.Options)) (*rds.MoveDataGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.MoveDataGroupInput, ...func(*rds.Options)) *rds.MoveDataGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.MoveDataGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.MoveDataGroupInput, ...func(*rds.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -5278,6 +6055,43 @@ func (_m *IClient) RegisterDBProxyTargets(ctx context.Context, params *rds.Regis
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *rds.RegisterDBProxyTargetsInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// RemoveDBClusterFromDBClusterGroup provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RemoveDBClusterFromDBClusterGroup(ctx context.Context, params *rds.RemoveDBClusterFromDBClusterGroupInput, optFns ...func(*rds.Options)) (*rds.RemoveDBClusterFromDBClusterGroupOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RemoveDBClusterFromDBClusterGroup")
+	}
+
+	var r0 *rds.RemoveDBClusterFromDBClusterGroupOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.RemoveDBClusterFromDBClusterGroupInput, ...func(*rds.Options)) (*rds.RemoveDBClusterFromDBClusterGroupOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.RemoveDBClusterFromDBClusterGroupInput, ...func(*rds.Options)) *rds.RemoveDBClusterFromDBClusterGroupOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.RemoveDBClusterFromDBClusterGroupOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.RemoveDBClusterFromDBClusterGroupInput, ...func(*rds.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -5619,6 +6433,80 @@ func (_m *IClient) RestoreDBClusterFromSnapshot(ctx context.Context, params *rds
 	return r0, r1
 }
 
+// RestoreDBClusterGroupFromSnapshot provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RestoreDBClusterGroupFromSnapshot(ctx context.Context, params *rds.RestoreDBClusterGroupFromSnapshotInput, optFns ...func(*rds.Options)) (*rds.RestoreDBClusterGroupFromSnapshotOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RestoreDBClusterGroupFromSnapshot")
+	}
+
+	var r0 *rds.RestoreDBClusterGroupFromSnapshotOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.RestoreDBClusterGroupFromSnapshotInput, ...func(*rds.Options)) (*rds.RestoreDBClusterGroupFromSnapshotOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.RestoreDBClusterGroupFromSnapshotInput, ...func(*rds.Options)) *rds.RestoreDBClusterGroupFromSnapshotOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.RestoreDBClusterGroupFromSnapshotOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.RestoreDBClusterGroupFromSnapshotInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// RestoreDBClusterGroupToPointInTime provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RestoreDBClusterGroupToPointInTime(ctx context.Context, params *rds.RestoreDBClusterGroupToPointInTimeInput, optFns ...func(*rds.Options)) (*rds.RestoreDBClusterGroupToPointInTimeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RestoreDBClusterGroupToPointInTime")
+	}
+
+	var r0 *rds.RestoreDBClusterGroupToPointInTimeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.RestoreDBClusterGroupToPointInTimeInput, ...func(*rds.Options)) (*rds.RestoreDBClusterGroupToPointInTimeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.RestoreDBClusterGroupToPointInTimeInput, ...func(*rds.Options)) *rds.RestoreDBClusterGroupToPointInTimeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.RestoreDBClusterGroupToPointInTimeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.RestoreDBClusterGroupToPointInTimeInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // RestoreDBClusterToPointInTime provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) RestoreDBClusterToPointInTime(ctx context.Context, params *rds.RestoreDBClusterToPointInTimeInput, optFns ...func(*rds.Options)) (*rds.RestoreDBClusterToPointInTimeOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -5759,6 +6647,43 @@ func (_m *IClient) RestoreDBInstanceToPointInTime(ctx context.Context, params *r
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *rds.RestoreDBInstanceToPointInTimeInput, ...func(*rds.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ResyncIntegration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ResyncIntegration(ctx context.Context, params *rds.ResyncIntegrationInput, optFns ...func(*rds.Options)) (*rds.ResyncIntegrationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ResyncIntegration")
+	}
+
+	var r0 *rds.ResyncIntegrationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.ResyncIntegrationInput, ...func(*rds.Options)) (*rds.ResyncIntegrationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *rds.ResyncIntegrationInput, ...func(*rds.Options)) *rds.ResyncIntegrationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*rds.ResyncIntegrationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *rds.ResyncIntegrationInput, ...func(*rds.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

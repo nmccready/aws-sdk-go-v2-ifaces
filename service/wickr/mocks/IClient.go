@@ -902,6 +902,43 @@ func (_m *IClient) GetSecurityGroup(ctx context.Context, params *wickr.GetSecuri
 	return r0, r1
 }
 
+// GetServerlessDataRetentionResources provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetServerlessDataRetentionResources(ctx context.Context, params *wickr.GetServerlessDataRetentionResourcesInput, optFns ...func(*wickr.Options)) (*wickr.GetServerlessDataRetentionResourcesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetServerlessDataRetentionResources")
+	}
+
+	var r0 *wickr.GetServerlessDataRetentionResourcesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.GetServerlessDataRetentionResourcesInput, ...func(*wickr.Options)) (*wickr.GetServerlessDataRetentionResourcesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.GetServerlessDataRetentionResourcesInput, ...func(*wickr.Options)) *wickr.GetServerlessDataRetentionResourcesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.GetServerlessDataRetentionResourcesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.GetServerlessDataRetentionResourcesInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetUser provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetUser(ctx context.Context, params *wickr.GetUserInput, optFns ...func(*wickr.Options)) (*wickr.GetUserOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1235,6 +1272,43 @@ func (_m *IClient) ListSecurityGroups(ctx context.Context, params *wickr.ListSec
 	return r0, r1
 }
 
+// ListTagsForResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListTagsForResource(ctx context.Context, params *wickr.ListTagsForResourceInput, optFns ...func(*wickr.Options)) (*wickr.ListTagsForResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListTagsForResource")
+	}
+
+	var r0 *wickr.ListTagsForResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.ListTagsForResourceInput, ...func(*wickr.Options)) (*wickr.ListTagsForResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.ListTagsForResourceInput, ...func(*wickr.Options)) *wickr.ListTagsForResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.ListTagsForResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.ListTagsForResourceInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListUsers provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListUsers(ctx context.Context, params *wickr.ListUsersInput, optFns ...func(*wickr.Options)) (*wickr.ListUsersOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1288,6 +1362,43 @@ func (_m *IClient) Options() wickr.Options {
 	}
 
 	return r0
+}
+
+// PutServerlessDataRetentionResources provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutServerlessDataRetentionResources(ctx context.Context, params *wickr.PutServerlessDataRetentionResourcesInput, optFns ...func(*wickr.Options)) (*wickr.PutServerlessDataRetentionResourcesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutServerlessDataRetentionResources")
+	}
+
+	var r0 *wickr.PutServerlessDataRetentionResourcesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.PutServerlessDataRetentionResourcesInput, ...func(*wickr.Options)) (*wickr.PutServerlessDataRetentionResourcesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.PutServerlessDataRetentionResourcesInput, ...func(*wickr.Options)) *wickr.PutServerlessDataRetentionResourcesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.PutServerlessDataRetentionResourcesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.PutServerlessDataRetentionResourcesInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
 }
 
 // RegisterOidcConfig provides a mock function with given fields: ctx, params, optFns
@@ -1393,6 +1504,191 @@ func (_m *IClient) RegisterOpentdfConfig(ctx context.Context, params *wickr.Regi
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *wickr.RegisterOpentdfConfigInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// RegisterServerlessDataRetentionPortfolio provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RegisterServerlessDataRetentionPortfolio(ctx context.Context, params *wickr.RegisterServerlessDataRetentionPortfolioInput, optFns ...func(*wickr.Options)) (*wickr.RegisterServerlessDataRetentionPortfolioOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RegisterServerlessDataRetentionPortfolio")
+	}
+
+	var r0 *wickr.RegisterServerlessDataRetentionPortfolioOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.RegisterServerlessDataRetentionPortfolioInput, ...func(*wickr.Options)) (*wickr.RegisterServerlessDataRetentionPortfolioOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.RegisterServerlessDataRetentionPortfolioInput, ...func(*wickr.Options)) *wickr.RegisterServerlessDataRetentionPortfolioOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.RegisterServerlessDataRetentionPortfolioOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.RegisterServerlessDataRetentionPortfolioInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartServerlessDataRetentionBotDevice provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartServerlessDataRetentionBotDevice(ctx context.Context, params *wickr.StartServerlessDataRetentionBotDeviceInput, optFns ...func(*wickr.Options)) (*wickr.StartServerlessDataRetentionBotDeviceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartServerlessDataRetentionBotDevice")
+	}
+
+	var r0 *wickr.StartServerlessDataRetentionBotDeviceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.StartServerlessDataRetentionBotDeviceInput, ...func(*wickr.Options)) (*wickr.StartServerlessDataRetentionBotDeviceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.StartServerlessDataRetentionBotDeviceInput, ...func(*wickr.Options)) *wickr.StartServerlessDataRetentionBotDeviceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.StartServerlessDataRetentionBotDeviceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.StartServerlessDataRetentionBotDeviceInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StopDataRetentionBotDevice provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StopDataRetentionBotDevice(ctx context.Context, params *wickr.StopDataRetentionBotDeviceInput, optFns ...func(*wickr.Options)) (*wickr.StopDataRetentionBotDeviceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StopDataRetentionBotDevice")
+	}
+
+	var r0 *wickr.StopDataRetentionBotDeviceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.StopDataRetentionBotDeviceInput, ...func(*wickr.Options)) (*wickr.StopDataRetentionBotDeviceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.StopDataRetentionBotDeviceInput, ...func(*wickr.Options)) *wickr.StopDataRetentionBotDeviceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.StopDataRetentionBotDeviceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.StopDataRetentionBotDeviceInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// TagResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) TagResource(ctx context.Context, params *wickr.TagResourceInput, optFns ...func(*wickr.Options)) (*wickr.TagResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for TagResource")
+	}
+
+	var r0 *wickr.TagResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.TagResourceInput, ...func(*wickr.Options)) (*wickr.TagResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.TagResourceInput, ...func(*wickr.Options)) *wickr.TagResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.TagResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.TagResourceInput, ...func(*wickr.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UntagResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UntagResource(ctx context.Context, params *wickr.UntagResourceInput, optFns ...func(*wickr.Options)) (*wickr.UntagResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UntagResource")
+	}
+
+	var r0 *wickr.UntagResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.UntagResourceInput, ...func(*wickr.Options)) (*wickr.UntagResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *wickr.UntagResourceInput, ...func(*wickr.Options)) *wickr.UntagResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*wickr.UntagResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *wickr.UntagResourceInput, ...func(*wickr.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

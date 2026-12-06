@@ -15,6 +15,80 @@ type IClient struct {
 	mock.Mock
 }
 
+// CreateDataSubscription provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateDataSubscription(ctx context.Context, params *marketplacereporting.CreateDataSubscriptionInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.CreateDataSubscriptionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateDataSubscription")
+	}
+
+	var r0 *marketplacereporting.CreateDataSubscriptionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.CreateDataSubscriptionInput, ...func(*marketplacereporting.Options)) (*marketplacereporting.CreateDataSubscriptionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.CreateDataSubscriptionInput, ...func(*marketplacereporting.Options)) *marketplacereporting.CreateDataSubscriptionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacereporting.CreateDataSubscriptionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacereporting.CreateDataSubscriptionInput, ...func(*marketplacereporting.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteDataSubscription provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteDataSubscription(ctx context.Context, params *marketplacereporting.DeleteDataSubscriptionInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.DeleteDataSubscriptionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteDataSubscription")
+	}
+
+	var r0 *marketplacereporting.DeleteDataSubscriptionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.DeleteDataSubscriptionInput, ...func(*marketplacereporting.Options)) (*marketplacereporting.DeleteDataSubscriptionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.DeleteDataSubscriptionInput, ...func(*marketplacereporting.Options)) *marketplacereporting.DeleteDataSubscriptionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacereporting.DeleteDataSubscriptionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacereporting.DeleteDataSubscriptionInput, ...func(*marketplacereporting.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetBuyerDashboard provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetBuyerDashboard(ctx context.Context, params *marketplacereporting.GetBuyerDashboardInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.GetBuyerDashboardOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -52,6 +126,117 @@ func (_m *IClient) GetBuyerDashboard(ctx context.Context, params *marketplacerep
 	return r0, r1
 }
 
+// GetDataSubscription provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetDataSubscription(ctx context.Context, params *marketplacereporting.GetDataSubscriptionInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.GetDataSubscriptionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetDataSubscription")
+	}
+
+	var r0 *marketplacereporting.GetDataSubscriptionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.GetDataSubscriptionInput, ...func(*marketplacereporting.Options)) (*marketplacereporting.GetDataSubscriptionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.GetDataSubscriptionInput, ...func(*marketplacereporting.Options)) *marketplacereporting.GetDataSubscriptionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacereporting.GetDataSubscriptionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacereporting.GetDataSubscriptionInput, ...func(*marketplacereporting.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListDataSubscriptions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListDataSubscriptions(ctx context.Context, params *marketplacereporting.ListDataSubscriptionsInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.ListDataSubscriptionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListDataSubscriptions")
+	}
+
+	var r0 *marketplacereporting.ListDataSubscriptionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.ListDataSubscriptionsInput, ...func(*marketplacereporting.Options)) (*marketplacereporting.ListDataSubscriptionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.ListDataSubscriptionsInput, ...func(*marketplacereporting.Options)) *marketplacereporting.ListDataSubscriptionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacereporting.ListDataSubscriptionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacereporting.ListDataSubscriptionsInput, ...func(*marketplacereporting.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListTagsForResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListTagsForResource(ctx context.Context, params *marketplacereporting.ListTagsForResourceInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.ListTagsForResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListTagsForResource")
+	}
+
+	var r0 *marketplacereporting.ListTagsForResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.ListTagsForResourceInput, ...func(*marketplacereporting.Options)) (*marketplacereporting.ListTagsForResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.ListTagsForResourceInput, ...func(*marketplacereporting.Options)) *marketplacereporting.ListTagsForResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacereporting.ListTagsForResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacereporting.ListTagsForResourceInput, ...func(*marketplacereporting.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // Options provides a mock function with no fields
 func (_m *IClient) Options() marketplacereporting.Options {
 	ret := _m.Called()
@@ -68,6 +253,80 @@ func (_m *IClient) Options() marketplacereporting.Options {
 	}
 
 	return r0
+}
+
+// TagResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) TagResource(ctx context.Context, params *marketplacereporting.TagResourceInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.TagResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for TagResource")
+	}
+
+	var r0 *marketplacereporting.TagResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.TagResourceInput, ...func(*marketplacereporting.Options)) (*marketplacereporting.TagResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.TagResourceInput, ...func(*marketplacereporting.Options)) *marketplacereporting.TagResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacereporting.TagResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacereporting.TagResourceInput, ...func(*marketplacereporting.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UntagResource provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UntagResource(ctx context.Context, params *marketplacereporting.UntagResourceInput, optFns ...func(*marketplacereporting.Options)) (*marketplacereporting.UntagResourceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UntagResource")
+	}
+
+	var r0 *marketplacereporting.UntagResourceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.UntagResourceInput, ...func(*marketplacereporting.Options)) (*marketplacereporting.UntagResourceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacereporting.UntagResourceInput, ...func(*marketplacereporting.Options)) *marketplacereporting.UntagResourceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacereporting.UntagResourceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacereporting.UntagResourceInput, ...func(*marketplacereporting.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
 }
 
 // NewIClient creates a new instance of IClient. It also registers a testing interface on the mock and a cleanup function to assert the mocks expectations.

@@ -151,6 +151,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateDomainReplicaDefinition", func(t *testing.T) {
+        input := &customerprofiles.CreateDomainReplicaDefinitionInput{}
+        output := &customerprofiles.CreateDomainReplicaDefinitionOutput{}
+
+        mockClient.On("CreateDomainReplicaDefinition", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateDomainReplicaDefinition(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateEventStream", func(t *testing.T) {
         input := &customerprofiles.CreateEventStreamInput{}
         output := &customerprofiles.CreateEventStreamOutput{}
@@ -632,6 +645,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetDomainReplicaDefinition", func(t *testing.T) {
+        input := &customerprofiles.GetDomainReplicaDefinitionInput{}
+        output := &customerprofiles.GetDomainReplicaDefinitionOutput{}
+
+        mockClient.On("GetDomainReplicaDefinition", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetDomainReplicaDefinition(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetEventStream", func(t *testing.T) {
         input := &customerprofiles.GetEventStreamInput{}
         output := &customerprofiles.GetEventStreamOutput{}
@@ -1016,6 +1042,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListDomainObjectTypes", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListDomainObjectTypes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListDomainReplicaDefinitions", func(t *testing.T) {
+        input := &customerprofiles.ListDomainReplicaDefinitionsInput{}
+        output := &customerprofiles.ListDomainReplicaDefinitionsOutput{}
+
+        mockClient.On("ListDomainReplicaDefinitions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListDomainReplicaDefinitions(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1549,6 +1588,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateDomainLayout", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateDomainLayout(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateDomainReplicaDefinition", func(t *testing.T) {
+        input := &customerprofiles.UpdateDomainReplicaDefinitionInput{}
+        output := &customerprofiles.UpdateDomainReplicaDefinitionOutput{}
+
+        mockClient.On("UpdateDomainReplicaDefinition", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateDomainReplicaDefinition(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

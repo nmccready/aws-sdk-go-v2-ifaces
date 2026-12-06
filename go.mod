@@ -26,7 +26,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/appconfig v1.54.15
 	github.com/aws/aws-sdk-go-v2/service/appconfigcloudextension v1.0.1
 	github.com/aws/aws-sdk-go-v2/service/appconfigdata v1.32.14
-	github.com/aws/aws-sdk-go-v2/service/appfabric v1.28.12
+	github.com/aws/aws-sdk-go-v2/service/appfabric v1.29.0
 	github.com/aws/aws-sdk-go-v2/service/appflow v1.61.15
 	github.com/aws/aws-sdk-go-v2/service/appintegrations v1.53.5
 	github.com/aws/aws-sdk-go-v2/service/applicationautoscaling v1.51.15
@@ -115,12 +115,12 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/computeoptimizer v1.63.0
 	github.com/aws/aws-sdk-go-v2/service/computeoptimizerautomation v1.12.3
 	github.com/aws/aws-sdk-go-v2/service/configservice v1.76.3
-	github.com/aws/aws-sdk-go-v2/service/connect v1.220.1
+	github.com/aws/aws-sdk-go-v2/service/connect v1.220.2
 	github.com/aws/aws-sdk-go-v2/service/connectcampaigns v1.30.9
 	github.com/aws/aws-sdk-go-v2/service/connectcampaignsv2 v1.26.3
 	github.com/aws/aws-sdk-go-v2/service/connectcases v1.54.3
 	github.com/aws/aws-sdk-go-v2/service/connectcontactlens v1.45.3
-	github.com/aws/aws-sdk-go-v2/service/connecthealth v1.16.3
+	github.com/aws/aws-sdk-go-v2/service/connecthealth v1.16.4
 	github.com/aws/aws-sdk-go-v2/service/connectparticipant v1.46.8
 	github.com/aws/aws-sdk-go-v2/service/connectscheduling v1.0.3
 	github.com/aws/aws-sdk-go-v2/service/context v1.0.0
@@ -132,7 +132,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/costoptimizationhub v1.35.12
 	github.com/aws/aws-sdk-go-v2/service/credentialbroker v1.0.1
 	github.com/aws/aws-sdk-go-v2/service/credentialbrokercontrol v1.0.1
-	github.com/aws/aws-sdk-go-v2/service/customerprofiles v1.76.1
+	github.com/aws/aws-sdk-go-v2/service/customerprofiles v1.77.0
 	github.com/aws/aws-sdk-go-v2/service/databasemigrationservice v1.75.12
 	github.com/aws/aws-sdk-go-v2/service/databrew v1.50.9
 	github.com/aws/aws-sdk-go-v2/service/dataexchange v1.50.15
@@ -143,7 +143,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/deadline v1.45.3
 	github.com/aws/aws-sdk-go-v2/service/detective v1.47.15
 	github.com/aws/aws-sdk-go-v2/service/devicefarm v1.54.3
-	github.com/aws/aws-sdk-go-v2/service/devopsagent v1.25.3
+	github.com/aws/aws-sdk-go-v2/service/devopsagent v1.26.0
 	github.com/aws/aws-sdk-go-v2/service/devopsguru v1.50.9
 	github.com/aws/aws-sdk-go-v2/service/directconnect v1.56.3
 	github.com/aws/aws-sdk-go-v2/service/directoryservice v1.48.3
@@ -161,7 +161,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ecr v1.70.1
 	github.com/aws/aws-sdk-go-v2/service/ecrpublic v1.48.1
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3
-	github.com/aws/aws-sdk-go-v2/service/efs v1.52.1
+	github.com/aws/aws-sdk-go-v2/service/efs v1.53.0
 	github.com/aws/aws-sdk-go-v2/service/eks v1.106.0
 	github.com/aws/aws-sdk-go-v2/service/eksauth v1.24.4
 	github.com/aws/aws-sdk-go-v2/service/elasticache v1.66.3
@@ -204,14 +204,14 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/healthlake v1.54.10
 	github.com/aws/aws-sdk-go-v2/service/iam v1.69.0
 	github.com/aws/aws-sdk-go-v2/service/iamtoolbox v1.5.3
-	github.com/aws/aws-sdk-go-v2/service/identitystore v1.50.3
+	github.com/aws/aws-sdk-go-v2/service/identitystore v1.50.4
 	github.com/aws/aws-sdk-go-v2/service/imagebuilder v1.70.3
 	github.com/aws/aws-sdk-go-v2/service/inspector v1.39.15
 	github.com/aws/aws-sdk-go-v2/service/inspector2 v1.65.3
 	github.com/aws/aws-sdk-go-v2/service/inspectorscan v1.23.9
 	github.com/aws/aws-sdk-go-v2/service/interconnect v1.9.15
 	github.com/aws/aws-sdk-go-v2/service/internetmonitor v1.35.15
-	github.com/aws/aws-sdk-go-v2/service/invoicing v1.24.12
+	github.com/aws/aws-sdk-go-v2/service/invoicing v1.25.0
 	github.com/aws/aws-sdk-go-v2/service/iot v1.84.15
 	github.com/aws/aws-sdk-go-v2/service/iotdataplane v1.42.9
 	github.com/aws/aws-sdk-go-v2/service/iotdeviceadvisor v1.46.9
@@ -264,16 +264,16 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/managedblockchain v1.40.15
 	github.com/aws/aws-sdk-go-v2/service/managedblockchainquery v1.31.8
 	github.com/aws/aws-sdk-go-v2/service/marketplaceagreement v1.33.1
-	github.com/aws/aws-sdk-go-v2/service/marketplacecatalog v1.55.3
+	github.com/aws/aws-sdk-go-v2/service/marketplacecatalog v1.56.0
 	github.com/aws/aws-sdk-go-v2/service/marketplacecommerceanalytics v1.39.14
 	github.com/aws/aws-sdk-go-v2/service/marketplacedeployment v1.21.3
 	github.com/aws/aws-sdk-go-v2/service/marketplacediscovery v1.14.3
 	github.com/aws/aws-sdk-go-v2/service/marketplaceentitlementservice v1.46.15
 	github.com/aws/aws-sdk-go-v2/service/marketplacemetering v1.47.3
-	github.com/aws/aws-sdk-go-v2/service/marketplacereporting v1.16.8
+	github.com/aws/aws-sdk-go-v2/service/marketplacereporting v1.17.0
 	github.com/aws/aws-sdk-go-v2/service/mediaconnect v1.64.3
 	github.com/aws/aws-sdk-go-v2/service/mediaconvert v1.109.3
-	github.com/aws/aws-sdk-go-v2/service/medialive v1.117.3
+	github.com/aws/aws-sdk-go-v2/service/medialive v1.118.0
 	github.com/aws/aws-sdk-go-v2/service/mediapackage v1.48.15
 	github.com/aws/aws-sdk-go-v2/service/mediapackagev2 v1.53.3
 	github.com/aws/aws-sdk-go-v2/service/mediapackagevod v1.48.15
@@ -298,7 +298,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/neptunegraph v1.32.1
 	github.com/aws/aws-sdk-go-v2/service/networkfirewall v1.82.3
 	github.com/aws/aws-sdk-go-v2/service/networkflowmonitor v1.21.3
-	github.com/aws/aws-sdk-go-v2/service/networkmanager v1.54.1
+	github.com/aws/aws-sdk-go-v2/service/networkmanager v1.55.0
 	github.com/aws/aws-sdk-go-v2/service/networkmonitor v1.22.8
 	github.com/aws/aws-sdk-go-v2/service/networksecuritymanager v1.1.3
 	github.com/aws/aws-sdk-go-v2/service/notifications v1.17.15
@@ -315,6 +315,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/osis v1.30.8
 	github.com/aws/aws-sdk-go-v2/service/outposts v1.74.16
 	github.com/aws/aws-sdk-go-v2/service/partnercentralaccount v1.17.12
+	github.com/aws/aws-sdk-go-v2/service/partnercentralanalytics v1.0.0
 	github.com/aws/aws-sdk-go-v2/service/partnercentralbenefits v1.12.12
 	github.com/aws/aws-sdk-go-v2/service/partnercentralchannel v1.12.3
 	github.com/aws/aws-sdk-go-v2/service/partnercentralmarketing v1.0.3
@@ -342,10 +343,10 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/qapps v1.20.8
 	github.com/aws/aws-sdk-go-v2/service/qbusiness v1.43.8
 	github.com/aws/aws-sdk-go-v2/service/qconnect v1.45.1
-	github.com/aws/aws-sdk-go-v2/service/quicksight v1.141.1
+	github.com/aws/aws-sdk-go-v2/service/quicksight v1.142.0
 	github.com/aws/aws-sdk-go-v2/service/ram v1.46.4
 	github.com/aws/aws-sdk-go-v2/service/rbin v1.36.8
-	github.com/aws/aws-sdk-go-v2/service/rds v1.135.1
+	github.com/aws/aws-sdk-go-v2/service/rds v1.136.0
 	github.com/aws/aws-sdk-go-v2/service/rdsdata v1.41.8
 	github.com/aws/aws-sdk-go-v2/service/redshift v1.73.1
 	github.com/aws/aws-sdk-go-v2/service/redshiftdata v1.52.9
@@ -448,7 +449,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/wafregional v1.40.9
 	github.com/aws/aws-sdk-go-v2/service/wafv2 v1.89.0
 	github.com/aws/aws-sdk-go-v2/service/wellarchitected v1.51.3
-	github.com/aws/aws-sdk-go-v2/service/wickr v1.11.8
+	github.com/aws/aws-sdk-go-v2/service/wickr v1.12.0
 	github.com/aws/aws-sdk-go-v2/service/wisdom v1.41.15
 	github.com/aws/aws-sdk-go-v2/service/workdocs v1.39.8
 	github.com/aws/aws-sdk-go-v2/service/workmail v1.45.15
