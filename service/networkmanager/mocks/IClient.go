@@ -199,6 +199,43 @@ func (_m *IClient) AssociateLink(ctx context.Context, params *networkmanager.Ass
 	return r0, r1
 }
 
+// AssociateNetworkScopePrincipal provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateNetworkScopePrincipal(ctx context.Context, params *networkmanager.AssociateNetworkScopePrincipalInput, optFns ...func(*networkmanager.Options)) (*networkmanager.AssociateNetworkScopePrincipalOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateNetworkScopePrincipal")
+	}
+
+	var r0 *networkmanager.AssociateNetworkScopePrincipalOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.AssociateNetworkScopePrincipalInput, ...func(*networkmanager.Options)) (*networkmanager.AssociateNetworkScopePrincipalOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.AssociateNetworkScopePrincipalInput, ...func(*networkmanager.Options)) *networkmanager.AssociateNetworkScopePrincipalOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.AssociateNetworkScopePrincipalOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.AssociateNetworkScopePrincipalInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AssociateTransitGatewayConnectPeer provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AssociateTransitGatewayConnectPeer(ctx context.Context, params *networkmanager.AssociateTransitGatewayConnectPeerInput, optFns ...func(*networkmanager.Options)) (*networkmanager.AssociateTransitGatewayConnectPeerOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -598,6 +635,43 @@ func (_m *IClient) CreateLink(ctx context.Context, params *networkmanager.Create
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.CreateLinkInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateNetworkScope provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateNetworkScope(ctx context.Context, params *networkmanager.CreateNetworkScopeInput, optFns ...func(*networkmanager.Options)) (*networkmanager.CreateNetworkScopeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateNetworkScope")
+	}
+
+	var r0 *networkmanager.CreateNetworkScopeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateNetworkScopeInput, ...func(*networkmanager.Options)) (*networkmanager.CreateNetworkScopeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.CreateNetworkScopeInput, ...func(*networkmanager.Options)) *networkmanager.CreateNetworkScopeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.CreateNetworkScopeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.CreateNetworkScopeInput, ...func(*networkmanager.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1272,6 +1346,43 @@ func (_m *IClient) DeleteLink(ctx context.Context, params *networkmanager.Delete
 	return r0, r1
 }
 
+// DeleteNetworkScope provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteNetworkScope(ctx context.Context, params *networkmanager.DeleteNetworkScopeInput, optFns ...func(*networkmanager.Options)) (*networkmanager.DeleteNetworkScopeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteNetworkScope")
+	}
+
+	var r0 *networkmanager.DeleteNetworkScopeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DeleteNetworkScopeInput, ...func(*networkmanager.Options)) (*networkmanager.DeleteNetworkScopeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DeleteNetworkScopeInput, ...func(*networkmanager.Options)) *networkmanager.DeleteNetworkScopeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.DeleteNetworkScopeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.DeleteNetworkScopeInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeletePeering provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeletePeering(ctx context.Context, params *networkmanager.DeletePeeringInput, optFns ...func(*networkmanager.Options)) (*networkmanager.DeletePeeringOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1671,6 +1782,43 @@ func (_m *IClient) DisassociateLink(ctx context.Context, params *networkmanager.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.DisassociateLinkInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DisassociateNetworkScopePrincipal provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateNetworkScopePrincipal(ctx context.Context, params *networkmanager.DisassociateNetworkScopePrincipalInput, optFns ...func(*networkmanager.Options)) (*networkmanager.DisassociateNetworkScopePrincipalOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateNetworkScopePrincipal")
+	}
+
+	var r0 *networkmanager.DisassociateNetworkScopePrincipalOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DisassociateNetworkScopePrincipalInput, ...func(*networkmanager.Options)) (*networkmanager.DisassociateNetworkScopePrincipalOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.DisassociateNetworkScopePrincipalInput, ...func(*networkmanager.Options)) *networkmanager.DisassociateNetworkScopePrincipalOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.DisassociateNetworkScopePrincipalOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.DisassociateNetworkScopePrincipalInput, ...func(*networkmanager.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2493,6 +2641,43 @@ func (_m *IClient) GetNetworkRoutes(ctx context.Context, params *networkmanager.
 	return r0, r1
 }
 
+// GetNetworkScope provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetNetworkScope(ctx context.Context, params *networkmanager.GetNetworkScopeInput, optFns ...func(*networkmanager.Options)) (*networkmanager.GetNetworkScopeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetNetworkScope")
+	}
+
+	var r0 *networkmanager.GetNetworkScopeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetNetworkScopeInput, ...func(*networkmanager.Options)) (*networkmanager.GetNetworkScopeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.GetNetworkScopeInput, ...func(*networkmanager.Options)) *networkmanager.GetNetworkScopeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.GetNetworkScopeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.GetNetworkScopeInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetNetworkTelemetry provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetNetworkTelemetry(ctx context.Context, params *networkmanager.GetNetworkTelemetryInput, optFns ...func(*networkmanager.Options)) (*networkmanager.GetNetworkTelemetryOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3307,6 +3492,43 @@ func (_m *IClient) ListContexts(ctx context.Context, params *networkmanager.List
 	return r0, r1
 }
 
+// ListCoreNetworkDryRunRoutes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListCoreNetworkDryRunRoutes(ctx context.Context, params *networkmanager.ListCoreNetworkDryRunRoutesInput, optFns ...func(*networkmanager.Options)) (*networkmanager.ListCoreNetworkDryRunRoutesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListCoreNetworkDryRunRoutes")
+	}
+
+	var r0 *networkmanager.ListCoreNetworkDryRunRoutesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListCoreNetworkDryRunRoutesInput, ...func(*networkmanager.Options)) (*networkmanager.ListCoreNetworkDryRunRoutesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListCoreNetworkDryRunRoutesInput, ...func(*networkmanager.Options)) *networkmanager.ListCoreNetworkDryRunRoutesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.ListCoreNetworkDryRunRoutesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListCoreNetworkDryRunRoutesInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListCoreNetworkPolicyVersions provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListCoreNetworkPolicyVersions(ctx context.Context, params *networkmanager.ListCoreNetworkPolicyVersionsInput, optFns ...func(*networkmanager.Options)) (*networkmanager.ListCoreNetworkPolicyVersionsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3447,6 +3669,80 @@ func (_m *IClient) ListCoreNetworks(ctx context.Context, params *networkmanager.
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListCoreNetworksInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListNetworkScopePrincipals provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListNetworkScopePrincipals(ctx context.Context, params *networkmanager.ListNetworkScopePrincipalsInput, optFns ...func(*networkmanager.Options)) (*networkmanager.ListNetworkScopePrincipalsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListNetworkScopePrincipals")
+	}
+
+	var r0 *networkmanager.ListNetworkScopePrincipalsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListNetworkScopePrincipalsInput, ...func(*networkmanager.Options)) (*networkmanager.ListNetworkScopePrincipalsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListNetworkScopePrincipalsInput, ...func(*networkmanager.Options)) *networkmanager.ListNetworkScopePrincipalsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.ListNetworkScopePrincipalsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListNetworkScopePrincipalsInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListNetworkScopes provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListNetworkScopes(ctx context.Context, params *networkmanager.ListNetworkScopesInput, optFns ...func(*networkmanager.Options)) (*networkmanager.ListNetworkScopesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListNetworkScopes")
+	}
+
+	var r0 *networkmanager.ListNetworkScopesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListNetworkScopesInput, ...func(*networkmanager.Options)) (*networkmanager.ListNetworkScopesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.ListNetworkScopesInput, ...func(*networkmanager.Options)) *networkmanager.ListNetworkScopesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.ListNetworkScopesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.ListNetworkScopesInput, ...func(*networkmanager.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -3954,6 +4250,43 @@ func (_m *IClient) RestoreCoreNetworkPolicyVersion(ctx context.Context, params *
 	return r0, r1
 }
 
+// StartCoreNetworkPolicyDryRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartCoreNetworkPolicyDryRun(ctx context.Context, params *networkmanager.StartCoreNetworkPolicyDryRunInput, optFns ...func(*networkmanager.Options)) (*networkmanager.StartCoreNetworkPolicyDryRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartCoreNetworkPolicyDryRun")
+	}
+
+	var r0 *networkmanager.StartCoreNetworkPolicyDryRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.StartCoreNetworkPolicyDryRunInput, ...func(*networkmanager.Options)) (*networkmanager.StartCoreNetworkPolicyDryRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.StartCoreNetworkPolicyDryRunInput, ...func(*networkmanager.Options)) *networkmanager.StartCoreNetworkPolicyDryRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.StartCoreNetworkPolicyDryRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.StartCoreNetworkPolicyDryRunInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // StartOrganizationServiceAccessUpdate provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) StartOrganizationServiceAccessUpdate(ctx context.Context, params *networkmanager.StartOrganizationServiceAccessUpdateInput, optFns ...func(*networkmanager.Options)) (*networkmanager.StartOrganizationServiceAccessUpdateOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -4427,6 +4760,43 @@ func (_m *IClient) UpdateNetworkResourceMetadata(ctx context.Context, params *ne
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.UpdateNetworkResourceMetadataInput, ...func(*networkmanager.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateNetworkScope provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateNetworkScope(ctx context.Context, params *networkmanager.UpdateNetworkScopeInput, optFns ...func(*networkmanager.Options)) (*networkmanager.UpdateNetworkScopeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateNetworkScope")
+	}
+
+	var r0 *networkmanager.UpdateNetworkScopeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.UpdateNetworkScopeInput, ...func(*networkmanager.Options)) (*networkmanager.UpdateNetworkScopeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *networkmanager.UpdateNetworkScopeInput, ...func(*networkmanager.Options)) *networkmanager.UpdateNetworkScopeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*networkmanager.UpdateNetworkScopeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *networkmanager.UpdateNetworkScopeInput, ...func(*networkmanager.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

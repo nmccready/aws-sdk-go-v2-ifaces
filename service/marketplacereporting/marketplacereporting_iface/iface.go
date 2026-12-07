@@ -10,5 +10,12 @@ import (
 // IClient defines the interface for marketplacereporting
 type IClient interface {
  Options() Options 
+ CreateDataSubscription(ctx context.Context, params *CreateDataSubscriptionInput, optFns ...func(*Options)) (*CreateDataSubscriptionOutput, error) 
+ DeleteDataSubscription(ctx context.Context, params *DeleteDataSubscriptionInput, optFns ...func(*Options)) (*DeleteDataSubscriptionOutput, error) 
  GetBuyerDashboard(ctx context.Context, params *GetBuyerDashboardInput, optFns ...func(*Options)) (*GetBuyerDashboardOutput, error) 
+ GetDataSubscription(ctx context.Context, params *GetDataSubscriptionInput, optFns ...func(*Options)) (*GetDataSubscriptionOutput, error) 
+ ListDataSubscriptions(ctx context.Context, params *ListDataSubscriptionsInput, optFns ...func(*Options)) (*ListDataSubscriptionsOutput, error) 
+ ListTagsForResource(ctx context.Context, params *ListTagsForResourceInput, optFns ...func(*Options)) (*ListTagsForResourceOutput, error) 
+ TagResource(ctx context.Context, params *TagResourceInput, optFns ...func(*Options)) (*TagResourceOutput, error) 
+ UntagResource(ctx context.Context, params *UntagResourceInput, optFns ...func(*Options)) (*UntagResourceOutput, error) 
 }
