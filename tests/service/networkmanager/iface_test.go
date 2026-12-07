@@ -99,6 +99,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAssociateNetworkScopePrincipal", func(t *testing.T) {
+        input := &networkmanager.AssociateNetworkScopePrincipalInput{}
+        output := &networkmanager.AssociateNetworkScopePrincipalOutput{}
+
+        mockClient.On("AssociateNetworkScopePrincipal", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateNetworkScopePrincipal(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAssociateTransitGatewayConnectPeer", func(t *testing.T) {
         input := &networkmanager.AssociateTransitGatewayConnectPeerInput{}
         output := &networkmanager.AssociateTransitGatewayConnectPeerOutput{}
@@ -236,6 +249,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateLink", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateLink(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateNetworkScope", func(t *testing.T) {
+        input := &networkmanager.CreateNetworkScopeInput{}
+        output := &networkmanager.CreateNetworkScopeOutput{}
+
+        mockClient.On("CreateNetworkScope", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateNetworkScope(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -476,6 +502,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteNetworkScope", func(t *testing.T) {
+        input := &networkmanager.DeleteNetworkScopeInput{}
+        output := &networkmanager.DeleteNetworkScopeOutput{}
+
+        mockClient.On("DeleteNetworkScope", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteNetworkScope(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeletePeering", func(t *testing.T) {
         input := &networkmanager.DeletePeeringInput{}
         output := &networkmanager.DeletePeeringOutput{}
@@ -613,6 +652,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DisassociateLink", ctx, input).Return(output, nil)
 
         result, err := mockClient.DisassociateLink(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDisassociateNetworkScopePrincipal", func(t *testing.T) {
+        input := &networkmanager.DisassociateNetworkScopePrincipalInput{}
+        output := &networkmanager.DisassociateNetworkScopePrincipalOutput{}
+
+        mockClient.On("DisassociateNetworkScopePrincipal", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateNetworkScopePrincipal(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -905,6 +957,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetNetworkScope", func(t *testing.T) {
+        input := &networkmanager.GetNetworkScopeInput{}
+        output := &networkmanager.GetNetworkScopeOutput{}
+
+        mockClient.On("GetNetworkScope", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetNetworkScope(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetNetworkTelemetry", func(t *testing.T) {
         input := &networkmanager.GetNetworkTelemetryInput{}
         output := &networkmanager.GetNetworkTelemetryOutput{}
@@ -1191,6 +1256,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListCoreNetworkDryRunRoutes", func(t *testing.T) {
+        input := &networkmanager.ListCoreNetworkDryRunRoutesInput{}
+        output := &networkmanager.ListCoreNetworkDryRunRoutesOutput{}
+
+        mockClient.On("ListCoreNetworkDryRunRoutes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListCoreNetworkDryRunRoutes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListCoreNetworkPolicyVersions", func(t *testing.T) {
         input := &networkmanager.ListCoreNetworkPolicyVersionsInput{}
         output := &networkmanager.ListCoreNetworkPolicyVersionsOutput{}
@@ -1237,6 +1315,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListCoreNetworks", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListCoreNetworks(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListNetworkScopePrincipals", func(t *testing.T) {
+        input := &networkmanager.ListNetworkScopePrincipalsInput{}
+        output := &networkmanager.ListNetworkScopePrincipalsOutput{}
+
+        mockClient.On("ListNetworkScopePrincipals", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListNetworkScopePrincipals(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListNetworkScopes", func(t *testing.T) {
+        input := &networkmanager.ListNetworkScopesInput{}
+        output := &networkmanager.ListNetworkScopesOutput{}
+
+        mockClient.On("ListNetworkScopes", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListNetworkScopes(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1412,6 +1516,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestStartCoreNetworkPolicyDryRun", func(t *testing.T) {
+        input := &networkmanager.StartCoreNetworkPolicyDryRunInput{}
+        output := &networkmanager.StartCoreNetworkPolicyDryRunOutput{}
+
+        mockClient.On("StartCoreNetworkPolicyDryRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartCoreNetworkPolicyDryRun(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestStartOrganizationServiceAccessUpdate", func(t *testing.T) {
         input := &networkmanager.StartOrganizationServiceAccessUpdateInput{}
         output := &networkmanager.StartOrganizationServiceAccessUpdateOutput{}
@@ -1575,6 +1692,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateNetworkResourceMetadata", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateNetworkResourceMetadata(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateNetworkScope", func(t *testing.T) {
+        input := &networkmanager.UpdateNetworkScopeInput{}
+        output := &networkmanager.UpdateNetworkScopeOutput{}
+
+        mockClient.On("UpdateNetworkScope", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateNetworkScope(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

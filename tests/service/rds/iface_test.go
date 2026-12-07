@@ -34,6 +34,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAddDBClusterToDBClusterGroup", func(t *testing.T) {
+        input := &rds.AddDBClusterToDBClusterGroupInput{}
+        output := &rds.AddDBClusterToDBClusterGroupOutput{}
+
+        mockClient.On("AddDBClusterToDBClusterGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AddDBClusterToDBClusterGroup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAddRoleToDBCluster", func(t *testing.T) {
         input := &rds.AddRoleToDBClusterInput{}
         output := &rds.AddRoleToDBClusterOutput{}
@@ -229,6 +242,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateBranch", func(t *testing.T) {
+        input := &rds.CreateBranchInput{}
+        output := &rds.CreateBranchOutput{}
+
+        mockClient.On("CreateBranch", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateBranch(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateCustomDBEngineVersion", func(t *testing.T) {
         input := &rds.CreateCustomDBEngineVersionInput{}
         output := &rds.CreateCustomDBEngineVersionOutput{}
@@ -275,6 +301,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateDBClusterEndpoint", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateDBClusterEndpoint(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateDBClusterGroup", func(t *testing.T) {
+        input := &rds.CreateDBClusterGroupInput{}
+        output := &rds.CreateDBClusterGroupOutput{}
+
+        mockClient.On("CreateDBClusterGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateDBClusterGroup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateDBClusterGroupSnapshot", func(t *testing.T) {
+        input := &rds.CreateDBClusterGroupSnapshotInput{}
+        output := &rds.CreateDBClusterGroupSnapshotOutput{}
+
+        mockClient.On("CreateDBClusterGroupSnapshot", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateDBClusterGroupSnapshot(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -424,6 +476,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateDataGroup", func(t *testing.T) {
+        input := &rds.CreateDataGroupInput{}
+        output := &rds.CreateDataGroupOutput{}
+
+        mockClient.On("CreateDataGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateDataGroup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateEventSubscription", func(t *testing.T) {
         input := &rds.CreateEventSubscriptionInput{}
         output := &rds.CreateEventSubscriptionOutput{}
@@ -502,6 +567,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteBranch", func(t *testing.T) {
+        input := &rds.DeleteBranchInput{}
+        output := &rds.DeleteBranchOutput{}
+
+        mockClient.On("DeleteBranch", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteBranch(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteCustomDBEngineVersion", func(t *testing.T) {
         input := &rds.DeleteCustomDBEngineVersionInput{}
         output := &rds.DeleteCustomDBEngineVersionOutput{}
@@ -548,6 +626,45 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteDBClusterEndpoint", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteDBClusterEndpoint(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteDBClusterGroup", func(t *testing.T) {
+        input := &rds.DeleteDBClusterGroupInput{}
+        output := &rds.DeleteDBClusterGroupOutput{}
+
+        mockClient.On("DeleteDBClusterGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteDBClusterGroup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteDBClusterGroupAutomatedBackup", func(t *testing.T) {
+        input := &rds.DeleteDBClusterGroupAutomatedBackupInput{}
+        output := &rds.DeleteDBClusterGroupAutomatedBackupOutput{}
+
+        mockClient.On("DeleteDBClusterGroupAutomatedBackup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteDBClusterGroupAutomatedBackup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteDBClusterGroupSnapshot", func(t *testing.T) {
+        input := &rds.DeleteDBClusterGroupSnapshotInput{}
+        output := &rds.DeleteDBClusterGroupSnapshotOutput{}
+
+        mockClient.On("DeleteDBClusterGroupSnapshot", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteDBClusterGroupSnapshot(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -697,6 +814,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteDataGroup", func(t *testing.T) {
+        input := &rds.DeleteDataGroupInput{}
+        output := &rds.DeleteDataGroupOutput{}
+
+        mockClient.On("DeleteDataGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteDataGroup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteEventSubscription", func(t *testing.T) {
         input := &rds.DeleteEventSubscriptionInput{}
         output := &rds.DeleteEventSubscriptionOutput{}
@@ -801,6 +931,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDescribeBranches", func(t *testing.T) {
+        input := &rds.DescribeBranchesInput{}
+        output := &rds.DescribeBranchesOutput{}
+
+        mockClient.On("DescribeBranches", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeBranches(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDescribeCertificates", func(t *testing.T) {
         input := &rds.DescribeCertificatesInput{}
         output := &rds.DescribeCertificatesOutput{}
@@ -866,6 +1009,58 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDescribeDBClusterGroupAutomatedBackupMembers", func(t *testing.T) {
+        input := &rds.DescribeDBClusterGroupAutomatedBackupMembersInput{}
+        output := &rds.DescribeDBClusterGroupAutomatedBackupMembersOutput{}
+
+        mockClient.On("DescribeDBClusterGroupAutomatedBackupMembers", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeDBClusterGroupAutomatedBackupMembers(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeDBClusterGroupAutomatedBackups", func(t *testing.T) {
+        input := &rds.DescribeDBClusterGroupAutomatedBackupsInput{}
+        output := &rds.DescribeDBClusterGroupAutomatedBackupsOutput{}
+
+        mockClient.On("DescribeDBClusterGroupAutomatedBackups", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeDBClusterGroupAutomatedBackups(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeDBClusterGroupSnapshots", func(t *testing.T) {
+        input := &rds.DescribeDBClusterGroupSnapshotsInput{}
+        output := &rds.DescribeDBClusterGroupSnapshotsOutput{}
+
+        mockClient.On("DescribeDBClusterGroupSnapshots", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeDBClusterGroupSnapshots(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeDBClusterGroups", func(t *testing.T) {
+        input := &rds.DescribeDBClusterGroupsInput{}
+        output := &rds.DescribeDBClusterGroupsOutput{}
+
+        mockClient.On("DescribeDBClusterGroups", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeDBClusterGroups(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDescribeDBClusterParameterGroups", func(t *testing.T) {
         input := &rds.DescribeDBClusterParameterGroupsInput{}
         output := &rds.DescribeDBClusterParameterGroupsOutput{}
@@ -899,6 +1094,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DescribeDBClusterSnapshotAttributes", ctx, input).Return(output, nil)
 
         result, err := mockClient.DescribeDBClusterSnapshotAttributes(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeDBClusterSnapshotDataGroups", func(t *testing.T) {
+        input := &rds.DescribeDBClusterSnapshotDataGroupsInput{}
+        output := &rds.DescribeDBClusterSnapshotDataGroupsOutput{}
+
+        mockClient.On("DescribeDBClusterSnapshotDataGroups", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeDBClusterSnapshotDataGroups(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1159,6 +1367,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("DescribeDBSubnetGroups", ctx, input).Return(output, nil)
 
         result, err := mockClient.DescribeDBSubnetGroups(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeDataGroupRestoreWindows", func(t *testing.T) {
+        input := &rds.DescribeDataGroupRestoreWindowsInput{}
+        output := &rds.DescribeDataGroupRestoreWindowsOutput{}
+
+        mockClient.On("DescribeDataGroupRestoreWindows", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeDataGroupRestoreWindows(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeDataGroups", func(t *testing.T) {
+        input := &rds.DescribeDataGroupsInput{}
+        output := &rds.DescribeDataGroupsOutput{}
+
+        mockClient.On("DescribeDataGroups", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeDataGroups(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1568,6 +1802,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestModifyDBClusterGroup", func(t *testing.T) {
+        input := &rds.ModifyDBClusterGroupInput{}
+        output := &rds.ModifyDBClusterGroupOutput{}
+
+        mockClient.On("ModifyDBClusterGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ModifyDBClusterGroup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestModifyDBClusterParameterGroup", func(t *testing.T) {
         input := &rds.ModifyDBClusterParameterGroupInput{}
         output := &rds.ModifyDBClusterParameterGroupOutput{}
@@ -1724,6 +1971,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestModifyDataGroup", func(t *testing.T) {
+        input := &rds.ModifyDataGroupInput{}
+        output := &rds.ModifyDataGroupOutput{}
+
+        mockClient.On("ModifyDataGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ModifyDataGroup(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestModifyEventSubscription", func(t *testing.T) {
         input := &rds.ModifyEventSubscriptionInput{}
         output := &rds.ModifyEventSubscriptionOutput{}
@@ -1783,6 +2043,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ModifyTenantDatabase", ctx, input).Return(output, nil)
 
         result, err := mockClient.ModifyTenantDatabase(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestMoveDataGroup", func(t *testing.T) {
+        input := &rds.MoveDataGroupInput{}
+        output := &rds.MoveDataGroupOutput{}
+
+        mockClient.On("MoveDataGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.MoveDataGroup(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1874,6 +2147,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("RegisterDBProxyTargets", ctx, input).Return(output, nil)
 
         result, err := mockClient.RegisterDBProxyTargets(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestRemoveDBClusterFromDBClusterGroup", func(t *testing.T) {
+        input := &rds.RemoveDBClusterFromDBClusterGroupInput{}
+        output := &rds.RemoveDBClusterFromDBClusterGroupOutput{}
+
+        mockClient.On("RemoveDBClusterFromDBClusterGroup", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RemoveDBClusterFromDBClusterGroup(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1997,6 +2283,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestRestoreDBClusterGroupFromSnapshot", func(t *testing.T) {
+        input := &rds.RestoreDBClusterGroupFromSnapshotInput{}
+        output := &rds.RestoreDBClusterGroupFromSnapshotOutput{}
+
+        mockClient.On("RestoreDBClusterGroupFromSnapshot", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RestoreDBClusterGroupFromSnapshot(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestRestoreDBClusterGroupToPointInTime", func(t *testing.T) {
+        input := &rds.RestoreDBClusterGroupToPointInTimeInput{}
+        output := &rds.RestoreDBClusterGroupToPointInTimeOutput{}
+
+        mockClient.On("RestoreDBClusterGroupToPointInTime", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RestoreDBClusterGroupToPointInTime(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestRestoreDBClusterToPointInTime", func(t *testing.T) {
         input := &rds.RestoreDBClusterToPointInTimeInput{}
         output := &rds.RestoreDBClusterToPointInTimeOutput{}
@@ -2043,6 +2355,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("RestoreDBInstanceToPointInTime", ctx, input).Return(output, nil)
 
         result, err := mockClient.RestoreDBInstanceToPointInTime(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestResyncIntegration", func(t *testing.T) {
+        input := &rds.ResyncIntegrationInput{}
+        output := &rds.ResyncIntegrationOutput{}
+
+        mockClient.On("ResyncIntegration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ResyncIntegration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
