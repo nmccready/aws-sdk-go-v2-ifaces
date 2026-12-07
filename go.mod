@@ -143,7 +143,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/deadline v1.45.3
 	github.com/aws/aws-sdk-go-v2/service/detective v1.47.15
 	github.com/aws/aws-sdk-go-v2/service/devicefarm v1.54.3
-	github.com/aws/aws-sdk-go-v2/service/devopsagent v1.25.3
+	github.com/aws/aws-sdk-go-v2/service/devopsagent v1.26.0
 	github.com/aws/aws-sdk-go-v2/service/devopsguru v1.50.9
 	github.com/aws/aws-sdk-go-v2/service/directconnect v1.56.3
 	github.com/aws/aws-sdk-go-v2/service/directoryservice v1.48.3
@@ -298,7 +298,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/neptunegraph v1.32.1
 	github.com/aws/aws-sdk-go-v2/service/networkfirewall v1.82.3
 	github.com/aws/aws-sdk-go-v2/service/networkflowmonitor v1.21.3
-	github.com/aws/aws-sdk-go-v2/service/networkmanager v1.54.1
+	github.com/aws/aws-sdk-go-v2/service/networkmanager v1.55.0
 	github.com/aws/aws-sdk-go-v2/service/networkmonitor v1.22.8
 	github.com/aws/aws-sdk-go-v2/service/networksecuritymanager v1.1.3
 	github.com/aws/aws-sdk-go-v2/service/notifications v1.17.15
@@ -345,7 +345,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/quicksight v1.141.1
 	github.com/aws/aws-sdk-go-v2/service/ram v1.46.4
 	github.com/aws/aws-sdk-go-v2/service/rbin v1.36.8
-	github.com/aws/aws-sdk-go-v2/service/rds v1.135.1
+	github.com/aws/aws-sdk-go-v2/service/rds v1.136.0
 	github.com/aws/aws-sdk-go-v2/service/rdsdata v1.41.8
 	github.com/aws/aws-sdk-go-v2/service/redshift v1.73.1
 	github.com/aws/aws-sdk-go-v2/service/redshiftdata v1.52.9
