@@ -75,7 +75,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/chimesdkmediapipelines v1.35.15
 	github.com/aws/aws-sdk-go-v2/service/chimesdkmeetings v1.42.15
 	github.com/aws/aws-sdk-go-v2/service/chimesdkmessaging v1.41.15
-	github.com/aws/aws-sdk-go-v2/service/chimesdkvoice v1.38.15
+	github.com/aws/aws-sdk-go-v2/service/chimesdkvoice v1.39.0
 	github.com/aws/aws-sdk-go-v2/service/cleanrooms v1.61.3
 	github.com/aws/aws-sdk-go-v2/service/cleanroomsml v1.34.9
 	github.com/aws/aws-sdk-go-v2/service/cloud9 v1.42.15
@@ -86,7 +86,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.78.3
 	github.com/aws/aws-sdk-go-v2/service/cloudfrontkeyvaluestore v1.23.3
 	github.com/aws/aws-sdk-go-v2/service/cloudhsm v1.38.15
-	github.com/aws/aws-sdk-go-v2/service/cloudhsmv2 v1.44.3
+	github.com/aws/aws-sdk-go-v2/service/cloudhsmv2 v1.45.0
 	github.com/aws/aws-sdk-go-v2/service/cloudsearch v1.41.3
 	github.com/aws/aws-sdk-go-v2/service/cloudsearchdomain v1.37.15
 	github.com/aws/aws-sdk-go-v2/service/cloudtrail v1.65.15
@@ -98,7 +98,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/codeartifact v1.48.9
 	github.com/aws/aws-sdk-go-v2/service/codebuild v1.79.3
 	github.com/aws/aws-sdk-go-v2/service/codecatalyst v1.30.9
-	github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.10
+	github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.11
 	github.com/aws/aws-sdk-go-v2/service/codeconnections v1.22.3
 	github.com/aws/aws-sdk-go-v2/service/codedeploy v1.47.3
 	github.com/aws/aws-sdk-go-v2/service/codeguruprofiler v1.38.15
@@ -115,7 +115,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/computeoptimizer v1.63.0
 	github.com/aws/aws-sdk-go-v2/service/computeoptimizerautomation v1.12.3
 	github.com/aws/aws-sdk-go-v2/service/configservice v1.76.3
-	github.com/aws/aws-sdk-go-v2/service/connect v1.220.2
+	github.com/aws/aws-sdk-go-v2/service/connect v1.221.0
 	github.com/aws/aws-sdk-go-v2/service/connectcampaigns v1.30.9
 	github.com/aws/aws-sdk-go-v2/service/connectcampaignsv2 v1.26.3
 	github.com/aws/aws-sdk-go-v2/service/connectcases v1.54.3
@@ -198,11 +198,11 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/grafana v1.45.10
 	github.com/aws/aws-sdk-go-v2/service/greengrass v1.41.15
 	github.com/aws/aws-sdk-go-v2/service/greengrassv2 v1.51.15
-	github.com/aws/aws-sdk-go-v2/service/groundstation v1.51.15
+	github.com/aws/aws-sdk-go-v2/service/groundstation v1.52.0
 	github.com/aws/aws-sdk-go-v2/service/guardduty v1.102.3
 	github.com/aws/aws-sdk-go-v2/service/health v1.52.3
 	github.com/aws/aws-sdk-go-v2/service/healthlake v1.54.10
-	github.com/aws/aws-sdk-go-v2/service/iam v1.69.0
+	github.com/aws/aws-sdk-go-v2/service/iam v1.70.0
 	github.com/aws/aws-sdk-go-v2/service/iamtoolbox v1.5.3
 	github.com/aws/aws-sdk-go-v2/service/identitystore v1.50.4
 	github.com/aws/aws-sdk-go-v2/service/imagebuilder v1.70.3
@@ -311,10 +311,10 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/opensearch v1.89.1
 	github.com/aws/aws-sdk-go-v2/service/opensearchmemory v1.0.3
 	github.com/aws/aws-sdk-go-v2/service/opensearchserverless v1.41.10
-	github.com/aws/aws-sdk-go-v2/service/organizations v1.63.3
+	github.com/aws/aws-sdk-go-v2/service/organizations v1.64.0
 	github.com/aws/aws-sdk-go-v2/service/osis v1.30.8
 	github.com/aws/aws-sdk-go-v2/service/outposts v1.74.16
-	github.com/aws/aws-sdk-go-v2/service/partnercentralaccount v1.17.12
+	github.com/aws/aws-sdk-go-v2/service/partnercentralaccount v1.18.0
 	github.com/aws/aws-sdk-go-v2/service/partnercentralanalytics v1.0.0
 	github.com/aws/aws-sdk-go-v2/service/partnercentralbenefits v1.12.12
 	github.com/aws/aws-sdk-go-v2/service/partnercentralchannel v1.12.3
@@ -326,7 +326,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/payments v1.0.3
 	github.com/aws/aws-sdk-go-v2/service/pcaconnectorad v1.24.8
 	github.com/aws/aws-sdk-go-v2/service/pcaconnectorscep v1.20.8
-	github.com/aws/aws-sdk-go-v2/service/pcs v1.35.3
+	github.com/aws/aws-sdk-go-v2/service/pcs v1.36.0
 	github.com/aws/aws-sdk-go-v2/service/personalize v1.56.15
 	github.com/aws/aws-sdk-go-v2/service/personalizeevents v1.40.15
 	github.com/aws/aws-sdk-go-v2/service/personalizeruntime v1.42.15
@@ -349,13 +349,13 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/rds v1.136.0
 	github.com/aws/aws-sdk-go-v2/service/rdsdata v1.41.8
 	github.com/aws/aws-sdk-go-v2/service/redshift v1.73.1
-	github.com/aws/aws-sdk-go-v2/service/redshiftdata v1.52.9
+	github.com/aws/aws-sdk-go-v2/service/redshiftdata v1.52.10
 	github.com/aws/aws-sdk-go-v2/service/redshiftserverless v1.48.0
 	github.com/aws/aws-sdk-go-v2/service/rekognition v1.62.9
 	github.com/aws/aws-sdk-go-v2/service/repostspace v1.23.8
 	github.com/aws/aws-sdk-go-v2/service/resiliencehub v1.44.15
 	github.com/aws/aws-sdk-go-v2/service/resiliencehubv2 v1.14.3
-	github.com/aws/aws-sdk-go-v2/service/resourceexplorer2 v1.33.15
+	github.com/aws/aws-sdk-go-v2/service/resourceexplorer2 v1.33.16
 	github.com/aws/aws-sdk-go-v2/service/resourcegroups v1.42.15
 	github.com/aws/aws-sdk-go-v2/service/resourcegroupstaggingapi v1.42.3
 	github.com/aws/aws-sdk-go-v2/service/rolesanywhere v1.35.3
@@ -375,7 +375,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3outposts v1.43.8
 	github.com/aws/aws-sdk-go-v2/service/s3tables v1.28.1
 	github.com/aws/aws-sdk-go-v2/service/s3vectors v1.18.3
-	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.294.1
+	github.com/aws/aws-sdk-go-v2/service/sagemaker v1.295.0
 	github.com/aws/aws-sdk-go-v2/service/sagemakera2iruntime v1.41.8
 	github.com/aws/aws-sdk-go-v2/service/sagemakeredge v1.43.12
 	github.com/aws/aws-sdk-go-v2/service/sagemakerfeaturestoreruntime v1.48.12
@@ -422,8 +422,8 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.8
 	github.com/aws/aws-sdk-go-v2/service/ssoadmin v1.53.3
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.8
-	github.com/aws/aws-sdk-go-v2/service/storagegateway v1.52.15
-	github.com/aws/aws-sdk-go-v2/service/sts v1.54.0
+	github.com/aws/aws-sdk-go-v2/service/storagegateway v1.53.0
+	github.com/aws/aws-sdk-go-v2/service/sts v1.55.0
 	github.com/aws/aws-sdk-go-v2/service/supplychain v1.26.8
 	github.com/aws/aws-sdk-go-v2/service/support v1.43.3
 	github.com/aws/aws-sdk-go-v2/service/supportapp v1.27.8
@@ -454,7 +454,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/workdocs v1.39.8
 	github.com/aws/aws-sdk-go-v2/service/workmail v1.45.15
 	github.com/aws/aws-sdk-go-v2/service/workmailmessageflow v1.37.7
-	github.com/aws/aws-sdk-go-v2/service/workspaces v1.87.1
+	github.com/aws/aws-sdk-go-v2/service/workspaces v1.88.0
 	github.com/aws/aws-sdk-go-v2/service/workspacesinstances v1.18.9
 	github.com/aws/aws-sdk-go-v2/service/workspacesthinclient v1.29.15
 	github.com/aws/aws-sdk-go-v2/service/workspacesweb v1.48.8
