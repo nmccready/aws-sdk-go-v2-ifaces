@@ -6885,6 +6885,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisableAwsOrganizationsFeature", func(t *testing.T) {
+        input := &ec2.DisableAwsOrganizationsFeatureInput{}
+        output := &ec2.DisableAwsOrganizationsFeatureOutput{}
+
+        mockClient.On("DisableAwsOrganizationsFeature", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisableAwsOrganizationsFeature(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDisableAwsOrganizationsManagement", func(t *testing.T) {
+        input := &ec2.DisableAwsOrganizationsManagementInput{}
+        output := &ec2.DisableAwsOrganizationsManagementOutput{}
+
+        mockClient.On("DisableAwsOrganizationsManagement", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisableAwsOrganizationsManagement(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDisableCapacityManager", func(t *testing.T) {
         input := &ec2.DisableCapacityManagerInput{}
         output := &ec2.DisableCapacityManagerOutput{}
@@ -7444,6 +7470,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestEnableAwsOrganizationsFeature", func(t *testing.T) {
+        input := &ec2.EnableAwsOrganizationsFeatureInput{}
+        output := &ec2.EnableAwsOrganizationsFeatureOutput{}
+
+        mockClient.On("EnableAwsOrganizationsFeature", ctx, input).Return(output, nil)
+
+        result, err := mockClient.EnableAwsOrganizationsFeature(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestEnableAwsOrganizationsManagement", func(t *testing.T) {
+        input := &ec2.EnableAwsOrganizationsManagementInput{}
+        output := &ec2.EnableAwsOrganizationsManagementOutput{}
+
+        mockClient.On("EnableAwsOrganizationsManagement", ctx, input).Return(output, nil)
+
+        result, err := mockClient.EnableAwsOrganizationsManagement(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestEnableCapacityManager", func(t *testing.T) {
         input := &ec2.EnableCapacityManagerInput{}
         output := &ec2.EnableCapacityManagerOutput{}
@@ -7854,6 +7906,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetAwsNetworkPerformanceData", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetAwsNetworkPerformanceData(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetAwsOrganizationsFeatureState", func(t *testing.T) {
+        input := &ec2.GetAwsOrganizationsFeatureStateInput{}
+        output := &ec2.GetAwsOrganizationsFeatureStateOutput{}
+
+        mockClient.On("GetAwsOrganizationsFeatureState", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetAwsOrganizationsFeatureState(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

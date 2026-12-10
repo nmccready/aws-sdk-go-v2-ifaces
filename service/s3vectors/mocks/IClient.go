@@ -310,6 +310,43 @@ func (_m *IClient) GetVectorBucket(ctx context.Context, params *s3vectors.GetVec
 	return r0, r1
 }
 
+// GetVectorBucketLogging provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetVectorBucketLogging(ctx context.Context, params *s3vectors.GetVectorBucketLoggingInput, optFns ...func(*s3vectors.Options)) (*s3vectors.GetVectorBucketLoggingOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetVectorBucketLogging")
+	}
+
+	var r0 *s3vectors.GetVectorBucketLoggingOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3vectors.GetVectorBucketLoggingInput, ...func(*s3vectors.Options)) (*s3vectors.GetVectorBucketLoggingOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3vectors.GetVectorBucketLoggingInput, ...func(*s3vectors.Options)) *s3vectors.GetVectorBucketLoggingOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3vectors.GetVectorBucketLoggingOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3vectors.GetVectorBucketLoggingInput, ...func(*s3vectors.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetVectorBucketPolicy provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetVectorBucketPolicy(ctx context.Context, params *s3vectors.GetVectorBucketPolicyInput, optFns ...func(*s3vectors.Options)) (*s3vectors.GetVectorBucketPolicyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -579,6 +616,43 @@ func (_m *IClient) PutVectorBucketDefaultIndexMode(ctx context.Context, params *
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *s3vectors.PutVectorBucketDefaultIndexModeInput, ...func(*s3vectors.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutVectorBucketLogging provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutVectorBucketLogging(ctx context.Context, params *s3vectors.PutVectorBucketLoggingInput, optFns ...func(*s3vectors.Options)) (*s3vectors.PutVectorBucketLoggingOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutVectorBucketLogging")
+	}
+
+	var r0 *s3vectors.PutVectorBucketLoggingOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *s3vectors.PutVectorBucketLoggingInput, ...func(*s3vectors.Options)) (*s3vectors.PutVectorBucketLoggingOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *s3vectors.PutVectorBucketLoggingInput, ...func(*s3vectors.Options)) *s3vectors.PutVectorBucketLoggingOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*s3vectors.PutVectorBucketLoggingOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *s3vectors.PutVectorBucketLoggingInput, ...func(*s3vectors.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

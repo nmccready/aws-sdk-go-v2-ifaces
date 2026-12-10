@@ -200,6 +200,43 @@ func (_m *IClient) DeleteProcurementPortalPreference(ctx context.Context, params
 	return r0, r1
 }
 
+// GetEinvoiceDocument provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetEinvoiceDocument(ctx context.Context, params *invoicing.GetEinvoiceDocumentInput, optFns ...func(*invoicing.Options)) (*invoicing.GetEinvoiceDocumentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetEinvoiceDocument")
+	}
+
+	var r0 *invoicing.GetEinvoiceDocumentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *invoicing.GetEinvoiceDocumentInput, ...func(*invoicing.Options)) (*invoicing.GetEinvoiceDocumentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *invoicing.GetEinvoiceDocumentInput, ...func(*invoicing.Options)) *invoicing.GetEinvoiceDocumentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*invoicing.GetEinvoiceDocumentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *invoicing.GetEinvoiceDocumentInput, ...func(*invoicing.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetInvoicePDF provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetInvoicePDF(ctx context.Context, params *invoicing.GetInvoicePDFInput, optFns ...func(*invoicing.Options)) (*invoicing.GetInvoicePDFOutput, error) {
 	_va := make([]interface{}, len(optFns))

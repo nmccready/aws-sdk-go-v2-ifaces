@@ -775,6 +775,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestResendOneTimePasscode", func(t *testing.T) {
+        input := &organizations.ResendOneTimePasscodeInput{}
+        output := &organizations.ResendOneTimePasscodeOutput{}
+
+        mockClient.On("ResendOneTimePasscode", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ResendOneTimePasscode(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestTagResource", func(t *testing.T) {
         input := &organizations.TagResourceInput{}
         output := &organizations.TagResourceOutput{}

@@ -151,6 +151,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateLayer", func(t *testing.T) {
+        input := &lambda.CreateLayerInput{}
+        output := &lambda.CreateLayerOutput{}
+
+        mockClient.On("CreateLayer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateLayer(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteAlias", func(t *testing.T) {
         input := &lambda.DeleteAliasInput{}
         output := &lambda.DeleteAliasOutput{}
@@ -275,6 +288,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteFunctionUrlConfig", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteFunctionUrlConfig(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteLayer", func(t *testing.T) {
+        input := &lambda.DeleteLayerInput{}
+        output := &lambda.DeleteLayerOutput{}
+
+        mockClient.On("DeleteLayer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteLayer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -522,6 +548,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetFunctionUrlConfig", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetFunctionUrlConfig(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetLayer", func(t *testing.T) {
+        input := &lambda.GetLayerInput{}
+        output := &lambda.GetLayerOutput{}
+
+        mockClient.On("GetLayer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetLayer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1211,6 +1250,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateFunctionUrlConfig", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateFunctionUrlConfig(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateLayer", func(t *testing.T) {
+        input := &lambda.UpdateLayerInput{}
+        output := &lambda.UpdateLayerOutput{}
+
+        mockClient.On("UpdateLayer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateLayer(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

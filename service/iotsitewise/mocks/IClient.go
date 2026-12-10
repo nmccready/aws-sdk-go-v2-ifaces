@@ -1569,6 +1569,43 @@ func (_m *IClient) DeletePipeline(ctx context.Context, params *iotsitewise.Delet
 	return r0, r1
 }
 
+// DeletePipelineExecutionArtifacts provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeletePipelineExecutionArtifacts(ctx context.Context, params *iotsitewise.DeletePipelineExecutionArtifactsInput, optFns ...func(*iotsitewise.Options)) (*iotsitewise.DeletePipelineExecutionArtifactsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeletePipelineExecutionArtifacts")
+	}
+
+	var r0 *iotsitewise.DeletePipelineExecutionArtifactsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iotsitewise.DeletePipelineExecutionArtifactsInput, ...func(*iotsitewise.Options)) (*iotsitewise.DeletePipelineExecutionArtifactsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iotsitewise.DeletePipelineExecutionArtifactsInput, ...func(*iotsitewise.Options)) *iotsitewise.DeletePipelineExecutionArtifactsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iotsitewise.DeletePipelineExecutionArtifactsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iotsitewise.DeletePipelineExecutionArtifactsInput, ...func(*iotsitewise.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeletePortal provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeletePortal(ctx context.Context, params *iotsitewise.DeletePortalInput, optFns ...func(*iotsitewise.Options)) (*iotsitewise.DeletePortalOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -4798,6 +4835,43 @@ func (_m *IClient) PutStorageConfiguration(ctx context.Context, params *iotsitew
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *iotsitewise.PutStorageConfigurationInput, ...func(*iotsitewise.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// RedrivePipelineExecution provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) RedrivePipelineExecution(ctx context.Context, params *iotsitewise.RedrivePipelineExecutionInput, optFns ...func(*iotsitewise.Options)) (*iotsitewise.RedrivePipelineExecutionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for RedrivePipelineExecution")
+	}
+
+	var r0 *iotsitewise.RedrivePipelineExecutionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *iotsitewise.RedrivePipelineExecutionInput, ...func(*iotsitewise.Options)) (*iotsitewise.RedrivePipelineExecutionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *iotsitewise.RedrivePipelineExecutionInput, ...func(*iotsitewise.Options)) *iotsitewise.RedrivePipelineExecutionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*iotsitewise.RedrivePipelineExecutionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *iotsitewise.RedrivePipelineExecutionInput, ...func(*iotsitewise.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

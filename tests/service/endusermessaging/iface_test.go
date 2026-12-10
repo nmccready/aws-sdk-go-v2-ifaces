@@ -34,6 +34,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateAgreementAcceptance", func(t *testing.T) {
+        input := &endusermessaging.CreateAgreementAcceptanceInput{}
+        output := &endusermessaging.CreateAgreementAcceptanceOutput{}
+
+        mockClient.On("CreateAgreementAcceptance", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateAgreementAcceptance(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateBrandProfile", func(t *testing.T) {
         input := &endusermessaging.CreateBrandProfileInput{}
         output := &endusermessaging.CreateBrandProfileOutput{}
@@ -99,6 +112,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteAgreementAcceptance", func(t *testing.T) {
+        input := &endusermessaging.DeleteAgreementAcceptanceInput{}
+        output := &endusermessaging.DeleteAgreementAcceptanceOutput{}
+
+        mockClient.On("DeleteAgreementAcceptance", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteAgreementAcceptance(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteBrandProfile", func(t *testing.T) {
         input := &endusermessaging.DeleteBrandProfileInput{}
         output := &endusermessaging.DeleteBrandProfileOutput{}
@@ -132,6 +158,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteNotifyCodeConfiguration", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteNotifyCodeConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetAgreement", func(t *testing.T) {
+        input := &endusermessaging.GetAgreementInput{}
+        output := &endusermessaging.GetAgreementOutput{}
+
+        mockClient.On("GetAgreement", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetAgreement(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetAgreementAcceptance", func(t *testing.T) {
+        input := &endusermessaging.GetAgreementAcceptanceInput{}
+        output := &endusermessaging.GetAgreementAcceptanceOutput{}
+
+        mockClient.On("GetAgreementAcceptance", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetAgreementAcceptance(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -184,6 +236,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetNotifyCodeConfiguration", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetNotifyCodeConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListAgreementAcceptances", func(t *testing.T) {
+        input := &endusermessaging.ListAgreementAcceptancesInput{}
+        output := &endusermessaging.ListAgreementAcceptancesOutput{}
+
+        mockClient.On("ListAgreementAcceptances", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAgreementAcceptances(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListAgreements", func(t *testing.T) {
+        input := &endusermessaging.ListAgreementsInput{}
+        output := &endusermessaging.ListAgreementsOutput{}
+
+        mockClient.On("ListAgreements", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAgreements(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -301,6 +379,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UntagResource", ctx, input).Return(output, nil)
 
         result, err := mockClient.UntagResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateAgreementAcceptance", func(t *testing.T) {
+        input := &endusermessaging.UpdateAgreementAcceptanceInput{}
+        output := &endusermessaging.UpdateAgreementAcceptanceOutput{}
+
+        mockClient.On("UpdateAgreementAcceptance", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateAgreementAcceptance(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

@@ -348,6 +348,43 @@ func (_m *IClient) CreateFunctionUrlConfig(ctx context.Context, params *lambda.C
 	return r0, r1
 }
 
+// CreateLayer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateLayer(ctx context.Context, params *lambda.CreateLayerInput, optFns ...func(*lambda.Options)) (*lambda.CreateLayerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateLayer")
+	}
+
+	var r0 *lambda.CreateLayerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.CreateLayerInput, ...func(*lambda.Options)) (*lambda.CreateLayerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.CreateLayerInput, ...func(*lambda.Options)) *lambda.CreateLayerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.CreateLayerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.CreateLayerInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteAlias provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteAlias(ctx context.Context, params *lambda.DeleteAliasInput, optFns ...func(*lambda.Options)) (*lambda.DeleteAliasOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -710,6 +747,43 @@ func (_m *IClient) DeleteFunctionUrlConfig(ctx context.Context, params *lambda.D
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *lambda.DeleteFunctionUrlConfigInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteLayer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteLayer(ctx context.Context, params *lambda.DeleteLayerInput, optFns ...func(*lambda.Options)) (*lambda.DeleteLayerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteLayer")
+	}
+
+	var r0 *lambda.DeleteLayerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.DeleteLayerInput, ...func(*lambda.Options)) (*lambda.DeleteLayerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.DeleteLayerInput, ...func(*lambda.Options)) *lambda.DeleteLayerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.DeleteLayerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.DeleteLayerInput, ...func(*lambda.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1413,6 +1487,43 @@ func (_m *IClient) GetFunctionUrlConfig(ctx context.Context, params *lambda.GetF
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *lambda.GetFunctionUrlConfigInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetLayer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetLayer(ctx context.Context, params *lambda.GetLayerInput, optFns ...func(*lambda.Options)) (*lambda.GetLayerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetLayer")
+	}
+
+	var r0 *lambda.GetLayerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.GetLayerInput, ...func(*lambda.Options)) (*lambda.GetLayerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.GetLayerInput, ...func(*lambda.Options)) *lambda.GetLayerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.GetLayerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.GetLayerInput, ...func(*lambda.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -3392,6 +3503,43 @@ func (_m *IClient) UpdateFunctionUrlConfig(ctx context.Context, params *lambda.U
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *lambda.UpdateFunctionUrlConfigInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateLayer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateLayer(ctx context.Context, params *lambda.UpdateLayerInput, optFns ...func(*lambda.Options)) (*lambda.UpdateLayerOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateLayer")
+	}
+
+	var r0 *lambda.UpdateLayerOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.UpdateLayerInput, ...func(*lambda.Options)) (*lambda.UpdateLayerOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.UpdateLayerInput, ...func(*lambda.Options)) *lambda.UpdateLayerOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.UpdateLayerOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.UpdateLayerInput, ...func(*lambda.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

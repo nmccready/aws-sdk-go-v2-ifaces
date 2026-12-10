@@ -865,6 +865,80 @@ func (_m *IClient) GetPolicy(ctx context.Context, params *resiliencehubv2.GetPol
 	return r0, r1
 }
 
+// GetResilienceScore provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetResilienceScore(ctx context.Context, params *resiliencehubv2.GetResilienceScoreInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.GetResilienceScoreOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetResilienceScore")
+	}
+
+	var r0 *resiliencehubv2.GetResilienceScoreOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.GetResilienceScoreInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.GetResilienceScoreOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.GetResilienceScoreInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.GetResilienceScoreOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.GetResilienceScoreOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.GetResilienceScoreInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetScoringConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetScoringConfiguration(ctx context.Context, params *resiliencehubv2.GetScoringConfigurationInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.GetScoringConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetScoringConfiguration")
+	}
+
+	var r0 *resiliencehubv2.GetScoringConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.GetScoringConfigurationInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.GetScoringConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.GetScoringConfigurationInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.GetScoringConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.GetScoringConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.GetScoringConfigurationInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetService provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetService(ctx context.Context, params *resiliencehubv2.GetServiceInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.GetServiceOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1605,6 +1679,43 @@ func (_m *IClient) ListServiceFunctions(ctx context.Context, params *resilienceh
 	return r0, r1
 }
 
+// ListServiceScoreEvents provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListServiceScoreEvents(ctx context.Context, params *resiliencehubv2.ListServiceScoreEventsInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.ListServiceScoreEventsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListServiceScoreEvents")
+	}
+
+	var r0 *resiliencehubv2.ListServiceScoreEventsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.ListServiceScoreEventsInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.ListServiceScoreEventsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.ListServiceScoreEventsInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.ListServiceScoreEventsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.ListServiceScoreEventsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.ListServiceScoreEventsInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListServiceTopologyEdges provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListServiceTopologyEdges(ctx context.Context, params *resiliencehubv2.ListServiceTopologyEdgesInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.ListServiceTopologyEdgesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2139,6 +2250,43 @@ func (_m *IClient) Options() resiliencehubv2.Options {
 	}
 
 	return r0
+}
+
+// PutScoringConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutScoringConfiguration(ctx context.Context, params *resiliencehubv2.PutScoringConfigurationInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.PutScoringConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutScoringConfiguration")
+	}
+
+	var r0 *resiliencehubv2.PutScoringConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.PutScoringConfigurationInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.PutScoringConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.PutScoringConfigurationInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.PutScoringConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.PutScoringConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.PutScoringConfigurationInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
 }
 
 // PutTestSources provides a mock function with given fields: ctx, params, optFns

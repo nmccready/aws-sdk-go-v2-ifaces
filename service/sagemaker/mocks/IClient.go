@@ -16608,6 +16608,43 @@ func (_m *IClient) UpdateTrainingJob(ctx context.Context, params *sagemaker.Upda
 	return r0, r1
 }
 
+// UpdateTrainingPlan provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateTrainingPlan(ctx context.Context, params *sagemaker.UpdateTrainingPlanInput, optFns ...func(*sagemaker.Options)) (*sagemaker.UpdateTrainingPlanOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateTrainingPlan")
+	}
+
+	var r0 *sagemaker.UpdateTrainingPlanOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.UpdateTrainingPlanInput, ...func(*sagemaker.Options)) (*sagemaker.UpdateTrainingPlanOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sagemaker.UpdateTrainingPlanInput, ...func(*sagemaker.Options)) *sagemaker.UpdateTrainingPlanOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sagemaker.UpdateTrainingPlanOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sagemaker.UpdateTrainingPlanInput, ...func(*sagemaker.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateTrial provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateTrial(ctx context.Context, params *sagemaker.UpdateTrialInput, optFns ...func(*sagemaker.Options)) (*sagemaker.UpdateTrialOutput, error) {
 	_va := make([]interface{}, len(optFns))

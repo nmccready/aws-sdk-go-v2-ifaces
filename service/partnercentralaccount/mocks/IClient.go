@@ -88,6 +88,117 @@ func (_m *IClient) AssociateAwsTrainingCertificationEmailDomain(ctx context.Cont
 	return r0, r1
 }
 
+// AssociateBusinessPlan provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateBusinessPlan(ctx context.Context, params *partnercentralaccount.AssociateBusinessPlanInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.AssociateBusinessPlanOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateBusinessPlan")
+	}
+
+	var r0 *partnercentralaccount.AssociateBusinessPlanOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.AssociateBusinessPlanInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.AssociateBusinessPlanOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.AssociateBusinessPlanInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.AssociateBusinessPlanOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.AssociateBusinessPlanOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.AssociateBusinessPlanInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CancelBusinessPlan provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CancelBusinessPlan(ctx context.Context, params *partnercentralaccount.CancelBusinessPlanInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CancelBusinessPlanOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CancelBusinessPlan")
+	}
+
+	var r0 *partnercentralaccount.CancelBusinessPlanOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CancelBusinessPlanInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CancelBusinessPlanOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CancelBusinessPlanInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.CancelBusinessPlanOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.CancelBusinessPlanOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.CancelBusinessPlanInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CancelBusinessPlanSubmissionTask provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CancelBusinessPlanSubmissionTask(ctx context.Context, params *partnercentralaccount.CancelBusinessPlanSubmissionTaskInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CancelBusinessPlanSubmissionTaskOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CancelBusinessPlanSubmissionTask")
+	}
+
+	var r0 *partnercentralaccount.CancelBusinessPlanSubmissionTaskOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CancelBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CancelBusinessPlanSubmissionTaskOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CancelBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.CancelBusinessPlanSubmissionTaskOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.CancelBusinessPlanSubmissionTaskOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.CancelBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CancelConnection provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CancelConnection(ctx context.Context, params *partnercentralaccount.CancelConnectionInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CancelConnectionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -199,6 +310,80 @@ func (_m *IClient) CancelProfileUpdateTask(ctx context.Context, params *partnerc
 	return r0, r1
 }
 
+// CreateBusinessPlan provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateBusinessPlan(ctx context.Context, params *partnercentralaccount.CreateBusinessPlanInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CreateBusinessPlanOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateBusinessPlan")
+	}
+
+	var r0 *partnercentralaccount.CreateBusinessPlanOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CreateBusinessPlanInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CreateBusinessPlanOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CreateBusinessPlanInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.CreateBusinessPlanOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.CreateBusinessPlanOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.CreateBusinessPlanInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateBusinessPlanItem provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateBusinessPlanItem(ctx context.Context, params *partnercentralaccount.CreateBusinessPlanItemInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CreateBusinessPlanItemOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateBusinessPlanItem")
+	}
+
+	var r0 *partnercentralaccount.CreateBusinessPlanItemOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CreateBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CreateBusinessPlanItemOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.CreateBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.CreateBusinessPlanItemOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.CreateBusinessPlanItemOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.CreateBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateConnectionInvitation provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateConnectionInvitation(ctx context.Context, params *partnercentralaccount.CreateConnectionInvitationInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.CreateConnectionInvitationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -273,6 +458,80 @@ func (_m *IClient) CreatePartner(ctx context.Context, params *partnercentralacco
 	return r0, r1
 }
 
+// DeleteBusinessPlanAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteBusinessPlanAttachment(ctx context.Context, params *partnercentralaccount.DeleteBusinessPlanAttachmentInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.DeleteBusinessPlanAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteBusinessPlanAttachment")
+	}
+
+	var r0 *partnercentralaccount.DeleteBusinessPlanAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.DeleteBusinessPlanAttachmentInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.DeleteBusinessPlanAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.DeleteBusinessPlanAttachmentInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.DeleteBusinessPlanAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.DeleteBusinessPlanAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.DeleteBusinessPlanAttachmentInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteBusinessPlanItem provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteBusinessPlanItem(ctx context.Context, params *partnercentralaccount.DeleteBusinessPlanItemInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.DeleteBusinessPlanItemOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteBusinessPlanItem")
+	}
+
+	var r0 *partnercentralaccount.DeleteBusinessPlanItemOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.DeleteBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.DeleteBusinessPlanItemOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.DeleteBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.DeleteBusinessPlanItemOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.DeleteBusinessPlanItemOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.DeleteBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DisassociateAwsTrainingCertificationEmailDomain provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DisassociateAwsTrainingCertificationEmailDomain(ctx context.Context, params *partnercentralaccount.DisassociateAwsTrainingCertificationEmailDomainInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.DisassociateAwsTrainingCertificationEmailDomainOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -310,6 +569,43 @@ func (_m *IClient) DisassociateAwsTrainingCertificationEmailDomain(ctx context.C
 	return r0, r1
 }
 
+// DisassociateBusinessPlan provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateBusinessPlan(ctx context.Context, params *partnercentralaccount.DisassociateBusinessPlanInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.DisassociateBusinessPlanOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateBusinessPlan")
+	}
+
+	var r0 *partnercentralaccount.DisassociateBusinessPlanOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.DisassociateBusinessPlanInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.DisassociateBusinessPlanOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.DisassociateBusinessPlanInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.DisassociateBusinessPlanOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.DisassociateBusinessPlanOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.DisassociateBusinessPlanInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetAllianceLeadContact provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetAllianceLeadContact(ctx context.Context, params *partnercentralaccount.GetAllianceLeadContactInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetAllianceLeadContactOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -339,6 +635,265 @@ func (_m *IClient) GetAllianceLeadContact(ctx context.Context, params *partnerce
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetAllianceLeadContactInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetBusinessPlan provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBusinessPlan(ctx context.Context, params *partnercentralaccount.GetBusinessPlanInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBusinessPlan")
+	}
+
+	var r0 *partnercentralaccount.GetBusinessPlanOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.GetBusinessPlanOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.GetBusinessPlanOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetBusinessPlanInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetBusinessPlanAttachment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBusinessPlanAttachment(ctx context.Context, params *partnercentralaccount.GetBusinessPlanAttachmentInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanAttachmentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBusinessPlanAttachment")
+	}
+
+	var r0 *partnercentralaccount.GetBusinessPlanAttachmentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanAttachmentInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanAttachmentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanAttachmentInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.GetBusinessPlanAttachmentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.GetBusinessPlanAttachmentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetBusinessPlanAttachmentInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetBusinessPlanAttachmentImportTask provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBusinessPlanAttachmentImportTask(ctx context.Context, params *partnercentralaccount.GetBusinessPlanAttachmentImportTaskInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanAttachmentImportTaskOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBusinessPlanAttachmentImportTask")
+	}
+
+	var r0 *partnercentralaccount.GetBusinessPlanAttachmentImportTaskOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanAttachmentImportTaskInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanAttachmentImportTaskOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanAttachmentImportTaskInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.GetBusinessPlanAttachmentImportTaskOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.GetBusinessPlanAttachmentImportTaskOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetBusinessPlanAttachmentImportTaskInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetBusinessPlanItem provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBusinessPlanItem(ctx context.Context, params *partnercentralaccount.GetBusinessPlanItemInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanItemOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBusinessPlanItem")
+	}
+
+	var r0 *partnercentralaccount.GetBusinessPlanItemOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanItemOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.GetBusinessPlanItemOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.GetBusinessPlanItemOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetBusinessPlanItemSchema provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBusinessPlanItemSchema(ctx context.Context, params *partnercentralaccount.GetBusinessPlanItemSchemaInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanItemSchemaOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBusinessPlanItemSchema")
+	}
+
+	var r0 *partnercentralaccount.GetBusinessPlanItemSchemaOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanItemSchemaInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanItemSchemaOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanItemSchemaInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.GetBusinessPlanItemSchemaOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.GetBusinessPlanItemSchemaOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetBusinessPlanItemSchemaInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetBusinessPlanSettings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBusinessPlanSettings(ctx context.Context, params *partnercentralaccount.GetBusinessPlanSettingsInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanSettingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBusinessPlanSettings")
+	}
+
+	var r0 *partnercentralaccount.GetBusinessPlanSettingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanSettingsInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanSettingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanSettingsInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.GetBusinessPlanSettingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.GetBusinessPlanSettingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetBusinessPlanSettingsInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetBusinessPlanSubmissionTask provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetBusinessPlanSubmissionTask(ctx context.Context, params *partnercentralaccount.GetBusinessPlanSubmissionTaskInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanSubmissionTaskOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetBusinessPlanSubmissionTask")
+	}
+
+	var r0 *partnercentralaccount.GetBusinessPlanSubmissionTaskOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.GetBusinessPlanSubmissionTaskOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.GetBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.GetBusinessPlanSubmissionTaskOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.GetBusinessPlanSubmissionTaskOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.GetBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -717,6 +1272,265 @@ func (_m *IClient) GetVerification(ctx context.Context, params *partnercentralac
 	return r0, r1
 }
 
+// ListBusinessPlanAssociations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListBusinessPlanAssociations(ctx context.Context, params *partnercentralaccount.ListBusinessPlanAssociationsInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanAssociationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListBusinessPlanAssociations")
+	}
+
+	var r0 *partnercentralaccount.ListBusinessPlanAssociationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanAssociationsInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanAssociationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanAssociationsInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.ListBusinessPlanAssociationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.ListBusinessPlanAssociationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.ListBusinessPlanAssociationsInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListBusinessPlanAttachmentImportTasks provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListBusinessPlanAttachmentImportTasks(ctx context.Context, params *partnercentralaccount.ListBusinessPlanAttachmentImportTasksInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanAttachmentImportTasksOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListBusinessPlanAttachmentImportTasks")
+	}
+
+	var r0 *partnercentralaccount.ListBusinessPlanAttachmentImportTasksOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanAttachmentImportTasksInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanAttachmentImportTasksOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanAttachmentImportTasksInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.ListBusinessPlanAttachmentImportTasksOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.ListBusinessPlanAttachmentImportTasksOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.ListBusinessPlanAttachmentImportTasksInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListBusinessPlanAttachments provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListBusinessPlanAttachments(ctx context.Context, params *partnercentralaccount.ListBusinessPlanAttachmentsInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanAttachmentsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListBusinessPlanAttachments")
+	}
+
+	var r0 *partnercentralaccount.ListBusinessPlanAttachmentsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanAttachmentsInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanAttachmentsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanAttachmentsInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.ListBusinessPlanAttachmentsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.ListBusinessPlanAttachmentsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.ListBusinessPlanAttachmentsInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListBusinessPlanHistory provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListBusinessPlanHistory(ctx context.Context, params *partnercentralaccount.ListBusinessPlanHistoryInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanHistoryOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListBusinessPlanHistory")
+	}
+
+	var r0 *partnercentralaccount.ListBusinessPlanHistoryOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanHistoryInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanHistoryOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanHistoryInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.ListBusinessPlanHistoryOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.ListBusinessPlanHistoryOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.ListBusinessPlanHistoryInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListBusinessPlanItems provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListBusinessPlanItems(ctx context.Context, params *partnercentralaccount.ListBusinessPlanItemsInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanItemsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListBusinessPlanItems")
+	}
+
+	var r0 *partnercentralaccount.ListBusinessPlanItemsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanItemsInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanItemsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanItemsInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.ListBusinessPlanItemsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.ListBusinessPlanItemsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.ListBusinessPlanItemsInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListBusinessPlanSubmissionTasks provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListBusinessPlanSubmissionTasks(ctx context.Context, params *partnercentralaccount.ListBusinessPlanSubmissionTasksInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanSubmissionTasksOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListBusinessPlanSubmissionTasks")
+	}
+
+	var r0 *partnercentralaccount.ListBusinessPlanSubmissionTasksOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanSubmissionTasksInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlanSubmissionTasksOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlanSubmissionTasksInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.ListBusinessPlanSubmissionTasksOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.ListBusinessPlanSubmissionTasksOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.ListBusinessPlanSubmissionTasksInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListBusinessPlans provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListBusinessPlans(ctx context.Context, params *partnercentralaccount.ListBusinessPlansInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlansOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListBusinessPlans")
+	}
+
+	var r0 *partnercentralaccount.ListBusinessPlansOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlansInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListBusinessPlansOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.ListBusinessPlansInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.ListBusinessPlansOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.ListBusinessPlansOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.ListBusinessPlansInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListConnectionInvitations provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListConnectionInvitations(ctx context.Context, params *partnercentralaccount.ListConnectionInvitationsInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.ListConnectionInvitationsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -920,6 +1734,43 @@ func (_m *IClient) PutAllianceLeadContact(ctx context.Context, params *partnerce
 	return r0, r1
 }
 
+// PutBusinessPlanSettings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutBusinessPlanSettings(ctx context.Context, params *partnercentralaccount.PutBusinessPlanSettingsInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.PutBusinessPlanSettingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutBusinessPlanSettings")
+	}
+
+	var r0 *partnercentralaccount.PutBusinessPlanSettingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.PutBusinessPlanSettingsInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.PutBusinessPlanSettingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.PutBusinessPlanSettingsInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.PutBusinessPlanSettingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.PutBusinessPlanSettingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.PutBusinessPlanSettingsInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // PutProfileVisibility provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) PutProfileVisibility(ctx context.Context, params *partnercentralaccount.PutProfileVisibilityInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.PutProfileVisibilityOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1023,6 +1874,80 @@ func (_m *IClient) SendEmailVerificationCode(ctx context.Context, params *partne
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.SendEmailVerificationCodeInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartBusinessPlanAttachmentImportTask provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartBusinessPlanAttachmentImportTask(ctx context.Context, params *partnercentralaccount.StartBusinessPlanAttachmentImportTaskInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.StartBusinessPlanAttachmentImportTaskOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartBusinessPlanAttachmentImportTask")
+	}
+
+	var r0 *partnercentralaccount.StartBusinessPlanAttachmentImportTaskOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.StartBusinessPlanAttachmentImportTaskInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.StartBusinessPlanAttachmentImportTaskOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.StartBusinessPlanAttachmentImportTaskInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.StartBusinessPlanAttachmentImportTaskOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.StartBusinessPlanAttachmentImportTaskOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.StartBusinessPlanAttachmentImportTaskInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartBusinessPlanSubmissionTask provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartBusinessPlanSubmissionTask(ctx context.Context, params *partnercentralaccount.StartBusinessPlanSubmissionTaskInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.StartBusinessPlanSubmissionTaskOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartBusinessPlanSubmissionTask")
+	}
+
+	var r0 *partnercentralaccount.StartBusinessPlanSubmissionTaskOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.StartBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.StartBusinessPlanSubmissionTaskOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.StartBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.StartBusinessPlanSubmissionTaskOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.StartBusinessPlanSubmissionTaskOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.StartBusinessPlanSubmissionTaskInput, ...func(*partnercentralaccount.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1245,6 +2170,80 @@ func (_m *IClient) UntagResource(ctx context.Context, params *partnercentralacco
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.UntagResourceInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateBusinessPlan provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateBusinessPlan(ctx context.Context, params *partnercentralaccount.UpdateBusinessPlanInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.UpdateBusinessPlanOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateBusinessPlan")
+	}
+
+	var r0 *partnercentralaccount.UpdateBusinessPlanOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.UpdateBusinessPlanInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.UpdateBusinessPlanOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.UpdateBusinessPlanInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.UpdateBusinessPlanOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.UpdateBusinessPlanOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.UpdateBusinessPlanInput, ...func(*partnercentralaccount.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateBusinessPlanItem provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateBusinessPlanItem(ctx context.Context, params *partnercentralaccount.UpdateBusinessPlanItemInput, optFns ...func(*partnercentralaccount.Options)) (*partnercentralaccount.UpdateBusinessPlanItemOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateBusinessPlanItem")
+	}
+
+	var r0 *partnercentralaccount.UpdateBusinessPlanItemOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.UpdateBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) (*partnercentralaccount.UpdateBusinessPlanItemOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *partnercentralaccount.UpdateBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) *partnercentralaccount.UpdateBusinessPlanItemOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*partnercentralaccount.UpdateBusinessPlanItemOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *partnercentralaccount.UpdateBusinessPlanItemInput, ...func(*partnercentralaccount.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

@@ -3436,6 +3436,43 @@ func (_m *IClient) UpdateSMBFileShareVisibility(ctx context.Context, params *sto
 	return r0, r1
 }
 
+// UpdateSMBLdapsSettings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateSMBLdapsSettings(ctx context.Context, params *storagegateway.UpdateSMBLdapsSettingsInput, optFns ...func(*storagegateway.Options)) (*storagegateway.UpdateSMBLdapsSettingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateSMBLdapsSettings")
+	}
+
+	var r0 *storagegateway.UpdateSMBLdapsSettingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *storagegateway.UpdateSMBLdapsSettingsInput, ...func(*storagegateway.Options)) (*storagegateway.UpdateSMBLdapsSettingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *storagegateway.UpdateSMBLdapsSettingsInput, ...func(*storagegateway.Options)) *storagegateway.UpdateSMBLdapsSettingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*storagegateway.UpdateSMBLdapsSettingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *storagegateway.UpdateSMBLdapsSettingsInput, ...func(*storagegateway.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateSMBLocalGroups provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateSMBLocalGroups(ctx context.Context, params *storagegateway.UpdateSMBLocalGroupsInput, optFns ...func(*storagegateway.Options)) (*storagegateway.UpdateSMBLocalGroupsOutput, error) {
 	_va := make([]interface{}, len(optFns))

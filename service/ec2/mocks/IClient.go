@@ -19514,6 +19514,80 @@ func (_m *IClient) DisableAwsNetworkPerformanceMetricSubscription(ctx context.Co
 	return r0, r1
 }
 
+// DisableAwsOrganizationsFeature provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisableAwsOrganizationsFeature(ctx context.Context, params *ec2.DisableAwsOrganizationsFeatureInput, optFns ...func(*ec2.Options)) (*ec2.DisableAwsOrganizationsFeatureOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisableAwsOrganizationsFeature")
+	}
+
+	var r0 *ec2.DisableAwsOrganizationsFeatureOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DisableAwsOrganizationsFeatureInput, ...func(*ec2.Options)) (*ec2.DisableAwsOrganizationsFeatureOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DisableAwsOrganizationsFeatureInput, ...func(*ec2.Options)) *ec2.DisableAwsOrganizationsFeatureOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DisableAwsOrganizationsFeatureOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DisableAwsOrganizationsFeatureInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DisableAwsOrganizationsManagement provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisableAwsOrganizationsManagement(ctx context.Context, params *ec2.DisableAwsOrganizationsManagementInput, optFns ...func(*ec2.Options)) (*ec2.DisableAwsOrganizationsManagementOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisableAwsOrganizationsManagement")
+	}
+
+	var r0 *ec2.DisableAwsOrganizationsManagementOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DisableAwsOrganizationsManagementInput, ...func(*ec2.Options)) (*ec2.DisableAwsOrganizationsManagementOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.DisableAwsOrganizationsManagementInput, ...func(*ec2.Options)) *ec2.DisableAwsOrganizationsManagementOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.DisableAwsOrganizationsManagementOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.DisableAwsOrganizationsManagementInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DisableCapacityManager provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DisableCapacityManager(ctx context.Context, params *ec2.DisableCapacityManagerInput, optFns ...func(*ec2.Options)) (*ec2.DisableCapacityManagerOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -21105,6 +21179,80 @@ func (_m *IClient) EnableAwsNetworkPerformanceMetricSubscription(ctx context.Con
 	return r0, r1
 }
 
+// EnableAwsOrganizationsFeature provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) EnableAwsOrganizationsFeature(ctx context.Context, params *ec2.EnableAwsOrganizationsFeatureInput, optFns ...func(*ec2.Options)) (*ec2.EnableAwsOrganizationsFeatureOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for EnableAwsOrganizationsFeature")
+	}
+
+	var r0 *ec2.EnableAwsOrganizationsFeatureOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.EnableAwsOrganizationsFeatureInput, ...func(*ec2.Options)) (*ec2.EnableAwsOrganizationsFeatureOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.EnableAwsOrganizationsFeatureInput, ...func(*ec2.Options)) *ec2.EnableAwsOrganizationsFeatureOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.EnableAwsOrganizationsFeatureOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.EnableAwsOrganizationsFeatureInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// EnableAwsOrganizationsManagement provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) EnableAwsOrganizationsManagement(ctx context.Context, params *ec2.EnableAwsOrganizationsManagementInput, optFns ...func(*ec2.Options)) (*ec2.EnableAwsOrganizationsManagementOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for EnableAwsOrganizationsManagement")
+	}
+
+	var r0 *ec2.EnableAwsOrganizationsManagementOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.EnableAwsOrganizationsManagementInput, ...func(*ec2.Options)) (*ec2.EnableAwsOrganizationsManagementOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.EnableAwsOrganizationsManagementInput, ...func(*ec2.Options)) *ec2.EnableAwsOrganizationsManagementOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.EnableAwsOrganizationsManagementOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.EnableAwsOrganizationsManagementInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // EnableCapacityManager provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) EnableCapacityManager(ctx context.Context, params *ec2.EnableCapacityManagerInput, optFns ...func(*ec2.Options)) (*ec2.EnableCapacityManagerOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -22281,6 +22429,43 @@ func (_m *IClient) GetAwsNetworkPerformanceData(ctx context.Context, params *ec2
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ec2.GetAwsNetworkPerformanceDataInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetAwsOrganizationsFeatureState provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetAwsOrganizationsFeatureState(ctx context.Context, params *ec2.GetAwsOrganizationsFeatureStateInput, optFns ...func(*ec2.Options)) (*ec2.GetAwsOrganizationsFeatureStateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetAwsOrganizationsFeatureState")
+	}
+
+	var r0 *ec2.GetAwsOrganizationsFeatureStateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.GetAwsOrganizationsFeatureStateInput, ...func(*ec2.Options)) (*ec2.GetAwsOrganizationsFeatureStateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.GetAwsOrganizationsFeatureStateInput, ...func(*ec2.Options)) *ec2.GetAwsOrganizationsFeatureStateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.GetAwsOrganizationsFeatureStateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.GetAwsOrganizationsFeatureStateInput, ...func(*ec2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

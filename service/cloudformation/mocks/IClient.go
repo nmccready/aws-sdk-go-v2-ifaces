@@ -681,6 +681,43 @@ func (_m *IClient) DeleteStackSet(ctx context.Context, params *cloudformation.De
 	return r0, r1
 }
 
+// DeleteTypePolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteTypePolicy(ctx context.Context, params *cloudformation.DeleteTypePolicyInput, optFns ...func(*cloudformation.Options)) (*cloudformation.DeleteTypePolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteTypePolicy")
+	}
+
+	var r0 *cloudformation.DeleteTypePolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudformation.DeleteTypePolicyInput, ...func(*cloudformation.Options)) (*cloudformation.DeleteTypePolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudformation.DeleteTypePolicyInput, ...func(*cloudformation.Options)) *cloudformation.DeleteTypePolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudformation.DeleteTypePolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudformation.DeleteTypePolicyInput, ...func(*cloudformation.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeregisterType provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeregisterType(ctx context.Context, params *cloudformation.DeregisterTypeInput, optFns ...func(*cloudformation.Options)) (*cloudformation.DeregisterTypeOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1865,6 +1902,43 @@ func (_m *IClient) GetTemplateSummary(ctx context.Context, params *cloudformatio
 	return r0, r1
 }
 
+// GetTypePolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetTypePolicy(ctx context.Context, params *cloudformation.GetTypePolicyInput, optFns ...func(*cloudformation.Options)) (*cloudformation.GetTypePolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetTypePolicy")
+	}
+
+	var r0 *cloudformation.GetTypePolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudformation.GetTypePolicyInput, ...func(*cloudformation.Options)) (*cloudformation.GetTypePolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudformation.GetTypePolicyInput, ...func(*cloudformation.Options)) *cloudformation.GetTypePolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudformation.GetTypePolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudformation.GetTypePolicyInput, ...func(*cloudformation.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ImportStacksToStackSet provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ImportStacksToStackSet(ctx context.Context, params *cloudformation.ImportStacksToStackSetInput, optFns ...func(*cloudformation.Options)) (*cloudformation.ImportStacksToStackSetOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2726,6 +2800,43 @@ func (_m *IClient) PublishType(ctx context.Context, params *cloudformation.Publi
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cloudformation.PublishTypeInput, ...func(*cloudformation.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutTypePolicy provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutTypePolicy(ctx context.Context, params *cloudformation.PutTypePolicyInput, optFns ...func(*cloudformation.Options)) (*cloudformation.PutTypePolicyOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutTypePolicy")
+	}
+
+	var r0 *cloudformation.PutTypePolicyOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudformation.PutTypePolicyInput, ...func(*cloudformation.Options)) (*cloudformation.PutTypePolicyOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cloudformation.PutTypePolicyInput, ...func(*cloudformation.Options)) *cloudformation.PutTypePolicyOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cloudformation.PutTypePolicyOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cloudformation.PutTypePolicyInput, ...func(*cloudformation.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

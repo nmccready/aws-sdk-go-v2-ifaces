@@ -268,6 +268,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteTypePolicy", func(t *testing.T) {
+        input := &cloudformation.DeleteTypePolicyInput{}
+        output := &cloudformation.DeleteTypePolicyOutput{}
+
+        mockClient.On("DeleteTypePolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteTypePolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeregisterType", func(t *testing.T) {
         input := &cloudformation.DeregisterTypeInput{}
         output := &cloudformation.DeregisterTypeOutput{}
@@ -684,6 +697,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetTypePolicy", func(t *testing.T) {
+        input := &cloudformation.GetTypePolicyInput{}
+        output := &cloudformation.GetTypePolicyOutput{}
+
+        mockClient.On("GetTypePolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetTypePolicy(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestImportStacksToStackSet", func(t *testing.T) {
         input := &cloudformation.ImportStacksToStackSetInput{}
         output := &cloudformation.ImportStacksToStackSetOutput{}
@@ -977,6 +1003,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PublishType", ctx, input).Return(output, nil)
 
         result, err := mockClient.PublishType(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutTypePolicy", func(t *testing.T) {
+        input := &cloudformation.PutTypePolicyInput{}
+        output := &cloudformation.PutTypePolicyOutput{}
+
+        mockClient.On("PutTypePolicy", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutTypePolicy(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

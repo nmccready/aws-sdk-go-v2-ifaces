@@ -384,6 +384,43 @@ func (_m *IClient) CancelDomainConfigChange(ctx context.Context, params *opensea
 	return r0, r1
 }
 
+// CancelIngestionJob provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CancelIngestionJob(ctx context.Context, params *opensearch.CancelIngestionJobInput, optFns ...func(*opensearch.Options)) (*opensearch.CancelIngestionJobOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CancelIngestionJob")
+	}
+
+	var r0 *opensearch.CancelIngestionJobOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.CancelIngestionJobInput, ...func(*opensearch.Options)) (*opensearch.CancelIngestionJobOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.CancelIngestionJobInput, ...func(*opensearch.Options)) *opensearch.CancelIngestionJobOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.CancelIngestionJobOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.CancelIngestionJobInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CancelServiceSoftwareUpdate provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CancelServiceSoftwareUpdate(ctx context.Context, params *opensearch.CancelServiceSoftwareUpdateInput, optFns ...func(*opensearch.Options)) (*opensearch.CancelServiceSoftwareUpdateOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -561,6 +598,80 @@ func (_m *IClient) CreateIndex(ctx context.Context, params *opensearch.CreateInd
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.CreateIndexInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateIngestionJob provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateIngestionJob(ctx context.Context, params *opensearch.CreateIngestionJobInput, optFns ...func(*opensearch.Options)) (*opensearch.CreateIngestionJobOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateIngestionJob")
+	}
+
+	var r0 *opensearch.CreateIngestionJobOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.CreateIngestionJobInput, ...func(*opensearch.Options)) (*opensearch.CreateIngestionJobOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.CreateIngestionJobInput, ...func(*opensearch.Options)) *opensearch.CreateIngestionJobOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.CreateIngestionJobOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.CreateIngestionJobInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateIngestionStream provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateIngestionStream(ctx context.Context, params *opensearch.CreateIngestionStreamInput, optFns ...func(*opensearch.Options)) (*opensearch.CreateIngestionStreamOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateIngestionStream")
+	}
+
+	var r0 *opensearch.CreateIngestionStreamOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.CreateIngestionStreamInput, ...func(*opensearch.Options)) (*opensearch.CreateIngestionStreamOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.CreateIngestionStreamInput, ...func(*opensearch.Options)) *opensearch.CreateIngestionStreamOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.CreateIngestionStreamOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.CreateIngestionStreamInput, ...func(*opensearch.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -894,6 +1005,43 @@ func (_m *IClient) DeleteIndex(ctx context.Context, params *opensearch.DeleteInd
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.DeleteIndexInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteIngestionStream provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteIngestionStream(ctx context.Context, params *opensearch.DeleteIngestionStreamInput, optFns ...func(*opensearch.Options)) (*opensearch.DeleteIngestionStreamOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteIngestionStream")
+	}
+
+	var r0 *opensearch.DeleteIngestionStreamOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.DeleteIngestionStreamInput, ...func(*opensearch.Options)) (*opensearch.DeleteIngestionStreamOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.DeleteIngestionStreamInput, ...func(*opensearch.Options)) *opensearch.DeleteIngestionStreamOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.DeleteIngestionStreamOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.DeleteIngestionStreamInput, ...func(*opensearch.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2160,6 +2308,80 @@ func (_m *IClient) GetIndex(ctx context.Context, params *opensearch.GetIndexInpu
 	return r0, r1
 }
 
+// GetIngestionJob provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetIngestionJob(ctx context.Context, params *opensearch.GetIngestionJobInput, optFns ...func(*opensearch.Options)) (*opensearch.GetIngestionJobOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetIngestionJob")
+	}
+
+	var r0 *opensearch.GetIngestionJobOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.GetIngestionJobInput, ...func(*opensearch.Options)) (*opensearch.GetIngestionJobOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.GetIngestionJobInput, ...func(*opensearch.Options)) *opensearch.GetIngestionJobOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.GetIngestionJobOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.GetIngestionJobInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetIngestionStream provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetIngestionStream(ctx context.Context, params *opensearch.GetIngestionStreamInput, optFns ...func(*opensearch.Options)) (*opensearch.GetIngestionStreamOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetIngestionStream")
+	}
+
+	var r0 *opensearch.GetIngestionStreamOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.GetIngestionStreamInput, ...func(*opensearch.Options)) (*opensearch.GetIngestionStreamOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.GetIngestionStreamInput, ...func(*opensearch.Options)) *opensearch.GetIngestionStreamOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.GetIngestionStreamOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.GetIngestionStreamInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetMigration provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetMigration(ctx context.Context, params *opensearch.GetMigrationInput, optFns ...func(*opensearch.Options)) (*opensearch.GetMigrationOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2596,6 +2818,80 @@ func (_m *IClient) ListDomainsForPackage(ctx context.Context, params *opensearch
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.ListDomainsForPackageInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListIngestionJobs provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListIngestionJobs(ctx context.Context, params *opensearch.ListIngestionJobsInput, optFns ...func(*opensearch.Options)) (*opensearch.ListIngestionJobsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListIngestionJobs")
+	}
+
+	var r0 *opensearch.ListIngestionJobsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.ListIngestionJobsInput, ...func(*opensearch.Options)) (*opensearch.ListIngestionJobsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.ListIngestionJobsInput, ...func(*opensearch.Options)) *opensearch.ListIngestionJobsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.ListIngestionJobsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.ListIngestionJobsInput, ...func(*opensearch.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListIngestionStreams provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListIngestionStreams(ctx context.Context, params *opensearch.ListIngestionStreamsInput, optFns ...func(*opensearch.Options)) (*opensearch.ListIngestionStreamsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListIngestionStreams")
+	}
+
+	var r0 *opensearch.ListIngestionStreamsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.ListIngestionStreamsInput, ...func(*opensearch.Options)) (*opensearch.ListIngestionStreamsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *opensearch.ListIngestionStreamsInput, ...func(*opensearch.Options)) *opensearch.ListIngestionStreamsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*opensearch.ListIngestionStreamsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *opensearch.ListIngestionStreamsInput, ...func(*opensearch.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

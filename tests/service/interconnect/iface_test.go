@@ -112,6 +112,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetPartnerAvailabilitySearch", func(t *testing.T) {
+        input := &interconnect.GetPartnerAvailabilitySearchInput{}
+        output := &interconnect.GetPartnerAvailabilitySearchOutput{}
+
+        mockClient.On("GetPartnerAvailabilitySearch", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPartnerAvailabilitySearch(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListAttachPoints", func(t *testing.T) {
         input := &interconnect.ListAttachPointsInput{}
         output := &interconnect.ListAttachPointsOutput{}
@@ -151,6 +164,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListPartnerAvailabilitySearches", func(t *testing.T) {
+        input := &interconnect.ListPartnerAvailabilitySearchesInput{}
+        output := &interconnect.ListPartnerAvailabilitySearchesOutput{}
+
+        mockClient.On("ListPartnerAvailabilitySearches", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPartnerAvailabilitySearches(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListTagsForResource", func(t *testing.T) {
         input := &interconnect.ListTagsForResourceInput{}
         output := &interconnect.ListTagsForResourceOutput{}
@@ -158,6 +184,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListTagsForResource", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListTagsForResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartPartnerAvailabilitySearch", func(t *testing.T) {
+        input := &interconnect.StartPartnerAvailabilitySearchInput{}
+        output := &interconnect.StartPartnerAvailabilitySearchOutput{}
+
+        mockClient.On("StartPartnerAvailabilitySearch", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartPartnerAvailabilitySearch(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

@@ -99,6 +99,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetEinvoiceDocument", func(t *testing.T) {
+        input := &invoicing.GetEinvoiceDocumentInput{}
+        output := &invoicing.GetEinvoiceDocumentOutput{}
+
+        mockClient.On("GetEinvoiceDocument", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetEinvoiceDocument(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetInvoicePDF", func(t *testing.T) {
         input := &invoicing.GetInvoicePDFInput{}
         output := &invoicing.GetInvoicePDFOutput{}

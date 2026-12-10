@@ -347,6 +347,43 @@ func (_m *IClient) DeleteWhatsAppMessageTemplate(ctx context.Context, params *so
 	return r0, r1
 }
 
+// DeleteWhatsAppUsername provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteWhatsAppUsername(ctx context.Context, params *socialmessaging.DeleteWhatsAppUsernameInput, optFns ...func(*socialmessaging.Options)) (*socialmessaging.DeleteWhatsAppUsernameOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteWhatsAppUsername")
+	}
+
+	var r0 *socialmessaging.DeleteWhatsAppUsernameOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *socialmessaging.DeleteWhatsAppUsernameInput, ...func(*socialmessaging.Options)) (*socialmessaging.DeleteWhatsAppUsernameOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *socialmessaging.DeleteWhatsAppUsernameInput, ...func(*socialmessaging.Options)) *socialmessaging.DeleteWhatsAppUsernameOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*socialmessaging.DeleteWhatsAppUsernameOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *socialmessaging.DeleteWhatsAppUsernameInput, ...func(*socialmessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeprecateWhatsAppFlow provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeprecateWhatsAppFlow(ctx context.Context, params *socialmessaging.DeprecateWhatsAppFlowInput, optFns ...func(*socialmessaging.Options)) (*socialmessaging.DeprecateWhatsAppFlowOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -939,6 +976,43 @@ func (_m *IClient) ListWhatsAppTemplateLibrary(ctx context.Context, params *soci
 	return r0, r1
 }
 
+// ListWhatsAppUsernameSuggestions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListWhatsAppUsernameSuggestions(ctx context.Context, params *socialmessaging.ListWhatsAppUsernameSuggestionsInput, optFns ...func(*socialmessaging.Options)) (*socialmessaging.ListWhatsAppUsernameSuggestionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListWhatsAppUsernameSuggestions")
+	}
+
+	var r0 *socialmessaging.ListWhatsAppUsernameSuggestionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *socialmessaging.ListWhatsAppUsernameSuggestionsInput, ...func(*socialmessaging.Options)) (*socialmessaging.ListWhatsAppUsernameSuggestionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *socialmessaging.ListWhatsAppUsernameSuggestionsInput, ...func(*socialmessaging.Options)) *socialmessaging.ListWhatsAppUsernameSuggestionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*socialmessaging.ListWhatsAppUsernameSuggestionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *socialmessaging.ListWhatsAppUsernameSuggestionsInput, ...func(*socialmessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // Options provides a mock function with no fields
 func (_m *IClient) Options() socialmessaging.Options {
 	ret := _m.Called()
@@ -1430,6 +1504,43 @@ func (_m *IClient) UpdateWhatsAppMessageTemplate(ctx context.Context, params *so
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *socialmessaging.UpdateWhatsAppMessageTemplateInput, ...func(*socialmessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateWhatsAppUsername provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateWhatsAppUsername(ctx context.Context, params *socialmessaging.UpdateWhatsAppUsernameInput, optFns ...func(*socialmessaging.Options)) (*socialmessaging.UpdateWhatsAppUsernameOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateWhatsAppUsername")
+	}
+
+	var r0 *socialmessaging.UpdateWhatsAppUsernameOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *socialmessaging.UpdateWhatsAppUsernameInput, ...func(*socialmessaging.Options)) (*socialmessaging.UpdateWhatsAppUsernameOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *socialmessaging.UpdateWhatsAppUsernameInput, ...func(*socialmessaging.Options)) *socialmessaging.UpdateWhatsAppUsernameOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*socialmessaging.UpdateWhatsAppUsernameOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *socialmessaging.UpdateWhatsAppUsernameInput, ...func(*socialmessaging.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

@@ -2141,6 +2141,43 @@ func (_m *IClient) RemoveAccountFromOrganization(ctx context.Context, params *or
 	return r0, r1
 }
 
+// ResendOneTimePasscode provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ResendOneTimePasscode(ctx context.Context, params *organizations.ResendOneTimePasscodeInput, optFns ...func(*organizations.Options)) (*organizations.ResendOneTimePasscodeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ResendOneTimePasscode")
+	}
+
+	var r0 *organizations.ResendOneTimePasscodeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *organizations.ResendOneTimePasscodeInput, ...func(*organizations.Options)) (*organizations.ResendOneTimePasscodeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *organizations.ResendOneTimePasscodeInput, ...func(*organizations.Options)) *organizations.ResendOneTimePasscodeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*organizations.ResendOneTimePasscodeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *organizations.ResendOneTimePasscodeInput, ...func(*organizations.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // TagResource provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) TagResource(ctx context.Context, params *organizations.TagResourceInput, optFns ...func(*organizations.Options)) (*organizations.TagResourceOutput, error) {
 	_va := make([]interface{}, len(optFns))

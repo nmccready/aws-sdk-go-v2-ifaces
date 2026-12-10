@@ -1230,6 +1230,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateSMBLdapsSettings", func(t *testing.T) {
+        input := &storagegateway.UpdateSMBLdapsSettingsInput{}
+        output := &storagegateway.UpdateSMBLdapsSettingsOutput{}
+
+        mockClient.On("UpdateSMBLdapsSettings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSMBLdapsSettings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateSMBLocalGroups", func(t *testing.T) {
         input := &storagegateway.UpdateSMBLocalGroupsInput{}
         output := &storagegateway.UpdateSMBLocalGroupsOutput{}

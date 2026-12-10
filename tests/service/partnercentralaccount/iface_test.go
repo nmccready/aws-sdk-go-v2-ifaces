@@ -60,6 +60,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAssociateBusinessPlan", func(t *testing.T) {
+        input := &partnercentralaccount.AssociateBusinessPlanInput{}
+        output := &partnercentralaccount.AssociateBusinessPlanOutput{}
+
+        mockClient.On("AssociateBusinessPlan", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateBusinessPlan(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCancelBusinessPlan", func(t *testing.T) {
+        input := &partnercentralaccount.CancelBusinessPlanInput{}
+        output := &partnercentralaccount.CancelBusinessPlanOutput{}
+
+        mockClient.On("CancelBusinessPlan", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CancelBusinessPlan(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCancelBusinessPlanSubmissionTask", func(t *testing.T) {
+        input := &partnercentralaccount.CancelBusinessPlanSubmissionTaskInput{}
+        output := &partnercentralaccount.CancelBusinessPlanSubmissionTaskOutput{}
+
+        mockClient.On("CancelBusinessPlanSubmissionTask", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CancelBusinessPlanSubmissionTask(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCancelConnection", func(t *testing.T) {
         input := &partnercentralaccount.CancelConnectionInput{}
         output := &partnercentralaccount.CancelConnectionOutput{}
@@ -99,6 +138,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateBusinessPlan", func(t *testing.T) {
+        input := &partnercentralaccount.CreateBusinessPlanInput{}
+        output := &partnercentralaccount.CreateBusinessPlanOutput{}
+
+        mockClient.On("CreateBusinessPlan", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateBusinessPlan(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateBusinessPlanItem", func(t *testing.T) {
+        input := &partnercentralaccount.CreateBusinessPlanItemInput{}
+        output := &partnercentralaccount.CreateBusinessPlanItemOutput{}
+
+        mockClient.On("CreateBusinessPlanItem", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateBusinessPlanItem(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateConnectionInvitation", func(t *testing.T) {
         input := &partnercentralaccount.CreateConnectionInvitationInput{}
         output := &partnercentralaccount.CreateConnectionInvitationOutput{}
@@ -125,6 +190,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteBusinessPlanAttachment", func(t *testing.T) {
+        input := &partnercentralaccount.DeleteBusinessPlanAttachmentInput{}
+        output := &partnercentralaccount.DeleteBusinessPlanAttachmentOutput{}
+
+        mockClient.On("DeleteBusinessPlanAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteBusinessPlanAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteBusinessPlanItem", func(t *testing.T) {
+        input := &partnercentralaccount.DeleteBusinessPlanItemInput{}
+        output := &partnercentralaccount.DeleteBusinessPlanItemOutput{}
+
+        mockClient.On("DeleteBusinessPlanItem", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteBusinessPlanItem(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDisassociateAwsTrainingCertificationEmailDomain", func(t *testing.T) {
         input := &partnercentralaccount.DisassociateAwsTrainingCertificationEmailDomainInput{}
         output := &partnercentralaccount.DisassociateAwsTrainingCertificationEmailDomainOutput{}
@@ -138,6 +229,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisassociateBusinessPlan", func(t *testing.T) {
+        input := &partnercentralaccount.DisassociateBusinessPlanInput{}
+        output := &partnercentralaccount.DisassociateBusinessPlanOutput{}
+
+        mockClient.On("DisassociateBusinessPlan", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateBusinessPlan(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetAllianceLeadContact", func(t *testing.T) {
         input := &partnercentralaccount.GetAllianceLeadContactInput{}
         output := &partnercentralaccount.GetAllianceLeadContactOutput{}
@@ -145,6 +249,97 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetAllianceLeadContact", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetAllianceLeadContact(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetBusinessPlan", func(t *testing.T) {
+        input := &partnercentralaccount.GetBusinessPlanInput{}
+        output := &partnercentralaccount.GetBusinessPlanOutput{}
+
+        mockClient.On("GetBusinessPlan", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBusinessPlan(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetBusinessPlanAttachment", func(t *testing.T) {
+        input := &partnercentralaccount.GetBusinessPlanAttachmentInput{}
+        output := &partnercentralaccount.GetBusinessPlanAttachmentOutput{}
+
+        mockClient.On("GetBusinessPlanAttachment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBusinessPlanAttachment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetBusinessPlanAttachmentImportTask", func(t *testing.T) {
+        input := &partnercentralaccount.GetBusinessPlanAttachmentImportTaskInput{}
+        output := &partnercentralaccount.GetBusinessPlanAttachmentImportTaskOutput{}
+
+        mockClient.On("GetBusinessPlanAttachmentImportTask", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBusinessPlanAttachmentImportTask(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetBusinessPlanItem", func(t *testing.T) {
+        input := &partnercentralaccount.GetBusinessPlanItemInput{}
+        output := &partnercentralaccount.GetBusinessPlanItemOutput{}
+
+        mockClient.On("GetBusinessPlanItem", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBusinessPlanItem(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetBusinessPlanItemSchema", func(t *testing.T) {
+        input := &partnercentralaccount.GetBusinessPlanItemSchemaInput{}
+        output := &partnercentralaccount.GetBusinessPlanItemSchemaOutput{}
+
+        mockClient.On("GetBusinessPlanItemSchema", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBusinessPlanItemSchema(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetBusinessPlanSettings", func(t *testing.T) {
+        input := &partnercentralaccount.GetBusinessPlanSettingsInput{}
+        output := &partnercentralaccount.GetBusinessPlanSettingsOutput{}
+
+        mockClient.On("GetBusinessPlanSettings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBusinessPlanSettings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetBusinessPlanSubmissionTask", func(t *testing.T) {
+        input := &partnercentralaccount.GetBusinessPlanSubmissionTaskInput{}
+        output := &partnercentralaccount.GetBusinessPlanSubmissionTaskOutput{}
+
+        mockClient.On("GetBusinessPlanSubmissionTask", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetBusinessPlanSubmissionTask(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -281,6 +476,97 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListBusinessPlanAssociations", func(t *testing.T) {
+        input := &partnercentralaccount.ListBusinessPlanAssociationsInput{}
+        output := &partnercentralaccount.ListBusinessPlanAssociationsOutput{}
+
+        mockClient.On("ListBusinessPlanAssociations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListBusinessPlanAssociations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListBusinessPlanAttachmentImportTasks", func(t *testing.T) {
+        input := &partnercentralaccount.ListBusinessPlanAttachmentImportTasksInput{}
+        output := &partnercentralaccount.ListBusinessPlanAttachmentImportTasksOutput{}
+
+        mockClient.On("ListBusinessPlanAttachmentImportTasks", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListBusinessPlanAttachmentImportTasks(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListBusinessPlanAttachments", func(t *testing.T) {
+        input := &partnercentralaccount.ListBusinessPlanAttachmentsInput{}
+        output := &partnercentralaccount.ListBusinessPlanAttachmentsOutput{}
+
+        mockClient.On("ListBusinessPlanAttachments", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListBusinessPlanAttachments(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListBusinessPlanHistory", func(t *testing.T) {
+        input := &partnercentralaccount.ListBusinessPlanHistoryInput{}
+        output := &partnercentralaccount.ListBusinessPlanHistoryOutput{}
+
+        mockClient.On("ListBusinessPlanHistory", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListBusinessPlanHistory(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListBusinessPlanItems", func(t *testing.T) {
+        input := &partnercentralaccount.ListBusinessPlanItemsInput{}
+        output := &partnercentralaccount.ListBusinessPlanItemsOutput{}
+
+        mockClient.On("ListBusinessPlanItems", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListBusinessPlanItems(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListBusinessPlanSubmissionTasks", func(t *testing.T) {
+        input := &partnercentralaccount.ListBusinessPlanSubmissionTasksInput{}
+        output := &partnercentralaccount.ListBusinessPlanSubmissionTasksOutput{}
+
+        mockClient.On("ListBusinessPlanSubmissionTasks", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListBusinessPlanSubmissionTasks(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListBusinessPlans", func(t *testing.T) {
+        input := &partnercentralaccount.ListBusinessPlansInput{}
+        output := &partnercentralaccount.ListBusinessPlansOutput{}
+
+        mockClient.On("ListBusinessPlans", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListBusinessPlans(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListConnectionInvitations", func(t *testing.T) {
         input := &partnercentralaccount.ListConnectionInvitationsInput{}
         output := &partnercentralaccount.ListConnectionInvitationsOutput{}
@@ -346,6 +632,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestPutBusinessPlanSettings", func(t *testing.T) {
+        input := &partnercentralaccount.PutBusinessPlanSettingsInput{}
+        output := &partnercentralaccount.PutBusinessPlanSettingsOutput{}
+
+        mockClient.On("PutBusinessPlanSettings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutBusinessPlanSettings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestPutProfileVisibility", func(t *testing.T) {
         input := &partnercentralaccount.PutProfileVisibilityInput{}
         output := &partnercentralaccount.PutProfileVisibilityOutput{}
@@ -379,6 +678,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("SendEmailVerificationCode", ctx, input).Return(output, nil)
 
         result, err := mockClient.SendEmailVerificationCode(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartBusinessPlanAttachmentImportTask", func(t *testing.T) {
+        input := &partnercentralaccount.StartBusinessPlanAttachmentImportTaskInput{}
+        output := &partnercentralaccount.StartBusinessPlanAttachmentImportTaskOutput{}
+
+        mockClient.On("StartBusinessPlanAttachmentImportTask", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartBusinessPlanAttachmentImportTask(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartBusinessPlanSubmissionTask", func(t *testing.T) {
+        input := &partnercentralaccount.StartBusinessPlanSubmissionTaskInput{}
+        output := &partnercentralaccount.StartBusinessPlanSubmissionTaskOutput{}
+
+        mockClient.On("StartBusinessPlanSubmissionTask", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartBusinessPlanSubmissionTask(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -457,6 +782,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("UntagResource", ctx, input).Return(output, nil)
 
         result, err := mockClient.UntagResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateBusinessPlan", func(t *testing.T) {
+        input := &partnercentralaccount.UpdateBusinessPlanInput{}
+        output := &partnercentralaccount.UpdateBusinessPlanOutput{}
+
+        mockClient.On("UpdateBusinessPlan", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateBusinessPlan(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateBusinessPlanItem", func(t *testing.T) {
+        input := &partnercentralaccount.UpdateBusinessPlanItemInput{}
+        output := &partnercentralaccount.UpdateBusinessPlanItemOutput{}
+
+        mockClient.On("UpdateBusinessPlanItem", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateBusinessPlanItem(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

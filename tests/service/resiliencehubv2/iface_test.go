@@ -333,6 +333,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetResilienceScore", func(t *testing.T) {
+        input := &resiliencehubv2.GetResilienceScoreInput{}
+        output := &resiliencehubv2.GetResilienceScoreOutput{}
+
+        mockClient.On("GetResilienceScore", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetResilienceScore(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetScoringConfiguration", func(t *testing.T) {
+        input := &resiliencehubv2.GetScoringConfigurationInput{}
+        output := &resiliencehubv2.GetScoringConfigurationOutput{}
+
+        mockClient.On("GetScoringConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetScoringConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetService", func(t *testing.T) {
         input := &resiliencehubv2.GetServiceInput{}
         output := &resiliencehubv2.GetServiceOutput{}
@@ -593,6 +619,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListServiceScoreEvents", func(t *testing.T) {
+        input := &resiliencehubv2.ListServiceScoreEventsInput{}
+        output := &resiliencehubv2.ListServiceScoreEventsOutput{}
+
+        mockClient.On("ListServiceScoreEvents", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListServiceScoreEvents(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListServiceTopologyEdges", func(t *testing.T) {
         input := &resiliencehubv2.ListServiceTopologyEdgesInput{}
         output := &resiliencehubv2.ListServiceTopologyEdgesOutput{}
@@ -769,6 +808,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListUserJourneys", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListUserJourneys(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutScoringConfiguration", func(t *testing.T) {
+        input := &resiliencehubv2.PutScoringConfigurationInput{}
+        output := &resiliencehubv2.PutScoringConfigurationOutput{}
+
+        mockClient.On("PutScoringConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutScoringConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

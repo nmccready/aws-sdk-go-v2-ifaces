@@ -580,6 +580,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeletePipelineExecutionArtifacts", func(t *testing.T) {
+        input := &iotsitewise.DeletePipelineExecutionArtifactsInput{}
+        output := &iotsitewise.DeletePipelineExecutionArtifactsOutput{}
+
+        mockClient.On("DeletePipelineExecutionArtifacts", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeletePipelineExecutionArtifacts(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeletePortal", func(t *testing.T) {
         input := &iotsitewise.DeletePortalInput{}
         output := &iotsitewise.DeletePortalOutput{}
@@ -1705,6 +1718,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutStorageConfiguration", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutStorageConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestRedrivePipelineExecution", func(t *testing.T) {
+        input := &iotsitewise.RedrivePipelineExecutionInput{}
+        output := &iotsitewise.RedrivePipelineExecutionOutput{}
+
+        mockClient.On("RedrivePipelineExecution", ctx, input).Return(output, nil)
+
+        result, err := mockClient.RedrivePipelineExecution(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

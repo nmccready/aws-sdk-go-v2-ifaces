@@ -5858,6 +5858,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateTrainingPlan", func(t *testing.T) {
+        input := &sagemaker.UpdateTrainingPlanInput{}
+        output := &sagemaker.UpdateTrainingPlanOutput{}
+
+        mockClient.On("UpdateTrainingPlan", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateTrainingPlan(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateTrial", func(t *testing.T) {
         input := &sagemaker.UpdateTrialInput{}
         output := &sagemaker.UpdateTrialOutput{}

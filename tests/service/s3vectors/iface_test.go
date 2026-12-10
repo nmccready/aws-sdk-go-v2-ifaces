@@ -138,6 +138,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetVectorBucketLogging", func(t *testing.T) {
+        input := &s3vectors.GetVectorBucketLoggingInput{}
+        output := &s3vectors.GetVectorBucketLoggingOutput{}
+
+        mockClient.On("GetVectorBucketLogging", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetVectorBucketLogging(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetVectorBucketPolicy", func(t *testing.T) {
         input := &s3vectors.GetVectorBucketPolicyInput{}
         output := &s3vectors.GetVectorBucketPolicyOutput{}
@@ -223,6 +236,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutVectorBucketDefaultIndexMode", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutVectorBucketDefaultIndexMode(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutVectorBucketLogging", func(t *testing.T) {
+        input := &s3vectors.PutVectorBucketLoggingInput{}
+        output := &s3vectors.PutVectorBucketLoggingOutput{}
+
+        mockClient.On("PutVectorBucketLogging", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutVectorBucketLogging(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

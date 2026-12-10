@@ -15,6 +15,43 @@ type IClient struct {
 	mock.Mock
 }
 
+// CreateAgreementAcceptance provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateAgreementAcceptance(ctx context.Context, params *endusermessaging.CreateAgreementAcceptanceInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.CreateAgreementAcceptanceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateAgreementAcceptance")
+	}
+
+	var r0 *endusermessaging.CreateAgreementAcceptanceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.CreateAgreementAcceptanceInput, ...func(*endusermessaging.Options)) (*endusermessaging.CreateAgreementAcceptanceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.CreateAgreementAcceptanceInput, ...func(*endusermessaging.Options)) *endusermessaging.CreateAgreementAcceptanceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*endusermessaging.CreateAgreementAcceptanceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.CreateAgreementAcceptanceInput, ...func(*endusermessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateBrandProfile provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateBrandProfile(ctx context.Context, params *endusermessaging.CreateBrandProfileInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.CreateBrandProfileOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -200,6 +237,43 @@ func (_m *IClient) CreateRegistrationsFromBrandProfile(ctx context.Context, para
 	return r0, r1
 }
 
+// DeleteAgreementAcceptance provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteAgreementAcceptance(ctx context.Context, params *endusermessaging.DeleteAgreementAcceptanceInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.DeleteAgreementAcceptanceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteAgreementAcceptance")
+	}
+
+	var r0 *endusermessaging.DeleteAgreementAcceptanceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.DeleteAgreementAcceptanceInput, ...func(*endusermessaging.Options)) (*endusermessaging.DeleteAgreementAcceptanceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.DeleteAgreementAcceptanceInput, ...func(*endusermessaging.Options)) *endusermessaging.DeleteAgreementAcceptanceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*endusermessaging.DeleteAgreementAcceptanceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.DeleteAgreementAcceptanceInput, ...func(*endusermessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteBrandProfile provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteBrandProfile(ctx context.Context, params *endusermessaging.DeleteBrandProfileInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.DeleteBrandProfileOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -303,6 +377,80 @@ func (_m *IClient) DeleteNotifyCodeConfiguration(ctx context.Context, params *en
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.DeleteNotifyCodeConfigurationInput, ...func(*endusermessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetAgreement provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetAgreement(ctx context.Context, params *endusermessaging.GetAgreementInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.GetAgreementOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetAgreement")
+	}
+
+	var r0 *endusermessaging.GetAgreementOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.GetAgreementInput, ...func(*endusermessaging.Options)) (*endusermessaging.GetAgreementOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.GetAgreementInput, ...func(*endusermessaging.Options)) *endusermessaging.GetAgreementOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*endusermessaging.GetAgreementOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.GetAgreementInput, ...func(*endusermessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetAgreementAcceptance provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetAgreementAcceptance(ctx context.Context, params *endusermessaging.GetAgreementAcceptanceInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.GetAgreementAcceptanceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetAgreementAcceptance")
+	}
+
+	var r0 *endusermessaging.GetAgreementAcceptanceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.GetAgreementAcceptanceInput, ...func(*endusermessaging.Options)) (*endusermessaging.GetAgreementAcceptanceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.GetAgreementAcceptanceInput, ...func(*endusermessaging.Options)) *endusermessaging.GetAgreementAcceptanceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*endusermessaging.GetAgreementAcceptanceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.GetAgreementAcceptanceInput, ...func(*endusermessaging.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -451,6 +599,80 @@ func (_m *IClient) GetNotifyCodeConfiguration(ctx context.Context, params *endus
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.GetNotifyCodeConfigurationInput, ...func(*endusermessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListAgreementAcceptances provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAgreementAcceptances(ctx context.Context, params *endusermessaging.ListAgreementAcceptancesInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.ListAgreementAcceptancesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAgreementAcceptances")
+	}
+
+	var r0 *endusermessaging.ListAgreementAcceptancesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.ListAgreementAcceptancesInput, ...func(*endusermessaging.Options)) (*endusermessaging.ListAgreementAcceptancesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.ListAgreementAcceptancesInput, ...func(*endusermessaging.Options)) *endusermessaging.ListAgreementAcceptancesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*endusermessaging.ListAgreementAcceptancesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.ListAgreementAcceptancesInput, ...func(*endusermessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListAgreements provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAgreements(ctx context.Context, params *endusermessaging.ListAgreementsInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.ListAgreementsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAgreements")
+	}
+
+	var r0 *endusermessaging.ListAgreementsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.ListAgreementsInput, ...func(*endusermessaging.Options)) (*endusermessaging.ListAgreementsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.ListAgreementsInput, ...func(*endusermessaging.Options)) *endusermessaging.ListAgreementsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*endusermessaging.ListAgreementsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.ListAgreementsInput, ...func(*endusermessaging.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -802,6 +1024,43 @@ func (_m *IClient) UntagResource(ctx context.Context, params *endusermessaging.U
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.UntagResourceInput, ...func(*endusermessaging.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateAgreementAcceptance provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateAgreementAcceptance(ctx context.Context, params *endusermessaging.UpdateAgreementAcceptanceInput, optFns ...func(*endusermessaging.Options)) (*endusermessaging.UpdateAgreementAcceptanceOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateAgreementAcceptance")
+	}
+
+	var r0 *endusermessaging.UpdateAgreementAcceptanceOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.UpdateAgreementAcceptanceInput, ...func(*endusermessaging.Options)) (*endusermessaging.UpdateAgreementAcceptanceOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *endusermessaging.UpdateAgreementAcceptanceInput, ...func(*endusermessaging.Options)) *endusermessaging.UpdateAgreementAcceptanceOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*endusermessaging.UpdateAgreementAcceptanceOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *endusermessaging.UpdateAgreementAcceptanceInput, ...func(*endusermessaging.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

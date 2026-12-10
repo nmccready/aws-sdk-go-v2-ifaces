@@ -151,6 +151,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteWhatsAppUsername", func(t *testing.T) {
+        input := &socialmessaging.DeleteWhatsAppUsernameInput{}
+        output := &socialmessaging.DeleteWhatsAppUsernameOutput{}
+
+        mockClient.On("DeleteWhatsAppUsername", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteWhatsAppUsername(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeprecateWhatsAppFlow", func(t *testing.T) {
         input := &socialmessaging.DeprecateWhatsAppFlowInput{}
         output := &socialmessaging.DeprecateWhatsAppFlowOutput{}
@@ -359,6 +372,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListWhatsAppUsernameSuggestions", func(t *testing.T) {
+        input := &socialmessaging.ListWhatsAppUsernameSuggestionsInput{}
+        output := &socialmessaging.ListWhatsAppUsernameSuggestionsOutput{}
+
+        mockClient.On("ListWhatsAppUsernameSuggestions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListWhatsAppUsernameSuggestions(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestPostWhatsAppMessageMedia", func(t *testing.T) {
         input := &socialmessaging.PostWhatsAppMessageMediaInput{}
         output := &socialmessaging.PostWhatsAppMessageMediaOutput{}
@@ -522,6 +548,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateWhatsAppMessageTemplate", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateWhatsAppMessageTemplate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateWhatsAppUsername", func(t *testing.T) {
+        input := &socialmessaging.UpdateWhatsAppUsernameInput{}
+        output := &socialmessaging.UpdateWhatsAppUsernameOutput{}
+
+        mockClient.On("UpdateWhatsAppUsername", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateWhatsAppUsername(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

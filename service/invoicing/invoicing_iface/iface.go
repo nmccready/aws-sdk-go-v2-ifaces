@@ -15,6 +15,7 @@ type IClient interface {
  CreateProcurementPortalPreference(ctx context.Context, params *CreateProcurementPortalPreferenceInput, optFns ...func(*Options)) (*CreateProcurementPortalPreferenceOutput, error) 
  DeleteInvoiceUnit(ctx context.Context, params *DeleteInvoiceUnitInput, optFns ...func(*Options)) (*DeleteInvoiceUnitOutput, error) 
  DeleteProcurementPortalPreference(ctx context.Context, params *DeleteProcurementPortalPreferenceInput, optFns ...func(*Options)) (*DeleteProcurementPortalPreferenceOutput, error) 
+ GetEinvoiceDocument(ctx context.Context, params *GetEinvoiceDocumentInput, optFns ...func(*Options)) (*GetEinvoiceDocumentOutput, error) 
  GetInvoicePDF(ctx context.Context, params *GetInvoicePDFInput, optFns ...func(*Options)) (*GetInvoicePDFOutput, error) 
  GetInvoiceUnit(ctx context.Context, params *GetInvoiceUnitInput, optFns ...func(*Options)) (*GetInvoiceUnitOutput, error) 
  GetProcurementPortalPreference(ctx context.Context, params *GetProcurementPortalPreferenceInput, optFns ...func(*Options)) (*GetProcurementPortalPreferenceOutput, error) 

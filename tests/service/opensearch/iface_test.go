@@ -164,6 +164,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCancelIngestionJob", func(t *testing.T) {
+        input := &opensearch.CancelIngestionJobInput{}
+        output := &opensearch.CancelIngestionJobOutput{}
+
+        mockClient.On("CancelIngestionJob", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CancelIngestionJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCancelServiceSoftwareUpdate", func(t *testing.T) {
         input := &opensearch.CancelServiceSoftwareUpdateInput{}
         output := &opensearch.CancelServiceSoftwareUpdateOutput{}
@@ -223,6 +236,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateIndex", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateIndex(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateIngestionJob", func(t *testing.T) {
+        input := &opensearch.CreateIngestionJobInput{}
+        output := &opensearch.CreateIngestionJobOutput{}
+
+        mockClient.On("CreateIngestionJob", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateIngestionJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateIngestionStream", func(t *testing.T) {
+        input := &opensearch.CreateIngestionStreamInput{}
+        output := &opensearch.CreateIngestionStreamOutput{}
+
+        mockClient.On("CreateIngestionStream", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateIngestionStream(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -340,6 +379,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteIndex", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteIndex(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteIngestionStream", func(t *testing.T) {
+        input := &opensearch.DeleteIngestionStreamInput{}
+        output := &opensearch.DeleteIngestionStreamOutput{}
+
+        mockClient.On("DeleteIngestionStream", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteIngestionStream(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -788,6 +840,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetIngestionJob", func(t *testing.T) {
+        input := &opensearch.GetIngestionJobInput{}
+        output := &opensearch.GetIngestionJobOutput{}
+
+        mockClient.On("GetIngestionJob", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetIngestionJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetIngestionStream", func(t *testing.T) {
+        input := &opensearch.GetIngestionStreamInput{}
+        output := &opensearch.GetIngestionStreamOutput{}
+
+        mockClient.On("GetIngestionStream", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetIngestionStream(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetMigration", func(t *testing.T) {
         input := &opensearch.GetMigrationInput{}
         output := &opensearch.GetMigrationOutput{}
@@ -938,6 +1016,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListDomainsForPackage", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListDomainsForPackage(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListIngestionJobs", func(t *testing.T) {
+        input := &opensearch.ListIngestionJobsInput{}
+        output := &opensearch.ListIngestionJobsOutput{}
+
+        mockClient.On("ListIngestionJobs", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListIngestionJobs(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListIngestionStreams", func(t *testing.T) {
+        input := &opensearch.ListIngestionStreamsInput{}
+        output := &opensearch.ListIngestionStreamsOutput{}
+
+        mockClient.On("ListIngestionStreams", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListIngestionStreams(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

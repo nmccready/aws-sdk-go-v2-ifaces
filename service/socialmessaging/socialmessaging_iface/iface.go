@@ -19,6 +19,7 @@ type IClient interface {
  DeleteWhatsAppFlow(ctx context.Context, params *DeleteWhatsAppFlowInput, optFns ...func(*Options)) (*DeleteWhatsAppFlowOutput, error) 
  DeleteWhatsAppMessageMedia(ctx context.Context, params *DeleteWhatsAppMessageMediaInput, optFns ...func(*Options)) (*DeleteWhatsAppMessageMediaOutput, error) 
  DeleteWhatsAppMessageTemplate(ctx context.Context, params *DeleteWhatsAppMessageTemplateInput, optFns ...func(*Options)) (*DeleteWhatsAppMessageTemplateOutput, error) 
+ DeleteWhatsAppUsername(ctx context.Context, params *DeleteWhatsAppUsernameInput, optFns ...func(*Options)) (*DeleteWhatsAppUsernameOutput, error) 
  DeprecateWhatsAppFlow(ctx context.Context, params *DeprecateWhatsAppFlowInput, optFns ...func(*Options)) (*DeprecateWhatsAppFlowOutput, error) 
  DisassociateWhatsAppBusinessAccount(ctx context.Context, params *DisassociateWhatsAppBusinessAccountInput, optFns ...func(*Options)) (*DisassociateWhatsAppBusinessAccountOutput, error) 
  GetLinkedWhatsAppBusinessAccount(ctx context.Context, params *GetLinkedWhatsAppBusinessAccountInput, optFns ...func(*Options)) (*GetLinkedWhatsAppBusinessAccountOutput, error) 
@@ -35,6 +36,7 @@ type IClient interface {
  ListWhatsAppFlows(ctx context.Context, params *ListWhatsAppFlowsInput, optFns ...func(*Options)) (*ListWhatsAppFlowsOutput, error) 
  ListWhatsAppMessageTemplates(ctx context.Context, params *ListWhatsAppMessageTemplatesInput, optFns ...func(*Options)) (*ListWhatsAppMessageTemplatesOutput, error) 
  ListWhatsAppTemplateLibrary(ctx context.Context, params *ListWhatsAppTemplateLibraryInput, optFns ...func(*Options)) (*ListWhatsAppTemplateLibraryOutput, error) 
+ ListWhatsAppUsernameSuggestions(ctx context.Context, params *ListWhatsAppUsernameSuggestionsInput, optFns ...func(*Options)) (*ListWhatsAppUsernameSuggestionsOutput, error) 
  PostWhatsAppMessageMedia(ctx context.Context, params *PostWhatsAppMessageMediaInput, optFns ...func(*Options)) (*PostWhatsAppMessageMediaOutput, error) 
  PublishWhatsAppFlow(ctx context.Context, params *PublishWhatsAppFlowInput, optFns ...func(*Options)) (*PublishWhatsAppFlowOutput, error) 
  PutWhatsAppBusinessAccountEventDestinations(ctx context.Context, params *PutWhatsAppBusinessAccountEventDestinationsInput, optFns ...func(*Options)) (*PutWhatsAppBusinessAccountEventDestinationsOutput, error) 
@@ -48,4 +50,5 @@ type IClient interface {
  UpdateWhatsAppFlow(ctx context.Context, params *UpdateWhatsAppFlowInput, optFns ...func(*Options)) (*UpdateWhatsAppFlowOutput, error) 
  UpdateWhatsAppFlowAssets(ctx context.Context, params *UpdateWhatsAppFlowAssetsInput, optFns ...func(*Options)) (*UpdateWhatsAppFlowAssetsOutput, error) 
  UpdateWhatsAppMessageTemplate(ctx context.Context, params *UpdateWhatsAppMessageTemplateInput, optFns ...func(*Options)) (*UpdateWhatsAppMessageTemplateOutput, error) 
+ UpdateWhatsAppUsername(ctx context.Context, params *UpdateWhatsAppUsernameInput, optFns ...func(*Options)) (*UpdateWhatsAppUsernameOutput, error) 
 }

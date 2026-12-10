@@ -237,6 +237,43 @@ func (_m *IClient) GetEnvironment(ctx context.Context, params *interconnect.GetE
 	return r0, r1
 }
 
+// GetPartnerAvailabilitySearch provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPartnerAvailabilitySearch(ctx context.Context, params *interconnect.GetPartnerAvailabilitySearchInput, optFns ...func(*interconnect.Options)) (*interconnect.GetPartnerAvailabilitySearchOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPartnerAvailabilitySearch")
+	}
+
+	var r0 *interconnect.GetPartnerAvailabilitySearchOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *interconnect.GetPartnerAvailabilitySearchInput, ...func(*interconnect.Options)) (*interconnect.GetPartnerAvailabilitySearchOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *interconnect.GetPartnerAvailabilitySearchInput, ...func(*interconnect.Options)) *interconnect.GetPartnerAvailabilitySearchOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*interconnect.GetPartnerAvailabilitySearchOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *interconnect.GetPartnerAvailabilitySearchInput, ...func(*interconnect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListAttachPoints provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListAttachPoints(ctx context.Context, params *interconnect.ListAttachPointsInput, optFns ...func(*interconnect.Options)) (*interconnect.ListAttachPointsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -348,6 +385,43 @@ func (_m *IClient) ListEnvironments(ctx context.Context, params *interconnect.Li
 	return r0, r1
 }
 
+// ListPartnerAvailabilitySearches provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPartnerAvailabilitySearches(ctx context.Context, params *interconnect.ListPartnerAvailabilitySearchesInput, optFns ...func(*interconnect.Options)) (*interconnect.ListPartnerAvailabilitySearchesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPartnerAvailabilitySearches")
+	}
+
+	var r0 *interconnect.ListPartnerAvailabilitySearchesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *interconnect.ListPartnerAvailabilitySearchesInput, ...func(*interconnect.Options)) (*interconnect.ListPartnerAvailabilitySearchesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *interconnect.ListPartnerAvailabilitySearchesInput, ...func(*interconnect.Options)) *interconnect.ListPartnerAvailabilitySearchesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*interconnect.ListPartnerAvailabilitySearchesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *interconnect.ListPartnerAvailabilitySearchesInput, ...func(*interconnect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListTagsForResource provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListTagsForResource(ctx context.Context, params *interconnect.ListTagsForResourceInput, optFns ...func(*interconnect.Options)) (*interconnect.ListTagsForResourceOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -401,6 +475,43 @@ func (_m *IClient) Options() interconnect.Options {
 	}
 
 	return r0
+}
+
+// StartPartnerAvailabilitySearch provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartPartnerAvailabilitySearch(ctx context.Context, params *interconnect.StartPartnerAvailabilitySearchInput, optFns ...func(*interconnect.Options)) (*interconnect.StartPartnerAvailabilitySearchOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartPartnerAvailabilitySearch")
+	}
+
+	var r0 *interconnect.StartPartnerAvailabilitySearchOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *interconnect.StartPartnerAvailabilitySearchInput, ...func(*interconnect.Options)) (*interconnect.StartPartnerAvailabilitySearchOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *interconnect.StartPartnerAvailabilitySearchInput, ...func(*interconnect.Options)) *interconnect.StartPartnerAvailabilitySearchOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*interconnect.StartPartnerAvailabilitySearchOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *interconnect.StartPartnerAvailabilitySearchInput, ...func(*interconnect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
 }
 
 // TagResource provides a mock function with given fields: ctx, params, optFns
