@@ -21,8 +21,8 @@ jobs:
       - name: load runtime versions
         id: load-versions
         run: |
-          GO_VERSION=$(cat .prototools | grep 'go' | cut -d'=' -f2 | cut -d' ' -f2 | cut -d'"' -f2)
-          NODE_VERSION=$(cat .prototools | grep 'node' | cut -d'=' -f2 | cut -d' ' -f2 | cut -d'"' -f2)
+          GO_VERSION=$(grep -E '^go[[:space:]]*=' mise.toml | grep -o '"[^"]*"' | tr -d '"')
+          NODE_VERSION=$(grep -E '^node[[:space:]]*=' mise.toml | grep -o '"[^"]*"' | tr -d '"')
           NODE_VERSION="${NODE_VERSION}.x"
           echo "GO_VERSION=$GO_VERSION" >> $GITHUB_ENV
           echo "NODE_VERSION=$NODE_VERSION" >> $GITHUB_ENV    

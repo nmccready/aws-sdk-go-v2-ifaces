@@ -21,8 +21,8 @@ jobs:
     needs: [tests]
     uses: brickhouse-tech/.github/.github/workflows/release.yml@main
     with:
-      node-version: '22.x' # matches .prototools (the old release read node from there, not .nvmrc)
-      go-from-prototools: true
+      node-version: '22.x' # release node; test node is pinned in mise.toml
+      go-from-mise: true
       release-latest: true
       pre-release-command: npm run sync
     # `secrets: inherit` does not cross from a personal account to an org workflow.
