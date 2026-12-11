@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.64](https://github.com/nmccready/aws-sdk-go-v2-ifaces/compare/v0.1.63...v0.1.64) (2026-12-11)
+
 ## [0.1.63](https://github.com/nmccready/aws-sdk-go-v2-ifaces/compare/v0.1.62...v0.1.63) (2026-12-10)
 
 ## [0.1.62](https://github.com/nmccready/aws-sdk-go-v2-ifaces/compare/v0.1.61...v0.1.62) (2026-12-07)
