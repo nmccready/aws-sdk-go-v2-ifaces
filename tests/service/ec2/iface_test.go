@@ -9693,6 +9693,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestModifySecurityGroupAttribute", func(t *testing.T) {
+        input := &ec2.ModifySecurityGroupAttributeInput{}
+        output := &ec2.ModifySecurityGroupAttributeOutput{}
+
+        mockClient.On("ModifySecurityGroupAttribute", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ModifySecurityGroupAttribute(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestModifySecurityGroupRules", func(t *testing.T) {
         input := &ec2.ModifySecurityGroupRulesInput{}
         output := &ec2.ModifySecurityGroupRulesOutput{}
@@ -10831,6 +10844,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ResetNetworkInterfaceAttribute", ctx, input).Return(output, nil)
 
         result, err := mockClient.ResetNetworkInterfaceAttribute(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestResetSecurityGroupAttribute", func(t *testing.T) {
+        input := &ec2.ResetSecurityGroupAttributeInput{}
+        output := &ec2.ResetSecurityGroupAttributeOutput{}
+
+        mockClient.On("ResetSecurityGroupAttribute", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ResetSecurityGroupAttribute(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

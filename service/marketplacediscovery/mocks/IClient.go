@@ -15,6 +15,80 @@ type IClient struct {
 	mock.Mock
 }
 
+// BatchGetOffer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetOffer(ctx context.Context, params *marketplacediscovery.BatchGetOfferInput, optFns ...func(*marketplacediscovery.Options)) (*marketplacediscovery.BatchGetOfferOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetOffer")
+	}
+
+	var r0 *marketplacediscovery.BatchGetOfferOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.BatchGetOfferInput, ...func(*marketplacediscovery.Options)) (*marketplacediscovery.BatchGetOfferOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.BatchGetOfferInput, ...func(*marketplacediscovery.Options)) *marketplacediscovery.BatchGetOfferOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacediscovery.BatchGetOfferOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacediscovery.BatchGetOfferInput, ...func(*marketplacediscovery.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetProduct provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetProduct(ctx context.Context, params *marketplacediscovery.BatchGetProductInput, optFns ...func(*marketplacediscovery.Options)) (*marketplacediscovery.BatchGetProductOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetProduct")
+	}
+
+	var r0 *marketplacediscovery.BatchGetProductOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.BatchGetProductInput, ...func(*marketplacediscovery.Options)) (*marketplacediscovery.BatchGetProductOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.BatchGetProductInput, ...func(*marketplacediscovery.Options)) *marketplacediscovery.BatchGetProductOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacediscovery.BatchGetProductOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacediscovery.BatchGetProductInput, ...func(*marketplacediscovery.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetListing provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetListing(ctx context.Context, params *marketplacediscovery.GetListingInput, optFns ...func(*marketplacediscovery.Options)) (*marketplacediscovery.GetListingOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -155,6 +229,80 @@ func (_m *IClient) GetOfferTerms(ctx context.Context, params *marketplacediscove
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *marketplacediscovery.GetOfferTermsInput, ...func(*marketplacediscovery.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetPrincipalOffer provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPrincipalOffer(ctx context.Context, params *marketplacediscovery.GetPrincipalOfferInput, optFns ...func(*marketplacediscovery.Options)) (*marketplacediscovery.GetPrincipalOfferOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPrincipalOffer")
+	}
+
+	var r0 *marketplacediscovery.GetPrincipalOfferOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.GetPrincipalOfferInput, ...func(*marketplacediscovery.Options)) (*marketplacediscovery.GetPrincipalOfferOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.GetPrincipalOfferInput, ...func(*marketplacediscovery.Options)) *marketplacediscovery.GetPrincipalOfferOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacediscovery.GetPrincipalOfferOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacediscovery.GetPrincipalOfferInput, ...func(*marketplacediscovery.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetPrincipalOfferTerms provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetPrincipalOfferTerms(ctx context.Context, params *marketplacediscovery.GetPrincipalOfferTermsInput, optFns ...func(*marketplacediscovery.Options)) (*marketplacediscovery.GetPrincipalOfferTermsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetPrincipalOfferTerms")
+	}
+
+	var r0 *marketplacediscovery.GetPrincipalOfferTermsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.GetPrincipalOfferTermsInput, ...func(*marketplacediscovery.Options)) (*marketplacediscovery.GetPrincipalOfferTermsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *marketplacediscovery.GetPrincipalOfferTermsInput, ...func(*marketplacediscovery.Options)) *marketplacediscovery.GetPrincipalOfferTermsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*marketplacediscovery.GetPrincipalOfferTermsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *marketplacediscovery.GetPrincipalOfferTermsInput, ...func(*marketplacediscovery.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

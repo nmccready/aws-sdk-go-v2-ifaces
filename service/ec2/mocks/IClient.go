@@ -27506,6 +27506,43 @@ func (_m *IClient) ModifyRouteServer(ctx context.Context, params *ec2.ModifyRout
 	return r0, r1
 }
 
+// ModifySecurityGroupAttribute provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ModifySecurityGroupAttribute(ctx context.Context, params *ec2.ModifySecurityGroupAttributeInput, optFns ...func(*ec2.Options)) (*ec2.ModifySecurityGroupAttributeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ModifySecurityGroupAttribute")
+	}
+
+	var r0 *ec2.ModifySecurityGroupAttributeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.ModifySecurityGroupAttributeInput, ...func(*ec2.Options)) (*ec2.ModifySecurityGroupAttributeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.ModifySecurityGroupAttributeInput, ...func(*ec2.Options)) *ec2.ModifySecurityGroupAttributeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.ModifySecurityGroupAttributeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.ModifySecurityGroupAttributeInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ModifySecurityGroupRules provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ModifySecurityGroupRules(ctx context.Context, params *ec2.ModifySecurityGroupRulesInput, optFns ...func(*ec2.Options)) (*ec2.ModifySecurityGroupRulesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -30772,6 +30809,43 @@ func (_m *IClient) ResetNetworkInterfaceAttribute(ctx context.Context, params *e
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *ec2.ResetNetworkInterfaceAttributeInput, ...func(*ec2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ResetSecurityGroupAttribute provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ResetSecurityGroupAttribute(ctx context.Context, params *ec2.ResetSecurityGroupAttributeInput, optFns ...func(*ec2.Options)) (*ec2.ResetSecurityGroupAttributeOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ResetSecurityGroupAttribute")
+	}
+
+	var r0 *ec2.ResetSecurityGroupAttributeOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.ResetSecurityGroupAttributeInput, ...func(*ec2.Options)) (*ec2.ResetSecurityGroupAttributeOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *ec2.ResetSecurityGroupAttributeInput, ...func(*ec2.Options)) *ec2.ResetSecurityGroupAttributeOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*ec2.ResetSecurityGroupAttributeOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *ec2.ResetSecurityGroupAttributeInput, ...func(*ec2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

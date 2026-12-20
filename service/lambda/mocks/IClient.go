@@ -89,6 +89,43 @@ func (_m *IClient) AddPermission(ctx context.Context, params *lambda.AddPermissi
 	return r0, r1
 }
 
+// CancelDurableExecutionJob provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CancelDurableExecutionJob(ctx context.Context, params *lambda.CancelDurableExecutionJobInput, optFns ...func(*lambda.Options)) (*lambda.CancelDurableExecutionJobOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CancelDurableExecutionJob")
+	}
+
+	var r0 *lambda.CancelDurableExecutionJobOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.CancelDurableExecutionJobInput, ...func(*lambda.Options)) (*lambda.CancelDurableExecutionJobOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.CancelDurableExecutionJobInput, ...func(*lambda.Options)) *lambda.CancelDurableExecutionJobOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.CancelDurableExecutionJobOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.CancelDurableExecutionJobInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CheckpointDurableExecution provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CheckpointDurableExecution(ctx context.Context, params *lambda.CheckpointDurableExecutionInput, optFns ...func(*lambda.Options)) (*lambda.CheckpointDurableExecutionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1125,6 +1162,43 @@ func (_m *IClient) GetDurableExecutionHistory(ctx context.Context, params *lambd
 	return r0, r1
 }
 
+// GetDurableExecutionJob provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetDurableExecutionJob(ctx context.Context, params *lambda.GetDurableExecutionJobInput, optFns ...func(*lambda.Options)) (*lambda.GetDurableExecutionJobOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetDurableExecutionJob")
+	}
+
+	var r0 *lambda.GetDurableExecutionJobOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.GetDurableExecutionJobInput, ...func(*lambda.Options)) (*lambda.GetDurableExecutionJobOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.GetDurableExecutionJobInput, ...func(*lambda.Options)) *lambda.GetDurableExecutionJobOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.GetDurableExecutionJobOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.GetDurableExecutionJobInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetDurableExecutionState provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetDurableExecutionState(ctx context.Context, params *lambda.GetDurableExecutionStateInput, optFns ...func(*lambda.Options)) (*lambda.GetDurableExecutionStateOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2005,6 +2079,43 @@ func (_m *IClient) ListCodeSigningConfigs(ctx context.Context, params *lambda.Li
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *lambda.ListCodeSigningConfigsInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListDurableExecutionJobs provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListDurableExecutionJobs(ctx context.Context, params *lambda.ListDurableExecutionJobsInput, optFns ...func(*lambda.Options)) (*lambda.ListDurableExecutionJobsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListDurableExecutionJobs")
+	}
+
+	var r0 *lambda.ListDurableExecutionJobsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.ListDurableExecutionJobsInput, ...func(*lambda.Options)) (*lambda.ListDurableExecutionJobsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.ListDurableExecutionJobsInput, ...func(*lambda.Options)) *lambda.ListDurableExecutionJobsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.ListDurableExecutionJobsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.ListDurableExecutionJobsInput, ...func(*lambda.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -3133,6 +3244,43 @@ func (_m *IClient) StopDurableExecution(ctx context.Context, params *lambda.Stop
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *lambda.StopDurableExecutionInput, ...func(*lambda.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StopDurableExecutionsByFunction provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StopDurableExecutionsByFunction(ctx context.Context, params *lambda.StopDurableExecutionsByFunctionInput, optFns ...func(*lambda.Options)) (*lambda.StopDurableExecutionsByFunctionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StopDurableExecutionsByFunction")
+	}
+
+	var r0 *lambda.StopDurableExecutionsByFunctionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.StopDurableExecutionsByFunctionInput, ...func(*lambda.Options)) (*lambda.StopDurableExecutionsByFunctionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *lambda.StopDurableExecutionsByFunctionInput, ...func(*lambda.Options)) *lambda.StopDurableExecutionsByFunctionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*lambda.StopDurableExecutionsByFunctionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *lambda.StopDurableExecutionsByFunctionInput, ...func(*lambda.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

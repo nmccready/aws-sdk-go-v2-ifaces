@@ -10,10 +10,14 @@ import (
 // IClient defines the interface for marketplacediscovery
 type IClient interface {
  Options() Options 
+ BatchGetOffer(ctx context.Context, params *BatchGetOfferInput, optFns ...func(*Options)) (*BatchGetOfferOutput, error) 
+ BatchGetProduct(ctx context.Context, params *BatchGetProductInput, optFns ...func(*Options)) (*BatchGetProductOutput, error) 
  GetListing(ctx context.Context, params *GetListingInput, optFns ...func(*Options)) (*GetListingOutput, error) 
  GetOffer(ctx context.Context, params *GetOfferInput, optFns ...func(*Options)) (*GetOfferOutput, error) 
  GetOfferSet(ctx context.Context, params *GetOfferSetInput, optFns ...func(*Options)) (*GetOfferSetOutput, error) 
  GetOfferTerms(ctx context.Context, params *GetOfferTermsInput, optFns ...func(*Options)) (*GetOfferTermsOutput, error) 
+ GetPrincipalOffer(ctx context.Context, params *GetPrincipalOfferInput, optFns ...func(*Options)) (*GetPrincipalOfferOutput, error) 
+ GetPrincipalOfferTerms(ctx context.Context, params *GetPrincipalOfferTermsInput, optFns ...func(*Options)) (*GetPrincipalOfferTermsOutput, error) 
  GetProduct(ctx context.Context, params *GetProductInput, optFns ...func(*Options)) (*GetProductOutput, error) 
  ListFulfillmentOptions(ctx context.Context, params *ListFulfillmentOptionsInput, optFns ...func(*Options)) (*ListFulfillmentOptionsOutput, error) 
  ListListingAttributes(ctx context.Context, params *ListListingAttributesInput, optFns ...func(*Options)) (*ListListingAttributesOutput, error) 

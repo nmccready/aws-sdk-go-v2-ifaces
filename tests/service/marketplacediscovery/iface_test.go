@@ -34,6 +34,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestBatchGetOffer", func(t *testing.T) {
+        input := &marketplacediscovery.BatchGetOfferInput{}
+        output := &marketplacediscovery.BatchGetOfferOutput{}
+
+        mockClient.On("BatchGetOffer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetOffer(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetProduct", func(t *testing.T) {
+        input := &marketplacediscovery.BatchGetProductInput{}
+        output := &marketplacediscovery.BatchGetProductOutput{}
+
+        mockClient.On("BatchGetProduct", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetProduct(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetListing", func(t *testing.T) {
         input := &marketplacediscovery.GetListingInput{}
         output := &marketplacediscovery.GetListingOutput{}
@@ -80,6 +106,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetOfferTerms", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetOfferTerms(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetPrincipalOffer", func(t *testing.T) {
+        input := &marketplacediscovery.GetPrincipalOfferInput{}
+        output := &marketplacediscovery.GetPrincipalOfferOutput{}
+
+        mockClient.On("GetPrincipalOffer", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPrincipalOffer(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetPrincipalOfferTerms", func(t *testing.T) {
+        input := &marketplacediscovery.GetPrincipalOfferTermsInput{}
+        output := &marketplacediscovery.GetPrincipalOfferTermsOutput{}
+
+        mockClient.On("GetPrincipalOfferTerms", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetPrincipalOfferTerms(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

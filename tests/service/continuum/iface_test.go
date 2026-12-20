@@ -47,6 +47,110 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestBatchDeletePentests", func(t *testing.T) {
+        input := &continuum.BatchDeletePentestsInput{}
+        output := &continuum.BatchDeletePentestsOutput{}
+
+        mockClient.On("BatchDeletePentests", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchDeletePentests(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetPentestFindings", func(t *testing.T) {
+        input := &continuum.BatchGetPentestFindingsInput{}
+        output := &continuum.BatchGetPentestFindingsOutput{}
+
+        mockClient.On("BatchGetPentestFindings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetPentestFindings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetPentestJobTasks", func(t *testing.T) {
+        input := &continuum.BatchGetPentestJobTasksInput{}
+        output := &continuum.BatchGetPentestJobTasksOutput{}
+
+        mockClient.On("BatchGetPentestJobTasks", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetPentestJobTasks(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetPentestJobs", func(t *testing.T) {
+        input := &continuum.BatchGetPentestJobsInput{}
+        output := &continuum.BatchGetPentestJobsOutput{}
+
+        mockClient.On("BatchGetPentestJobs", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetPentestJobs(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetPentestThreatModelRuns", func(t *testing.T) {
+        input := &continuum.BatchGetPentestThreatModelRunsInput{}
+        output := &continuum.BatchGetPentestThreatModelRunsOutput{}
+
+        mockClient.On("BatchGetPentestThreatModelRuns", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetPentestThreatModelRuns(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetPentestThreats", func(t *testing.T) {
+        input := &continuum.BatchGetPentestThreatsInput{}
+        output := &continuum.BatchGetPentestThreatsOutput{}
+
+        mockClient.On("BatchGetPentestThreats", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetPentestThreats(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetPentests", func(t *testing.T) {
+        input := &continuum.BatchGetPentestsInput{}
+        output := &continuum.BatchGetPentestsOutput{}
+
+        mockClient.On("BatchGetPentests", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetPentests(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestBatchGetTargetDomains", func(t *testing.T) {
+        input := &continuum.BatchGetTargetDomainsInput{}
+        output := &continuum.BatchGetTargetDomainsOutput{}
+
+        mockClient.On("BatchGetTargetDomains", ctx, input).Return(output, nil)
+
+        result, err := mockClient.BatchGetTargetDomains(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateCodeFinding", func(t *testing.T) {
         input := &continuum.CreateCodeFindingInput{}
         output := &continuum.CreateCodeFindingOutput{}
@@ -125,6 +229,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreatePentest", func(t *testing.T) {
+        input := &continuum.CreatePentestInput{}
+        output := &continuum.CreatePentestOutput{}
+
+        mockClient.On("CreatePentest", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreatePentest(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateSupplyChainPolicy", func(t *testing.T) {
         input := &continuum.CreateSupplyChainPolicyInput{}
         output := &continuum.CreateSupplyChainPolicyOutput{}
@@ -145,6 +262,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("CreateSupplyChainPolicyException", ctx, input).Return(output, nil)
 
         result, err := mockClient.CreateSupplyChainPolicyException(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateTargetDomain", func(t *testing.T) {
+        input := &continuum.CreateTargetDomainInput{}
+        output := &continuum.CreateTargetDomainOutput{}
+
+        mockClient.On("CreateTargetDomain", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateTargetDomain(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -210,6 +340,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteSupplyChainPolicyException", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteSupplyChainPolicyException(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteTargetDomain", func(t *testing.T) {
+        input := &continuum.DeleteTargetDomainInput{}
+        output := &continuum.DeleteTargetDomainOutput{}
+
+        mockClient.On("DeleteTargetDomain", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteTargetDomain(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -554,6 +697,123 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListPentestActorMessages", func(t *testing.T) {
+        input := &continuum.ListPentestActorMessagesInput{}
+        output := &continuum.ListPentestActorMessagesOutput{}
+
+        mockClient.On("ListPentestActorMessages", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestActorMessages(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentestDiscoveredEndpoints", func(t *testing.T) {
+        input := &continuum.ListPentestDiscoveredEndpointsInput{}
+        output := &continuum.ListPentestDiscoveredEndpointsOutput{}
+
+        mockClient.On("ListPentestDiscoveredEndpoints", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestDiscoveredEndpoints(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentestFindings", func(t *testing.T) {
+        input := &continuum.ListPentestFindingsInput{}
+        output := &continuum.ListPentestFindingsOutput{}
+
+        mockClient.On("ListPentestFindings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestFindings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentestIntegratedResources", func(t *testing.T) {
+        input := &continuum.ListPentestIntegratedResourcesInput{}
+        output := &continuum.ListPentestIntegratedResourcesOutput{}
+
+        mockClient.On("ListPentestIntegratedResources", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestIntegratedResources(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentestJobTasks", func(t *testing.T) {
+        input := &continuum.ListPentestJobTasksInput{}
+        output := &continuum.ListPentestJobTasksOutput{}
+
+        mockClient.On("ListPentestJobTasks", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestJobTasks(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentestJobs", func(t *testing.T) {
+        input := &continuum.ListPentestJobsInput{}
+        output := &continuum.ListPentestJobsOutput{}
+
+        mockClient.On("ListPentestJobs", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestJobs(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentestThreatModelRuns", func(t *testing.T) {
+        input := &continuum.ListPentestThreatModelRunsInput{}
+        output := &continuum.ListPentestThreatModelRunsOutput{}
+
+        mockClient.On("ListPentestThreatModelRuns", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestThreatModelRuns(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentestThreats", func(t *testing.T) {
+        input := &continuum.ListPentestThreatsInput{}
+        output := &continuum.ListPentestThreatsOutput{}
+
+        mockClient.On("ListPentestThreats", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentestThreats(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListPentests", func(t *testing.T) {
+        input := &continuum.ListPentestsInput{}
+        output := &continuum.ListPentestsOutput{}
+
+        mockClient.On("ListPentests", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListPentests(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListSupplyChainPolicies", func(t *testing.T) {
         input := &continuum.ListSupplyChainPoliciesInput{}
         output := &continuum.ListSupplyChainPoliciesOutput{}
@@ -593,6 +853,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListTargetDomains", func(t *testing.T) {
+        input := &continuum.ListTargetDomainsInput{}
+        output := &continuum.ListTargetDomainsOutput{}
+
+        mockClient.On("ListTargetDomains", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListTargetDomains(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestPutResourcePolicy", func(t *testing.T) {
         input := &continuum.PutResourcePolicyInput{}
         output := &continuum.PutResourcePolicyOutput{}
@@ -613,6 +886,71 @@ func TestIClient(t *testing.T) {
         mockClient.On("StartIntegrationAuthorization", ctx, input).Return(output, nil)
 
         result, err := mockClient.StartIntegrationAuthorization(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartPentestCodeRemediation", func(t *testing.T) {
+        input := &continuum.StartPentestCodeRemediationInput{}
+        output := &continuum.StartPentestCodeRemediationOutput{}
+
+        mockClient.On("StartPentestCodeRemediation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartPentestCodeRemediation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartPentestJob", func(t *testing.T) {
+        input := &continuum.StartPentestJobInput{}
+        output := &continuum.StartPentestJobOutput{}
+
+        mockClient.On("StartPentestJob", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartPentestJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartPentestThreatModelRun", func(t *testing.T) {
+        input := &continuum.StartPentestThreatModelRunInput{}
+        output := &continuum.StartPentestThreatModelRunOutput{}
+
+        mockClient.On("StartPentestThreatModelRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartPentestThreatModelRun(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStopPentestJob", func(t *testing.T) {
+        input := &continuum.StopPentestJobInput{}
+        output := &continuum.StopPentestJobOutput{}
+
+        mockClient.On("StopPentestJob", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StopPentestJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStopPentestThreatModelRun", func(t *testing.T) {
+        input := &continuum.StopPentestThreatModelRunInput{}
+        output := &continuum.StopPentestThreatModelRunOutput{}
+
+        mockClient.On("StopPentestThreatModelRun", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StopPentestThreatModelRun(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -684,6 +1022,45 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdatePentest", func(t *testing.T) {
+        input := &continuum.UpdatePentestInput{}
+        output := &continuum.UpdatePentestOutput{}
+
+        mockClient.On("UpdatePentest", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdatePentest(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdatePentestFinding", func(t *testing.T) {
+        input := &continuum.UpdatePentestFindingInput{}
+        output := &continuum.UpdatePentestFindingOutput{}
+
+        mockClient.On("UpdatePentestFinding", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdatePentestFinding(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdatePentestIntegratedResources", func(t *testing.T) {
+        input := &continuum.UpdatePentestIntegratedResourcesInput{}
+        output := &continuum.UpdatePentestIntegratedResourcesOutput{}
+
+        mockClient.On("UpdatePentestIntegratedResources", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdatePentestIntegratedResources(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateSupplyChainPolicy", func(t *testing.T) {
         input := &continuum.UpdateSupplyChainPolicyInput{}
         output := &continuum.UpdateSupplyChainPolicyOutput{}
@@ -704,6 +1081,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateSupplyChainPolicyException", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateSupplyChainPolicyException(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateTargetDomain", func(t *testing.T) {
+        input := &continuum.UpdateTargetDomainInput{}
+        output := &continuum.UpdateTargetDomainOutput{}
+
+        mockClient.On("UpdateTargetDomain", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateTargetDomain(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestVerifyTargetDomain", func(t *testing.T) {
+        input := &continuum.VerifyTargetDomainInput{}
+        output := &continuum.VerifyTargetDomainOutput{}
+
+        mockClient.On("VerifyTargetDomain", ctx, input).Return(output, nil)
+
+        result, err := mockClient.VerifyTargetDomain(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
