@@ -939,6 +939,80 @@ func (_m *IClient) CreateMembers(ctx context.Context, params *securityhub.Create
 	return r0, r1
 }
 
+// CreateProviderDeployment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateProviderDeployment(ctx context.Context, params *securityhub.CreateProviderDeploymentInput, optFns ...func(*securityhub.Options)) (*securityhub.CreateProviderDeploymentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateProviderDeployment")
+	}
+
+	var r0 *securityhub.CreateProviderDeploymentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.CreateProviderDeploymentInput, ...func(*securityhub.Options)) (*securityhub.CreateProviderDeploymentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.CreateProviderDeploymentInput, ...func(*securityhub.Options)) *securityhub.CreateProviderDeploymentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.CreateProviderDeploymentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.CreateProviderDeploymentInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateProviderTenant provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateProviderTenant(ctx context.Context, params *securityhub.CreateProviderTenantInput, optFns ...func(*securityhub.Options)) (*securityhub.CreateProviderTenantOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateProviderTenant")
+	}
+
+	var r0 *securityhub.CreateProviderTenantOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.CreateProviderTenantInput, ...func(*securityhub.Options)) (*securityhub.CreateProviderTenantOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.CreateProviderTenantInput, ...func(*securityhub.Options)) *securityhub.CreateProviderTenantOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.CreateProviderTenantOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.CreateProviderTenantInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateTicketV2 provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateTicketV2(ctx context.Context, params *securityhub.CreateTicketV2Input, optFns ...func(*securityhub.Options)) (*securityhub.CreateTicketV2Output, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1375,6 +1449,80 @@ func (_m *IClient) DeleteMembers(ctx context.Context, params *securityhub.Delete
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.DeleteMembersInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteProviderDeployment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteProviderDeployment(ctx context.Context, params *securityhub.DeleteProviderDeploymentInput, optFns ...func(*securityhub.Options)) (*securityhub.DeleteProviderDeploymentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteProviderDeployment")
+	}
+
+	var r0 *securityhub.DeleteProviderDeploymentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.DeleteProviderDeploymentInput, ...func(*securityhub.Options)) (*securityhub.DeleteProviderDeploymentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.DeleteProviderDeploymentInput, ...func(*securityhub.Options)) *securityhub.DeleteProviderDeploymentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.DeleteProviderDeploymentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.DeleteProviderDeploymentInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteProviderTenant provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteProviderTenant(ctx context.Context, params *securityhub.DeleteProviderTenantInput, optFns ...func(*securityhub.Options)) (*securityhub.DeleteProviderTenantOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteProviderTenant")
+	}
+
+	var r0 *securityhub.DeleteProviderTenantOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.DeleteProviderTenantInput, ...func(*securityhub.Options)) (*securityhub.DeleteProviderTenantOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.DeleteProviderTenantInput, ...func(*securityhub.Options)) *securityhub.DeleteProviderTenantOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.DeleteProviderTenantOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.DeleteProviderTenantInput, ...func(*securityhub.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2937,6 +3085,80 @@ func (_m *IClient) GetMembers(ctx context.Context, params *securityhub.GetMember
 	return r0, r1
 }
 
+// GetProviderDeployment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetProviderDeployment(ctx context.Context, params *securityhub.GetProviderDeploymentInput, optFns ...func(*securityhub.Options)) (*securityhub.GetProviderDeploymentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetProviderDeployment")
+	}
+
+	var r0 *securityhub.GetProviderDeploymentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.GetProviderDeploymentInput, ...func(*securityhub.Options)) (*securityhub.GetProviderDeploymentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.GetProviderDeploymentInput, ...func(*securityhub.Options)) *securityhub.GetProviderDeploymentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.GetProviderDeploymentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.GetProviderDeploymentInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetProviderTenant provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetProviderTenant(ctx context.Context, params *securityhub.GetProviderTenantInput, optFns ...func(*securityhub.Options)) (*securityhub.GetProviderTenantOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetProviderTenant")
+	}
+
+	var r0 *securityhub.GetProviderTenantOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.GetProviderTenantInput, ...func(*securityhub.Options)) (*securityhub.GetProviderTenantOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.GetProviderTenantInput, ...func(*securityhub.Options)) *securityhub.GetProviderTenantOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.GetProviderTenantOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.GetProviderTenantInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetRecommendedPolicyV2 provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetRecommendedPolicyV2(ctx context.Context, params *securityhub.GetRecommendedPolicyV2Input, optFns ...func(*securityhub.Options)) (*securityhub.GetRecommendedPolicyV2Output, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3862,6 +4084,80 @@ func (_m *IClient) ListOrganizationAdminAccounts(ctx context.Context, params *se
 	return r0, r1
 }
 
+// ListProviderDeployments provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListProviderDeployments(ctx context.Context, params *securityhub.ListProviderDeploymentsInput, optFns ...func(*securityhub.Options)) (*securityhub.ListProviderDeploymentsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListProviderDeployments")
+	}
+
+	var r0 *securityhub.ListProviderDeploymentsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.ListProviderDeploymentsInput, ...func(*securityhub.Options)) (*securityhub.ListProviderDeploymentsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.ListProviderDeploymentsInput, ...func(*securityhub.Options)) *securityhub.ListProviderDeploymentsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.ListProviderDeploymentsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.ListProviderDeploymentsInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListProviderTenants provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListProviderTenants(ctx context.Context, params *securityhub.ListProviderTenantsInput, optFns ...func(*securityhub.Options)) (*securityhub.ListProviderTenantsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListProviderTenants")
+	}
+
+	var r0 *securityhub.ListProviderTenantsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.ListProviderTenantsInput, ...func(*securityhub.Options)) (*securityhub.ListProviderTenantsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.ListProviderTenantsInput, ...func(*securityhub.Options)) *securityhub.ListProviderTenantsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.ListProviderTenantsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.ListProviderTenantsInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListSecurityControlDefinitions provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListSecurityControlDefinitions(ctx context.Context, params *securityhub.ListSecurityControlDefinitionsInput, optFns ...func(*securityhub.Options)) (*securityhub.ListSecurityControlDefinitionsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3989,6 +4285,43 @@ func (_m *IClient) Options() securityhub.Options {
 	}
 
 	return r0
+}
+
+// PutProviderParameters provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutProviderParameters(ctx context.Context, params *securityhub.PutProviderParametersInput, optFns ...func(*securityhub.Options)) (*securityhub.PutProviderParametersOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutProviderParameters")
+	}
+
+	var r0 *securityhub.PutProviderParametersOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.PutProviderParametersInput, ...func(*securityhub.Options)) (*securityhub.PutProviderParametersOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.PutProviderParametersInput, ...func(*securityhub.Options)) *securityhub.PutProviderParametersOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.PutProviderParametersOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.PutProviderParametersInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
 }
 
 // RegisterConnectorV2 provides a mock function with given fields: ctx, params, optFns
@@ -4131,6 +4464,43 @@ func (_m *IClient) StartExportJobV2(ctx context.Context, params *securityhub.Sta
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.StartExportJobV2Input, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartProviderDeployment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartProviderDeployment(ctx context.Context, params *securityhub.StartProviderDeploymentInput, optFns ...func(*securityhub.Options)) (*securityhub.StartProviderDeploymentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartProviderDeployment")
+	}
+
+	var r0 *securityhub.StartProviderDeploymentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.StartProviderDeploymentInput, ...func(*securityhub.Options)) (*securityhub.StartProviderDeploymentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.StartProviderDeploymentInput, ...func(*securityhub.Options)) *securityhub.StartProviderDeploymentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.StartProviderDeploymentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.StartProviderDeploymentInput, ...func(*securityhub.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -4575,6 +4945,80 @@ func (_m *IClient) UpdateOrganizationConfiguration(ctx context.Context, params *
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.UpdateOrganizationConfigurationInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateProviderDeployment provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateProviderDeployment(ctx context.Context, params *securityhub.UpdateProviderDeploymentInput, optFns ...func(*securityhub.Options)) (*securityhub.UpdateProviderDeploymentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateProviderDeployment")
+	}
+
+	var r0 *securityhub.UpdateProviderDeploymentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.UpdateProviderDeploymentInput, ...func(*securityhub.Options)) (*securityhub.UpdateProviderDeploymentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.UpdateProviderDeploymentInput, ...func(*securityhub.Options)) *securityhub.UpdateProviderDeploymentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.UpdateProviderDeploymentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.UpdateProviderDeploymentInput, ...func(*securityhub.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateProviderTenant provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateProviderTenant(ctx context.Context, params *securityhub.UpdateProviderTenantInput, optFns ...func(*securityhub.Options)) (*securityhub.UpdateProviderTenantOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateProviderTenant")
+	}
+
+	var r0 *securityhub.UpdateProviderTenantOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.UpdateProviderTenantInput, ...func(*securityhub.Options)) (*securityhub.UpdateProviderTenantOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *securityhub.UpdateProviderTenantInput, ...func(*securityhub.Options)) *securityhub.UpdateProviderTenantOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*securityhub.UpdateProviderTenantOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *securityhub.UpdateProviderTenantInput, ...func(*securityhub.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

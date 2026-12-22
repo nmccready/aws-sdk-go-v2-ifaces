@@ -122,11 +122,11 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/connectcampaignsv2 v1.28.2
 	github.com/aws/aws-sdk-go-v2/service/connectcases v1.57.0
 	github.com/aws/aws-sdk-go-v2/service/connectcontactlens v1.48.2
-	github.com/aws/aws-sdk-go-v2/service/connecthealth v1.18.2
+	github.com/aws/aws-sdk-go-v2/service/connecthealth v1.19.0
 	github.com/aws/aws-sdk-go-v2/service/connectparticipant v1.48.2
 	github.com/aws/aws-sdk-go-v2/service/connectscheduling v1.2.2
 	github.com/aws/aws-sdk-go-v2/service/context v1.2.2
-	github.com/aws/aws-sdk-go-v2/service/continuum v1.4.0
+	github.com/aws/aws-sdk-go-v2/service/continuum v1.5.0
 	github.com/aws/aws-sdk-go-v2/service/controlcatalog v1.27.2
 	github.com/aws/aws-sdk-go-v2/service/controltower v1.41.2
 	github.com/aws/aws-sdk-go-v2/service/costandusagereportservice v1.45.2
@@ -179,7 +179,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/endusermessaging v1.3.2
 	github.com/aws/aws-sdk-go-v2/service/entityresolution v1.40.2
 	github.com/aws/aws-sdk-go-v2/service/eventbridge v1.57.2
-	github.com/aws/aws-sdk-go-v2/service/eventbridgev2 v1.3.2
+	github.com/aws/aws-sdk-go-v2/service/eventbridgev2 v1.3.3
 	github.com/aws/aws-sdk-go-v2/service/evs v1.28.2
 	github.com/aws/aws-sdk-go-v2/service/firehose v1.54.2
 	github.com/aws/aws-sdk-go-v2/service/fis v1.48.2
@@ -309,7 +309,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/oam v1.34.2
 	github.com/aws/aws-sdk-go-v2/service/observabilityadmin v1.38.1
 	github.com/aws/aws-sdk-go-v2/service/odb v1.31.2
-	github.com/aws/aws-sdk-go-v2/service/omics v1.63.2
+	github.com/aws/aws-sdk-go-v2/service/omics v1.64.0
 	github.com/aws/aws-sdk-go-v2/service/opensearch v1.92.2
 	github.com/aws/aws-sdk-go-v2/service/opensearchmemory v1.2.2
 	github.com/aws/aws-sdk-go-v2/service/opensearchserverless v1.43.2
@@ -368,7 +368,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/route53recoverycluster v1.40.2
 	github.com/aws/aws-sdk-go-v2/service/route53recoverycontrolconfig v1.43.2
 	github.com/aws/aws-sdk-go-v2/service/route53recoveryreadiness v1.37.2
-	github.com/aws/aws-sdk-go-v2/service/route53resolver v1.57.2
+	github.com/aws/aws-sdk-go-v2/service/route53resolver v1.57.3
 	github.com/aws/aws-sdk-go-v2/service/rtbfabric v1.20.2
 	github.com/aws/aws-sdk-go-v2/service/rum v1.42.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2
@@ -394,8 +394,8 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/schemas v1.45.2
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.53.2
 	github.com/aws/aws-sdk-go-v2/service/securityagent v1.33.2
-	github.com/aws/aws-sdk-go-v2/service/securityhub v1.91.1
-	github.com/aws/aws-sdk-go-v2/service/securityir v1.22.2
+	github.com/aws/aws-sdk-go-v2/service/securityhub v1.92.0
+	github.com/aws/aws-sdk-go-v2/service/securityir v1.23.0
 	github.com/aws/aws-sdk-go-v2/service/securitylake v1.36.2
 	github.com/aws/aws-sdk-go-v2/service/serverlessapplicationrepository v1.41.2
 	github.com/aws/aws-sdk-go-v2/service/servicecatalog v1.52.2
@@ -457,7 +457,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/workdocs v1.41.2
 	github.com/aws/aws-sdk-go-v2/service/workmail v1.47.2
 	github.com/aws/aws-sdk-go-v2/service/workmailmessageflow v1.39.2
-	github.com/aws/aws-sdk-go-v2/service/workspaces v1.90.2
+	github.com/aws/aws-sdk-go-v2/service/workspaces v1.91.0
 	github.com/aws/aws-sdk-go-v2/service/workspacesinstances v1.20.2
 	github.com/aws/aws-sdk-go-v2/service/workspacesthinclient v1.31.2
 	github.com/aws/aws-sdk-go-v2/service/workspacesweb v1.50.2

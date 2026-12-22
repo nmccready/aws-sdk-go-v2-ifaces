@@ -359,6 +359,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateProviderDeployment", func(t *testing.T) {
+        input := &securityhub.CreateProviderDeploymentInput{}
+        output := &securityhub.CreateProviderDeploymentOutput{}
+
+        mockClient.On("CreateProviderDeployment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateProviderDeployment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateProviderTenant", func(t *testing.T) {
+        input := &securityhub.CreateProviderTenantInput{}
+        output := &securityhub.CreateProviderTenantOutput{}
+
+        mockClient.On("CreateProviderTenant", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateProviderTenant(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateTicketV2", func(t *testing.T) {
         input := &securityhub.CreateTicketV2Input{}
         output := &securityhub.CreateTicketV2Output{}
@@ -509,6 +535,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteMembers", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteMembers(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteProviderDeployment", func(t *testing.T) {
+        input := &securityhub.DeleteProviderDeploymentInput{}
+        output := &securityhub.DeleteProviderDeploymentOutput{}
+
+        mockClient.On("DeleteProviderDeployment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteProviderDeployment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteProviderTenant", func(t *testing.T) {
+        input := &securityhub.DeleteProviderTenantInput{}
+        output := &securityhub.DeleteProviderTenantOutput{}
+
+        mockClient.On("DeleteProviderTenant", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteProviderTenant(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1061,6 +1113,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetProviderDeployment", func(t *testing.T) {
+        input := &securityhub.GetProviderDeploymentInput{}
+        output := &securityhub.GetProviderDeploymentOutput{}
+
+        mockClient.On("GetProviderDeployment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetProviderDeployment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetProviderTenant", func(t *testing.T) {
+        input := &securityhub.GetProviderTenantInput{}
+        output := &securityhub.GetProviderTenantOutput{}
+
+        mockClient.On("GetProviderTenant", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetProviderTenant(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetRecommendedPolicyV2", func(t *testing.T) {
         input := &securityhub.GetRecommendedPolicyV2Input{}
         output := &securityhub.GetRecommendedPolicyV2Output{}
@@ -1386,6 +1464,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListProviderDeployments", func(t *testing.T) {
+        input := &securityhub.ListProviderDeploymentsInput{}
+        output := &securityhub.ListProviderDeploymentsOutput{}
+
+        mockClient.On("ListProviderDeployments", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListProviderDeployments(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListProviderTenants", func(t *testing.T) {
+        input := &securityhub.ListProviderTenantsInput{}
+        output := &securityhub.ListProviderTenantsOutput{}
+
+        mockClient.On("ListProviderTenants", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListProviderTenants(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListSecurityControlDefinitions", func(t *testing.T) {
         input := &securityhub.ListSecurityControlDefinitionsInput{}
         output := &securityhub.ListSecurityControlDefinitionsOutput{}
@@ -1419,6 +1523,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListTagsForResource", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListTagsForResource(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutProviderParameters", func(t *testing.T) {
+        input := &securityhub.PutProviderParametersInput{}
+        output := &securityhub.PutProviderParametersOutput{}
+
+        mockClient.On("PutProviderParameters", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutProviderParameters(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1471,6 +1588,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("StartExportJobV2", ctx, input).Return(output, nil)
 
         result, err := mockClient.StartExportJobV2(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStartProviderDeployment", func(t *testing.T) {
+        input := &securityhub.StartProviderDeploymentInput{}
+        output := &securityhub.StartProviderDeploymentOutput{}
+
+        mockClient.On("StartProviderDeployment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StartProviderDeployment(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1627,6 +1757,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateOrganizationConfiguration", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateOrganizationConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateProviderDeployment", func(t *testing.T) {
+        input := &securityhub.UpdateProviderDeploymentInput{}
+        output := &securityhub.UpdateProviderDeploymentOutput{}
+
+        mockClient.On("UpdateProviderDeployment", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateProviderDeployment(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateProviderTenant", func(t *testing.T) {
+        input := &securityhub.UpdateProviderTenantInput{}
+        output := &securityhub.UpdateProviderTenantOutput{}
+
+        mockClient.On("UpdateProviderTenant", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateProviderTenant(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
