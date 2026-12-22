@@ -151,6 +151,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateTestTemplate", func(t *testing.T) {
+        input := &resiliencehubv2.CreateTestTemplateInput{}
+        output := &resiliencehubv2.CreateTestTemplateOutput{}
+
+        mockClient.On("CreateTestTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateTestTemplate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateTestTemplateVersion", func(t *testing.T) {
+        input := &resiliencehubv2.CreateTestTemplateVersionInput{}
+        output := &resiliencehubv2.CreateTestTemplateVersionOutput{}
+
+        mockClient.On("CreateTestTemplateVersion", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateTestTemplateVersion(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateUserJourney", func(t *testing.T) {
         input := &resiliencehubv2.CreateUserJourneyInput{}
         output := &resiliencehubv2.CreateUserJourneyOutput{}
@@ -275,6 +301,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("DeleteTestSources", ctx, input).Return(output, nil)
 
         result, err := mockClient.DeleteTestSources(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteTestTemplate", func(t *testing.T) {
+        input := &resiliencehubv2.DeleteTestTemplateInput{}
+        output := &resiliencehubv2.DeleteTestTemplateOutput{}
+
+        mockClient.On("DeleteTestTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteTestTemplate(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -775,6 +814,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListTestTemplateVersions", func(t *testing.T) {
+        input := &resiliencehubv2.ListTestTemplateVersionsInput{}
+        output := &resiliencehubv2.ListTestTemplateVersionsOutput{}
+
+        mockClient.On("ListTestTemplateVersions", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListTestTemplateVersions(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListTestTemplates", func(t *testing.T) {
         input := &resiliencehubv2.ListTestTemplatesInput{}
         output := &resiliencehubv2.ListTestTemplatesOutput{}
@@ -1016,6 +1068,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateTest", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateTest(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateTestTemplate", func(t *testing.T) {
+        input := &resiliencehubv2.UpdateTestTemplateInput{}
+        output := &resiliencehubv2.UpdateTestTemplateOutput{}
+
+        mockClient.On("UpdateTestTemplate", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateTestTemplate(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

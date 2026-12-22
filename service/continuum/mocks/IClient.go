@@ -52,6 +52,302 @@ func (_m *IClient) AssociateCollector(ctx context.Context, params *continuum.Ass
 	return r0, r1
 }
 
+// BatchDeletePentests provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchDeletePentests(ctx context.Context, params *continuum.BatchDeletePentestsInput, optFns ...func(*continuum.Options)) (*continuum.BatchDeletePentestsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchDeletePentests")
+	}
+
+	var r0 *continuum.BatchDeletePentestsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchDeletePentestsInput, ...func(*continuum.Options)) (*continuum.BatchDeletePentestsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchDeletePentestsInput, ...func(*continuum.Options)) *continuum.BatchDeletePentestsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchDeletePentestsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchDeletePentestsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetPentestFindings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetPentestFindings(ctx context.Context, params *continuum.BatchGetPentestFindingsInput, optFns ...func(*continuum.Options)) (*continuum.BatchGetPentestFindingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetPentestFindings")
+	}
+
+	var r0 *continuum.BatchGetPentestFindingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestFindingsInput, ...func(*continuum.Options)) (*continuum.BatchGetPentestFindingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestFindingsInput, ...func(*continuum.Options)) *continuum.BatchGetPentestFindingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchGetPentestFindingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchGetPentestFindingsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetPentestJobTasks provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetPentestJobTasks(ctx context.Context, params *continuum.BatchGetPentestJobTasksInput, optFns ...func(*continuum.Options)) (*continuum.BatchGetPentestJobTasksOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetPentestJobTasks")
+	}
+
+	var r0 *continuum.BatchGetPentestJobTasksOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestJobTasksInput, ...func(*continuum.Options)) (*continuum.BatchGetPentestJobTasksOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestJobTasksInput, ...func(*continuum.Options)) *continuum.BatchGetPentestJobTasksOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchGetPentestJobTasksOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchGetPentestJobTasksInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetPentestJobs provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetPentestJobs(ctx context.Context, params *continuum.BatchGetPentestJobsInput, optFns ...func(*continuum.Options)) (*continuum.BatchGetPentestJobsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetPentestJobs")
+	}
+
+	var r0 *continuum.BatchGetPentestJobsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestJobsInput, ...func(*continuum.Options)) (*continuum.BatchGetPentestJobsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestJobsInput, ...func(*continuum.Options)) *continuum.BatchGetPentestJobsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchGetPentestJobsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchGetPentestJobsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetPentestThreatModelRuns provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetPentestThreatModelRuns(ctx context.Context, params *continuum.BatchGetPentestThreatModelRunsInput, optFns ...func(*continuum.Options)) (*continuum.BatchGetPentestThreatModelRunsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetPentestThreatModelRuns")
+	}
+
+	var r0 *continuum.BatchGetPentestThreatModelRunsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestThreatModelRunsInput, ...func(*continuum.Options)) (*continuum.BatchGetPentestThreatModelRunsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestThreatModelRunsInput, ...func(*continuum.Options)) *continuum.BatchGetPentestThreatModelRunsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchGetPentestThreatModelRunsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchGetPentestThreatModelRunsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetPentestThreats provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetPentestThreats(ctx context.Context, params *continuum.BatchGetPentestThreatsInput, optFns ...func(*continuum.Options)) (*continuum.BatchGetPentestThreatsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetPentestThreats")
+	}
+
+	var r0 *continuum.BatchGetPentestThreatsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestThreatsInput, ...func(*continuum.Options)) (*continuum.BatchGetPentestThreatsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestThreatsInput, ...func(*continuum.Options)) *continuum.BatchGetPentestThreatsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchGetPentestThreatsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchGetPentestThreatsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetPentests provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetPentests(ctx context.Context, params *continuum.BatchGetPentestsInput, optFns ...func(*continuum.Options)) (*continuum.BatchGetPentestsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetPentests")
+	}
+
+	var r0 *continuum.BatchGetPentestsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestsInput, ...func(*continuum.Options)) (*continuum.BatchGetPentestsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetPentestsInput, ...func(*continuum.Options)) *continuum.BatchGetPentestsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchGetPentestsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchGetPentestsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// BatchGetTargetDomains provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) BatchGetTargetDomains(ctx context.Context, params *continuum.BatchGetTargetDomainsInput, optFns ...func(*continuum.Options)) (*continuum.BatchGetTargetDomainsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for BatchGetTargetDomains")
+	}
+
+	var r0 *continuum.BatchGetTargetDomainsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetTargetDomainsInput, ...func(*continuum.Options)) (*continuum.BatchGetTargetDomainsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.BatchGetTargetDomainsInput, ...func(*continuum.Options)) *continuum.BatchGetTargetDomainsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.BatchGetTargetDomainsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.BatchGetTargetDomainsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateCodeFinding provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateCodeFinding(ctx context.Context, params *continuum.CreateCodeFindingInput, optFns ...func(*continuum.Options)) (*continuum.CreateCodeFindingOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -274,6 +570,43 @@ func (_m *IClient) CreatePackageDecision(ctx context.Context, params *continuum.
 	return r0, r1
 }
 
+// CreatePentest provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreatePentest(ctx context.Context, params *continuum.CreatePentestInput, optFns ...func(*continuum.Options)) (*continuum.CreatePentestOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreatePentest")
+	}
+
+	var r0 *continuum.CreatePentestOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreatePentestInput, ...func(*continuum.Options)) (*continuum.CreatePentestOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreatePentestInput, ...func(*continuum.Options)) *continuum.CreatePentestOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.CreatePentestOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.CreatePentestInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateSupplyChainPolicy provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateSupplyChainPolicy(ctx context.Context, params *continuum.CreateSupplyChainPolicyInput, optFns ...func(*continuum.Options)) (*continuum.CreateSupplyChainPolicyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -340,6 +673,43 @@ func (_m *IClient) CreateSupplyChainPolicyException(ctx context.Context, params 
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.CreateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateTargetDomain provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateTargetDomain(ctx context.Context, params *continuum.CreateTargetDomainInput, optFns ...func(*continuum.Options)) (*continuum.CreateTargetDomainOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateTargetDomain")
+	}
+
+	var r0 *continuum.CreateTargetDomainOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreateTargetDomainInput, ...func(*continuum.Options)) (*continuum.CreateTargetDomainOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.CreateTargetDomainInput, ...func(*continuum.Options)) *continuum.CreateTargetDomainOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.CreateTargetDomainOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.CreateTargetDomainInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -525,6 +895,43 @@ func (_m *IClient) DeleteSupplyChainPolicyException(ctx context.Context, params 
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.DeleteSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteTargetDomain provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteTargetDomain(ctx context.Context, params *continuum.DeleteTargetDomainInput, optFns ...func(*continuum.Options)) (*continuum.DeleteTargetDomainOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteTargetDomain")
+	}
+
+	var r0 *continuum.DeleteTargetDomainOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.DeleteTargetDomainInput, ...func(*continuum.Options)) (*continuum.DeleteTargetDomainOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.DeleteTargetDomainInput, ...func(*continuum.Options)) *continuum.DeleteTargetDomainOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.DeleteTargetDomainOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.DeleteTargetDomainInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1495,6 +1902,339 @@ func (_m *IClient) ListPackageDecisions(ctx context.Context, params *continuum.L
 	return r0, r1
 }
 
+// ListPentestActorMessages provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestActorMessages(ctx context.Context, params *continuum.ListPentestActorMessagesInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestActorMessagesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestActorMessages")
+	}
+
+	var r0 *continuum.ListPentestActorMessagesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestActorMessagesInput, ...func(*continuum.Options)) (*continuum.ListPentestActorMessagesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestActorMessagesInput, ...func(*continuum.Options)) *continuum.ListPentestActorMessagesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestActorMessagesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestActorMessagesInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentestDiscoveredEndpoints provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestDiscoveredEndpoints(ctx context.Context, params *continuum.ListPentestDiscoveredEndpointsInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestDiscoveredEndpointsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestDiscoveredEndpoints")
+	}
+
+	var r0 *continuum.ListPentestDiscoveredEndpointsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestDiscoveredEndpointsInput, ...func(*continuum.Options)) (*continuum.ListPentestDiscoveredEndpointsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestDiscoveredEndpointsInput, ...func(*continuum.Options)) *continuum.ListPentestDiscoveredEndpointsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestDiscoveredEndpointsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestDiscoveredEndpointsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentestFindings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestFindings(ctx context.Context, params *continuum.ListPentestFindingsInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestFindingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestFindings")
+	}
+
+	var r0 *continuum.ListPentestFindingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestFindingsInput, ...func(*continuum.Options)) (*continuum.ListPentestFindingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestFindingsInput, ...func(*continuum.Options)) *continuum.ListPentestFindingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestFindingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestFindingsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentestIntegratedResources provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestIntegratedResources(ctx context.Context, params *continuum.ListPentestIntegratedResourcesInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestIntegratedResourcesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestIntegratedResources")
+	}
+
+	var r0 *continuum.ListPentestIntegratedResourcesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestIntegratedResourcesInput, ...func(*continuum.Options)) (*continuum.ListPentestIntegratedResourcesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestIntegratedResourcesInput, ...func(*continuum.Options)) *continuum.ListPentestIntegratedResourcesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestIntegratedResourcesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestIntegratedResourcesInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentestJobTasks provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestJobTasks(ctx context.Context, params *continuum.ListPentestJobTasksInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestJobTasksOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestJobTasks")
+	}
+
+	var r0 *continuum.ListPentestJobTasksOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestJobTasksInput, ...func(*continuum.Options)) (*continuum.ListPentestJobTasksOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestJobTasksInput, ...func(*continuum.Options)) *continuum.ListPentestJobTasksOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestJobTasksOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestJobTasksInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentestJobs provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestJobs(ctx context.Context, params *continuum.ListPentestJobsInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestJobsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestJobs")
+	}
+
+	var r0 *continuum.ListPentestJobsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestJobsInput, ...func(*continuum.Options)) (*continuum.ListPentestJobsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestJobsInput, ...func(*continuum.Options)) *continuum.ListPentestJobsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestJobsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestJobsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentestThreatModelRuns provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestThreatModelRuns(ctx context.Context, params *continuum.ListPentestThreatModelRunsInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestThreatModelRunsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestThreatModelRuns")
+	}
+
+	var r0 *continuum.ListPentestThreatModelRunsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestThreatModelRunsInput, ...func(*continuum.Options)) (*continuum.ListPentestThreatModelRunsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestThreatModelRunsInput, ...func(*continuum.Options)) *continuum.ListPentestThreatModelRunsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestThreatModelRunsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestThreatModelRunsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentestThreats provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentestThreats(ctx context.Context, params *continuum.ListPentestThreatsInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestThreatsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentestThreats")
+	}
+
+	var r0 *continuum.ListPentestThreatsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestThreatsInput, ...func(*continuum.Options)) (*continuum.ListPentestThreatsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestThreatsInput, ...func(*continuum.Options)) *continuum.ListPentestThreatsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestThreatsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestThreatsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListPentests provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListPentests(ctx context.Context, params *continuum.ListPentestsInput, optFns ...func(*continuum.Options)) (*continuum.ListPentestsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListPentests")
+	}
+
+	var r0 *continuum.ListPentestsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestsInput, ...func(*continuum.Options)) (*continuum.ListPentestsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListPentestsInput, ...func(*continuum.Options)) *continuum.ListPentestsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListPentestsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListPentestsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListSupplyChainPolicies provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListSupplyChainPolicies(ctx context.Context, params *continuum.ListSupplyChainPoliciesInput, optFns ...func(*continuum.Options)) (*continuum.ListSupplyChainPoliciesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1606,6 +2346,43 @@ func (_m *IClient) ListTagsForResource(ctx context.Context, params *continuum.Li
 	return r0, r1
 }
 
+// ListTargetDomains provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListTargetDomains(ctx context.Context, params *continuum.ListTargetDomainsInput, optFns ...func(*continuum.Options)) (*continuum.ListTargetDomainsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListTargetDomains")
+	}
+
+	var r0 *continuum.ListTargetDomainsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListTargetDomainsInput, ...func(*continuum.Options)) (*continuum.ListTargetDomainsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.ListTargetDomainsInput, ...func(*continuum.Options)) *continuum.ListTargetDomainsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.ListTargetDomainsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.ListTargetDomainsInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // Options provides a mock function with no fields
 func (_m *IClient) Options() continuum.Options {
 	ret := _m.Called()
@@ -1690,6 +2467,191 @@ func (_m *IClient) StartIntegrationAuthorization(ctx context.Context, params *co
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.StartIntegrationAuthorizationInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartPentestCodeRemediation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartPentestCodeRemediation(ctx context.Context, params *continuum.StartPentestCodeRemediationInput, optFns ...func(*continuum.Options)) (*continuum.StartPentestCodeRemediationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartPentestCodeRemediation")
+	}
+
+	var r0 *continuum.StartPentestCodeRemediationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StartPentestCodeRemediationInput, ...func(*continuum.Options)) (*continuum.StartPentestCodeRemediationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StartPentestCodeRemediationInput, ...func(*continuum.Options)) *continuum.StartPentestCodeRemediationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.StartPentestCodeRemediationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.StartPentestCodeRemediationInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartPentestJob provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartPentestJob(ctx context.Context, params *continuum.StartPentestJobInput, optFns ...func(*continuum.Options)) (*continuum.StartPentestJobOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartPentestJob")
+	}
+
+	var r0 *continuum.StartPentestJobOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StartPentestJobInput, ...func(*continuum.Options)) (*continuum.StartPentestJobOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StartPentestJobInput, ...func(*continuum.Options)) *continuum.StartPentestJobOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.StartPentestJobOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.StartPentestJobInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StartPentestThreatModelRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StartPentestThreatModelRun(ctx context.Context, params *continuum.StartPentestThreatModelRunInput, optFns ...func(*continuum.Options)) (*continuum.StartPentestThreatModelRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StartPentestThreatModelRun")
+	}
+
+	var r0 *continuum.StartPentestThreatModelRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StartPentestThreatModelRunInput, ...func(*continuum.Options)) (*continuum.StartPentestThreatModelRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StartPentestThreatModelRunInput, ...func(*continuum.Options)) *continuum.StartPentestThreatModelRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.StartPentestThreatModelRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.StartPentestThreatModelRunInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StopPentestJob provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StopPentestJob(ctx context.Context, params *continuum.StopPentestJobInput, optFns ...func(*continuum.Options)) (*continuum.StopPentestJobOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StopPentestJob")
+	}
+
+	var r0 *continuum.StopPentestJobOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StopPentestJobInput, ...func(*continuum.Options)) (*continuum.StopPentestJobOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StopPentestJobInput, ...func(*continuum.Options)) *continuum.StopPentestJobOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.StopPentestJobOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.StopPentestJobInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// StopPentestThreatModelRun provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) StopPentestThreatModelRun(ctx context.Context, params *continuum.StopPentestThreatModelRunInput, optFns ...func(*continuum.Options)) (*continuum.StopPentestThreatModelRunOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for StopPentestThreatModelRun")
+	}
+
+	var r0 *continuum.StopPentestThreatModelRunOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StopPentestThreatModelRunInput, ...func(*continuum.Options)) (*continuum.StopPentestThreatModelRunOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.StopPentestThreatModelRunInput, ...func(*continuum.Options)) *continuum.StopPentestThreatModelRunOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.StopPentestThreatModelRunOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.StopPentestThreatModelRunInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -1883,6 +2845,117 @@ func (_m *IClient) UpdateIntegration(ctx context.Context, params *continuum.Upda
 	return r0, r1
 }
 
+// UpdatePentest provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdatePentest(ctx context.Context, params *continuum.UpdatePentestInput, optFns ...func(*continuum.Options)) (*continuum.UpdatePentestOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdatePentest")
+	}
+
+	var r0 *continuum.UpdatePentestOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdatePentestInput, ...func(*continuum.Options)) (*continuum.UpdatePentestOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdatePentestInput, ...func(*continuum.Options)) *continuum.UpdatePentestOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.UpdatePentestOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdatePentestInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdatePentestFinding provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdatePentestFinding(ctx context.Context, params *continuum.UpdatePentestFindingInput, optFns ...func(*continuum.Options)) (*continuum.UpdatePentestFindingOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdatePentestFinding")
+	}
+
+	var r0 *continuum.UpdatePentestFindingOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdatePentestFindingInput, ...func(*continuum.Options)) (*continuum.UpdatePentestFindingOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdatePentestFindingInput, ...func(*continuum.Options)) *continuum.UpdatePentestFindingOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.UpdatePentestFindingOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdatePentestFindingInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdatePentestIntegratedResources provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdatePentestIntegratedResources(ctx context.Context, params *continuum.UpdatePentestIntegratedResourcesInput, optFns ...func(*continuum.Options)) (*continuum.UpdatePentestIntegratedResourcesOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdatePentestIntegratedResources")
+	}
+
+	var r0 *continuum.UpdatePentestIntegratedResourcesOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdatePentestIntegratedResourcesInput, ...func(*continuum.Options)) (*continuum.UpdatePentestIntegratedResourcesOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdatePentestIntegratedResourcesInput, ...func(*continuum.Options)) *continuum.UpdatePentestIntegratedResourcesOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.UpdatePentestIntegratedResourcesOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdatePentestIntegratedResourcesInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // UpdateSupplyChainPolicy provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) UpdateSupplyChainPolicy(ctx context.Context, params *continuum.UpdateSupplyChainPolicyInput, optFns ...func(*continuum.Options)) (*continuum.UpdateSupplyChainPolicyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1949,6 +3022,80 @@ func (_m *IClient) UpdateSupplyChainPolicyException(ctx context.Context, params 
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdateSupplyChainPolicyExceptionInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateTargetDomain provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateTargetDomain(ctx context.Context, params *continuum.UpdateTargetDomainInput, optFns ...func(*continuum.Options)) (*continuum.UpdateTargetDomainOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateTargetDomain")
+	}
+
+	var r0 *continuum.UpdateTargetDomainOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdateTargetDomainInput, ...func(*continuum.Options)) (*continuum.UpdateTargetDomainOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.UpdateTargetDomainInput, ...func(*continuum.Options)) *continuum.UpdateTargetDomainOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.UpdateTargetDomainOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.UpdateTargetDomainInput, ...func(*continuum.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// VerifyTargetDomain provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) VerifyTargetDomain(ctx context.Context, params *continuum.VerifyTargetDomainInput, optFns ...func(*continuum.Options)) (*continuum.VerifyTargetDomainOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for VerifyTargetDomain")
+	}
+
+	var r0 *continuum.VerifyTargetDomainOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.VerifyTargetDomainInput, ...func(*continuum.Options)) (*continuum.VerifyTargetDomainOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *continuum.VerifyTargetDomainInput, ...func(*continuum.Options)) *continuum.VerifyTargetDomainOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*continuum.VerifyTargetDomainOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *continuum.VerifyTargetDomainInput, ...func(*continuum.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

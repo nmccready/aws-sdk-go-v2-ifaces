@@ -1659,6 +1659,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestUpdateSecurityHubV2", func(t *testing.T) {
+        input := &securityhub.UpdateSecurityHubV2Input{}
+        output := &securityhub.UpdateSecurityHubV2Output{}
+
+        mockClient.On("UpdateSecurityHubV2", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateSecurityHubV2(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestUpdateStandardsControl", func(t *testing.T) {
         input := &securityhub.UpdateStandardsControlInput{}
         output := &securityhub.UpdateStandardsControlOutput{}

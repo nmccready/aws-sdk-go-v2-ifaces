@@ -59,4 +59,17 @@ func TestIClient(t *testing.T) {
 
         mockClient.AssertExpectations(t)
     })
+
+    t.Run("TestTestRequestAuthorizationPolicies", func(t *testing.T) {
+        input := &iamtoolbox.TestRequestAuthorizationPoliciesInput{}
+        output := &iamtoolbox.TestRequestAuthorizationPoliciesOutput{}
+
+        mockClient.On("TestRequestAuthorizationPolicies", ctx, input).Return(output, nil)
+
+        result, err := mockClient.TestRequestAuthorizationPolicies(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
 }

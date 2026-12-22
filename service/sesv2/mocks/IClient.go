@@ -384,6 +384,43 @@ func (_m *IClient) CreateDeliverabilityTestReport(ctx context.Context, params *s
 	return r0, r1
 }
 
+// CreateDnsSetupUrl provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateDnsSetupUrl(ctx context.Context, params *sesv2.CreateDnsSetupUrlInput, optFns ...func(*sesv2.Options)) (*sesv2.CreateDnsSetupUrlOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateDnsSetupUrl")
+	}
+
+	var r0 *sesv2.CreateDnsSetupUrlOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.CreateDnsSetupUrlInput, ...func(*sesv2.Options)) (*sesv2.CreateDnsSetupUrlOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.CreateDnsSetupUrlInput, ...func(*sesv2.Options)) *sesv2.CreateDnsSetupUrlOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sesv2.CreateDnsSetupUrlOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.CreateDnsSetupUrlInput, ...func(*sesv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateEmailIdentity provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateEmailIdentity(ctx context.Context, params *sesv2.CreateEmailIdentityInput, optFns ...func(*sesv2.Options)) (*sesv2.CreateEmailIdentityOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1901,6 +1938,43 @@ func (_m *IClient) GetExportJob(ctx context.Context, params *sesv2.GetExportJobI
 	return r0, r1
 }
 
+// GetHealth provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetHealth(ctx context.Context, params *sesv2.GetHealthInput, optFns ...func(*sesv2.Options)) (*sesv2.GetHealthOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetHealth")
+	}
+
+	var r0 *sesv2.GetHealthOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.GetHealthInput, ...func(*sesv2.Options)) (*sesv2.GetHealthOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.GetHealthInput, ...func(*sesv2.Options)) *sesv2.GetHealthOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sesv2.GetHealthOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.GetHealthInput, ...func(*sesv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // GetImportJob provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) GetImportJob(ctx context.Context, params *sesv2.GetImportJobInput, optFns ...func(*sesv2.Options)) (*sesv2.GetImportJobOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2004,6 +2078,43 @@ func (_m *IClient) GetMultiRegionEndpoint(ctx context.Context, params *sesv2.Get
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.GetMultiRegionEndpointInput, ...func(*sesv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetRecommendation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetRecommendation(ctx context.Context, params *sesv2.GetRecommendationInput, optFns ...func(*sesv2.Options)) (*sesv2.GetRecommendationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetRecommendation")
+	}
+
+	var r0 *sesv2.GetRecommendationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.GetRecommendationInput, ...func(*sesv2.Options)) (*sesv2.GetRecommendationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.GetRecommendationInput, ...func(*sesv2.Options)) *sesv2.GetRecommendationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sesv2.GetRecommendationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.GetRecommendationInput, ...func(*sesv2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2596,6 +2707,43 @@ func (_m *IClient) ListMultiRegionEndpoints(ctx context.Context, params *sesv2.L
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.ListMultiRegionEndpointsInput, ...func(*sesv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListRecommendationEvents provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListRecommendationEvents(ctx context.Context, params *sesv2.ListRecommendationEventsInput, optFns ...func(*sesv2.Options)) (*sesv2.ListRecommendationEventsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListRecommendationEvents")
+	}
+
+	var r0 *sesv2.ListRecommendationEventsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.ListRecommendationEventsInput, ...func(*sesv2.Options)) (*sesv2.ListRecommendationEventsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.ListRecommendationEventsInput, ...func(*sesv2.Options)) *sesv2.ListRecommendationEventsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sesv2.ListRecommendationEventsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.ListRecommendationEventsInput, ...func(*sesv2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -4279,6 +4427,43 @@ func (_m *IClient) UpdateEmailTemplate(ctx context.Context, params *sesv2.Update
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.UpdateEmailTemplateInput, ...func(*sesv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateRecommendation provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateRecommendation(ctx context.Context, params *sesv2.UpdateRecommendationInput, optFns ...func(*sesv2.Options)) (*sesv2.UpdateRecommendationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateRecommendation")
+	}
+
+	var r0 *sesv2.UpdateRecommendationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.UpdateRecommendationInput, ...func(*sesv2.Options)) (*sesv2.UpdateRecommendationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *sesv2.UpdateRecommendationInput, ...func(*sesv2.Options)) *sesv2.UpdateRecommendationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*sesv2.UpdateRecommendationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *sesv2.UpdateRecommendationInput, ...func(*sesv2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

@@ -60,6 +60,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCancelDurableExecutionJob", func(t *testing.T) {
+        input := &lambda.CancelDurableExecutionJobInput{}
+        output := &lambda.CancelDurableExecutionJobOutput{}
+
+        mockClient.On("CancelDurableExecutionJob", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CancelDurableExecutionJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCheckpointDurableExecution", func(t *testing.T) {
         input := &lambda.CheckpointDurableExecutionInput{}
         output := &lambda.CheckpointDurableExecutionOutput{}
@@ -424,6 +437,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetDurableExecutionJob", func(t *testing.T) {
+        input := &lambda.GetDurableExecutionJobInput{}
+        output := &lambda.GetDurableExecutionJobOutput{}
+
+        mockClient.On("GetDurableExecutionJob", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetDurableExecutionJob(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetDurableExecutionState", func(t *testing.T) {
         input := &lambda.GetDurableExecutionStateInput{}
         output := &lambda.GetDurableExecutionStateOutput{}
@@ -730,6 +756,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListCodeSigningConfigs", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListCodeSigningConfigs(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListDurableExecutionJobs", func(t *testing.T) {
+        input := &lambda.ListDurableExecutionJobsInput{}
+        output := &lambda.ListDurableExecutionJobsOutput{}
+
+        mockClient.On("ListDurableExecutionJobs", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListDurableExecutionJobs(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1120,6 +1159,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("StopDurableExecution", ctx, input).Return(output, nil)
 
         result, err := mockClient.StopDurableExecution(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestStopDurableExecutionsByFunction", func(t *testing.T) {
+        input := &lambda.StopDurableExecutionsByFunctionInput{}
+        output := &lambda.StopDurableExecutionsByFunctionOutput{}
+
+        mockClient.On("StopDurableExecutionsByFunction", ctx, input).Return(output, nil)
+
+        result, err := mockClient.StopDurableExecutionsByFunction(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

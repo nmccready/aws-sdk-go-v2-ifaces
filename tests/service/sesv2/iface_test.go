@@ -164,6 +164,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateDnsSetupUrl", func(t *testing.T) {
+        input := &sesv2.CreateDnsSetupUrlInput{}
+        output := &sesv2.CreateDnsSetupUrlOutput{}
+
+        mockClient.On("CreateDnsSetupUrl", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateDnsSetupUrl(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateEmailIdentity", func(t *testing.T) {
         input := &sesv2.CreateEmailIdentityInput{}
         output := &sesv2.CreateEmailIdentityOutput{}
@@ -697,6 +710,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestGetHealth", func(t *testing.T) {
+        input := &sesv2.GetHealthInput{}
+        output := &sesv2.GetHealthOutput{}
+
+        mockClient.On("GetHealth", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetHealth(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestGetImportJob", func(t *testing.T) {
         input := &sesv2.GetImportJobInput{}
         output := &sesv2.GetImportJobOutput{}
@@ -730,6 +756,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetMultiRegionEndpoint", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetMultiRegionEndpoint(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetRecommendation", func(t *testing.T) {
+        input := &sesv2.GetRecommendationInput{}
+        output := &sesv2.GetRecommendationOutput{}
+
+        mockClient.On("GetRecommendation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetRecommendation(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -938,6 +977,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListMultiRegionEndpoints", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListMultiRegionEndpoints(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListRecommendationEvents", func(t *testing.T) {
+        input := &sesv2.ListRecommendationEventsInput{}
+        output := &sesv2.ListRecommendationEventsOutput{}
+
+        mockClient.On("ListRecommendationEvents", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListRecommendationEvents(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1523,6 +1575,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateEmailTemplate", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateEmailTemplate(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateRecommendation", func(t *testing.T) {
+        input := &sesv2.UpdateRecommendationInput{}
+        output := &sesv2.UpdateRecommendationOutput{}
+
+        mockClient.On("UpdateRecommendation", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateRecommendation(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

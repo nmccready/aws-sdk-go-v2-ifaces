@@ -347,6 +347,80 @@ func (_m *IClient) CreateTest(ctx context.Context, params *resiliencehubv2.Creat
 	return r0, r1
 }
 
+// CreateTestTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateTestTemplate(ctx context.Context, params *resiliencehubv2.CreateTestTemplateInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.CreateTestTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateTestTemplate")
+	}
+
+	var r0 *resiliencehubv2.CreateTestTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.CreateTestTemplateInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.CreateTestTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.CreateTestTemplateInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.CreateTestTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.CreateTestTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.CreateTestTemplateInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateTestTemplateVersion provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateTestTemplateVersion(ctx context.Context, params *resiliencehubv2.CreateTestTemplateVersionInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.CreateTestTemplateVersionOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateTestTemplateVersion")
+	}
+
+	var r0 *resiliencehubv2.CreateTestTemplateVersionOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.CreateTestTemplateVersionInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.CreateTestTemplateVersionOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.CreateTestTemplateVersionInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.CreateTestTemplateVersionOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.CreateTestTemplateVersionOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.CreateTestTemplateVersionInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateUserJourney provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateUserJourney(ctx context.Context, params *resiliencehubv2.CreateUserJourneyInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.CreateUserJourneyOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -709,6 +783,43 @@ func (_m *IClient) DeleteTestSources(ctx context.Context, params *resiliencehubv
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.DeleteTestSourcesInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteTestTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteTestTemplate(ctx context.Context, params *resiliencehubv2.DeleteTestTemplateInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.DeleteTestTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteTestTemplate")
+	}
+
+	var r0 *resiliencehubv2.DeleteTestTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.DeleteTestTemplateInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.DeleteTestTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.DeleteTestTemplateInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.DeleteTestTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.DeleteTestTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.DeleteTestTemplateInput, ...func(*resiliencehubv2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2123,6 +2234,43 @@ func (_m *IClient) ListTestSources(ctx context.Context, params *resiliencehubv2.
 	return r0, r1
 }
 
+// ListTestTemplateVersions provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListTestTemplateVersions(ctx context.Context, params *resiliencehubv2.ListTestTemplateVersionsInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.ListTestTemplateVersionsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListTestTemplateVersions")
+	}
+
+	var r0 *resiliencehubv2.ListTestTemplateVersionsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.ListTestTemplateVersionsInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.ListTestTemplateVersionsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.ListTestTemplateVersionsInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.ListTestTemplateVersionsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.ListTestTemplateVersionsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.ListTestTemplateVersionsInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListTestTemplates provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListTestTemplates(ctx context.Context, params *resiliencehubv2.ListTestTemplatesInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.ListTestTemplatesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2836,6 +2984,43 @@ func (_m *IClient) UpdateTest(ctx context.Context, params *resiliencehubv2.Updat
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.UpdateTestInput, ...func(*resiliencehubv2.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateTestTemplate provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateTestTemplate(ctx context.Context, params *resiliencehubv2.UpdateTestTemplateInput, optFns ...func(*resiliencehubv2.Options)) (*resiliencehubv2.UpdateTestTemplateOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateTestTemplate")
+	}
+
+	var r0 *resiliencehubv2.UpdateTestTemplateOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.UpdateTestTemplateInput, ...func(*resiliencehubv2.Options)) (*resiliencehubv2.UpdateTestTemplateOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *resiliencehubv2.UpdateTestTemplateInput, ...func(*resiliencehubv2.Options)) *resiliencehubv2.UpdateTestTemplateOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*resiliencehubv2.UpdateTestTemplateOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *resiliencehubv2.UpdateTestTemplateInput, ...func(*resiliencehubv2.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
