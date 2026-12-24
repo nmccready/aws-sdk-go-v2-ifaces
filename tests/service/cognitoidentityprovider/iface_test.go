@@ -450,6 +450,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestAssociateManagedLoginBranding", func(t *testing.T) {
+        input := &cognitoidentityprovider.AssociateManagedLoginBrandingInput{}
+        output := &cognitoidentityprovider.AssociateManagedLoginBrandingOutput{}
+
+        mockClient.On("AssociateManagedLoginBranding", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateManagedLoginBranding(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestAssociateSoftwareToken", func(t *testing.T) {
         input := &cognitoidentityprovider.AssociateSoftwareTokenInput{}
         output := &cognitoidentityprovider.AssociateSoftwareTokenOutput{}
@@ -457,6 +470,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("AssociateSoftwareToken", ctx, input).Return(output, nil)
 
         result, err := mockClient.AssociateSoftwareToken(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestAssociateTerms", func(t *testing.T) {
+        input := &cognitoidentityprovider.AssociateTermsInput{}
+        output := &cognitoidentityprovider.AssociateTermsOutput{}
+
+        mockClient.On("AssociateTerms", ctx, input).Return(output, nil)
+
+        result, err := mockClient.AssociateTerms(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -1035,6 +1061,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDisassociateManagedLoginBranding", func(t *testing.T) {
+        input := &cognitoidentityprovider.DisassociateManagedLoginBrandingInput{}
+        output := &cognitoidentityprovider.DisassociateManagedLoginBrandingOutput{}
+
+        mockClient.On("DisassociateManagedLoginBranding", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateManagedLoginBranding(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDisassociateTerms", func(t *testing.T) {
+        input := &cognitoidentityprovider.DisassociateTermsInput{}
+        output := &cognitoidentityprovider.DisassociateTermsOutput{}
+
+        mockClient.On("DisassociateTerms", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DisassociateTerms(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestForgetDevice", func(t *testing.T) {
         input := &cognitoidentityprovider.ForgetDeviceInput{}
         output := &cognitoidentityprovider.ForgetDeviceOutput{}
@@ -1386,6 +1438,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListManagedLoginBrandingAssociations", func(t *testing.T) {
+        input := &cognitoidentityprovider.ListManagedLoginBrandingAssociationsInput{}
+        output := &cognitoidentityprovider.ListManagedLoginBrandingAssociationsOutput{}
+
+        mockClient.On("ListManagedLoginBrandingAssociations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListManagedLoginBrandingAssociations(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListManagedLoginBrandings", func(t *testing.T) {
+        input := &cognitoidentityprovider.ListManagedLoginBrandingsInput{}
+        output := &cognitoidentityprovider.ListManagedLoginBrandingsOutput{}
+
+        mockClient.On("ListManagedLoginBrandings", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListManagedLoginBrandings(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListPointInTimeRecoveries", func(t *testing.T) {
         input := &cognitoidentityprovider.ListPointInTimeRecoveriesInput{}
         output := &cognitoidentityprovider.ListPointInTimeRecoveriesOutput{}
@@ -1432,6 +1510,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListTerms", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListTerms(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListTermsAssociations", func(t *testing.T) {
+        input := &cognitoidentityprovider.ListTermsAssociationsInput{}
+        output := &cognitoidentityprovider.ListTermsAssociationsOutput{}
+
+        mockClient.On("ListTermsAssociations", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListTermsAssociations(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

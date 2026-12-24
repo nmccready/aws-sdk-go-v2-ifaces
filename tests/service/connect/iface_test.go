@@ -463,6 +463,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestCreateAnalyticsDashboard", func(t *testing.T) {
+        input := &connect.CreateAnalyticsDashboardInput{}
+        output := &connect.CreateAnalyticsDashboardOutput{}
+
+        mockClient.On("CreateAnalyticsDashboard", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateAnalyticsDashboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestCreateAnalyticsWidget", func(t *testing.T) {
+        input := &connect.CreateAnalyticsWidgetInput{}
+        output := &connect.CreateAnalyticsWidgetOutput{}
+
+        mockClient.On("CreateAnalyticsWidget", ctx, input).Return(output, nil)
+
+        result, err := mockClient.CreateAnalyticsWidget(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestCreateAttachedFile", func(t *testing.T) {
         input := &connect.CreateAttachedFileInput{}
         output := &connect.CreateAttachedFileOutput{}
@@ -1022,6 +1048,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteAnalyticsDashboard", func(t *testing.T) {
+        input := &connect.DeleteAnalyticsDashboardInput{}
+        output := &connect.DeleteAnalyticsDashboardOutput{}
+
+        mockClient.On("DeleteAnalyticsDashboard", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteAnalyticsDashboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDeleteAnalyticsWidget", func(t *testing.T) {
+        input := &connect.DeleteAnalyticsWidgetInput{}
+        output := &connect.DeleteAnalyticsWidgetOutput{}
+
+        mockClient.On("DeleteAnalyticsWidget", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteAnalyticsWidget(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDeleteAttachedFile", func(t *testing.T) {
         input := &connect.DeleteAttachedFileInput{}
         output := &connect.DeleteAttachedFileOutput{}
@@ -1562,6 +1614,32 @@ func TestIClient(t *testing.T) {
         mockClient.On("DescribeAgentStatus", ctx, input).Return(output, nil)
 
         result, err := mockClient.DescribeAgentStatus(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeAnalyticsDashboard", func(t *testing.T) {
+        input := &connect.DescribeAnalyticsDashboardInput{}
+        output := &connect.DescribeAnalyticsDashboardOutput{}
+
+        mockClient.On("DescribeAnalyticsDashboard", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeAnalyticsDashboard(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestDescribeAnalyticsWidget", func(t *testing.T) {
+        input := &connect.DescribeAnalyticsWidgetInput{}
+        output := &connect.DescribeAnalyticsWidgetOutput{}
+
+        mockClient.On("DescribeAnalyticsWidget", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DescribeAnalyticsWidget(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -2543,6 +2621,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestListAnalyticsDashboards", func(t *testing.T) {
+        input := &connect.ListAnalyticsDashboardsInput{}
+        output := &connect.ListAnalyticsDashboardsOutput{}
+
+        mockClient.On("ListAnalyticsDashboards", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAnalyticsDashboards(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestListAnalyticsDataAssociations", func(t *testing.T) {
         input := &connect.ListAnalyticsDataAssociationsInput{}
         output := &connect.ListAnalyticsDataAssociationsOutput{}
@@ -2563,6 +2654,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("ListAnalyticsDataLakeDataSets", ctx, input).Return(output, nil)
 
         result, err := mockClient.ListAnalyticsDataLakeDataSets(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestListAnalyticsWidgets", func(t *testing.T) {
+        input := &connect.ListAnalyticsWidgetsInput{}
+        output := &connect.ListAnalyticsWidgetsOutput{}
+
+        mockClient.On("ListAnalyticsWidgets", ctx, input).Return(output, nil)
+
+        result, err := mockClient.ListAnalyticsWidgets(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -3609,6 +3713,32 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestSearchAnalyticsDashboards", func(t *testing.T) {
+        input := &connect.SearchAnalyticsDashboardsInput{}
+        output := &connect.SearchAnalyticsDashboardsOutput{}
+
+        mockClient.On("SearchAnalyticsDashboards", ctx, input).Return(output, nil)
+
+        result, err := mockClient.SearchAnalyticsDashboards(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestSearchAnalyticsWidgets", func(t *testing.T) {
+        input := &connect.SearchAnalyticsWidgetsInput{}
+        output := &connect.SearchAnalyticsWidgetsOutput{}
+
+        mockClient.On("SearchAnalyticsWidgets", ctx, input).Return(output, nil)
+
+        result, err := mockClient.SearchAnalyticsWidgets(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestSearchAvailablePhoneNumbers", func(t *testing.T) {
         input := &connect.SearchAvailablePhoneNumbersInput{}
         output := &connect.SearchAvailablePhoneNumbersOutput{}
@@ -4383,6 +4513,58 @@ func TestIClient(t *testing.T) {
         mockClient.On("UpdateAgentStatus", ctx, input).Return(output, nil)
 
         result, err := mockClient.UpdateAgentStatus(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateAnalyticsDashboardContent", func(t *testing.T) {
+        input := &connect.UpdateAnalyticsDashboardContentInput{}
+        output := &connect.UpdateAnalyticsDashboardContentOutput{}
+
+        mockClient.On("UpdateAnalyticsDashboardContent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateAnalyticsDashboardContent(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateAnalyticsDashboardMetadata", func(t *testing.T) {
+        input := &connect.UpdateAnalyticsDashboardMetadataInput{}
+        output := &connect.UpdateAnalyticsDashboardMetadataOutput{}
+
+        mockClient.On("UpdateAnalyticsDashboardMetadata", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateAnalyticsDashboardMetadata(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateAnalyticsWidgetContent", func(t *testing.T) {
+        input := &connect.UpdateAnalyticsWidgetContentInput{}
+        output := &connect.UpdateAnalyticsWidgetContentOutput{}
+
+        mockClient.On("UpdateAnalyticsWidgetContent", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateAnalyticsWidgetContent(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestUpdateAnalyticsWidgetMetadata", func(t *testing.T) {
+        input := &connect.UpdateAnalyticsWidgetMetadataInput{}
+        output := &connect.UpdateAnalyticsWidgetMetadataOutput{}
+
+        mockClient.On("UpdateAnalyticsWidgetMetadata", ctx, input).Return(output, nil)
+
+        result, err := mockClient.UpdateAnalyticsWidgetMetadata(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

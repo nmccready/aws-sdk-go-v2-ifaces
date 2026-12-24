@@ -60,6 +60,19 @@ func TestIClient(t *testing.T) {
         mockClient.AssertExpectations(t)
     })
 
+    t.Run("TestDeleteMpaConfiguration", func(t *testing.T) {
+        input := &account.DeleteMpaConfigurationInput{}
+        output := &account.DeleteMpaConfigurationOutput{}
+
+        mockClient.On("DeleteMpaConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.DeleteMpaConfiguration(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
     t.Run("TestDisableRegion", func(t *testing.T) {
         input := &account.DisableRegionInput{}
         output := &account.DisableRegionOutput{}
@@ -132,6 +145,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("GetGovCloudAccountInformation", ctx, input).Return(output, nil)
 
         result, err := mockClient.GetGovCloudAccountInformation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestGetMpaConfiguration", func(t *testing.T) {
+        input := &account.GetMpaConfigurationInput{}
+        output := &account.GetMpaConfigurationOutput{}
+
+        mockClient.On("GetMpaConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.GetMpaConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 
@@ -223,6 +249,19 @@ func TestIClient(t *testing.T) {
         mockClient.On("PutContactInformation", ctx, input).Return(output, nil)
 
         result, err := mockClient.PutContactInformation(ctx, input)
+        assert.NoError(t, err)
+        assert.Equal(t, output, result)
+
+        mockClient.AssertExpectations(t)
+    })
+
+    t.Run("TestPutMpaConfiguration", func(t *testing.T) {
+        input := &account.PutMpaConfigurationInput{}
+        output := &account.PutMpaConfigurationOutput{}
+
+        mockClient.On("PutMpaConfiguration", ctx, input).Return(output, nil)
+
+        result, err := mockClient.PutMpaConfiguration(ctx, input)
         assert.NoError(t, err)
         assert.Equal(t, output, result)
 

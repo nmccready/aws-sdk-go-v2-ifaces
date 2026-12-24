@@ -1199,6 +1199,43 @@ func (_m *IClient) AdminUserGlobalSignOut(ctx context.Context, params *cognitoid
 	return r0, r1
 }
 
+// AssociateManagedLoginBranding provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateManagedLoginBranding(ctx context.Context, params *cognitoidentityprovider.AssociateManagedLoginBrandingInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.AssociateManagedLoginBrandingOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateManagedLoginBranding")
+	}
+
+	var r0 *cognitoidentityprovider.AssociateManagedLoginBrandingOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.AssociateManagedLoginBrandingInput, ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.AssociateManagedLoginBrandingOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.AssociateManagedLoginBrandingInput, ...func(*cognitoidentityprovider.Options)) *cognitoidentityprovider.AssociateManagedLoginBrandingOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cognitoidentityprovider.AssociateManagedLoginBrandingOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.AssociateManagedLoginBrandingInput, ...func(*cognitoidentityprovider.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // AssociateSoftwareToken provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) AssociateSoftwareToken(ctx context.Context, params *cognitoidentityprovider.AssociateSoftwareTokenInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.AssociateSoftwareTokenOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -1228,6 +1265,43 @@ func (_m *IClient) AssociateSoftwareToken(ctx context.Context, params *cognitoid
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.AssociateSoftwareTokenInput, ...func(*cognitoidentityprovider.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// AssociateTerms provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) AssociateTerms(ctx context.Context, params *cognitoidentityprovider.AssociateTermsInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.AssociateTermsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for AssociateTerms")
+	}
+
+	var r0 *cognitoidentityprovider.AssociateTermsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.AssociateTermsInput, ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.AssociateTermsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.AssociateTermsInput, ...func(*cognitoidentityprovider.Options)) *cognitoidentityprovider.AssociateTermsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cognitoidentityprovider.AssociateTermsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.AssociateTermsInput, ...func(*cognitoidentityprovider.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -2864,6 +2938,80 @@ func (_m *IClient) DescribeUserPoolDomain(ctx context.Context, params *cognitoid
 	return r0, r1
 }
 
+// DisassociateManagedLoginBranding provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateManagedLoginBranding(ctx context.Context, params *cognitoidentityprovider.DisassociateManagedLoginBrandingInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.DisassociateManagedLoginBrandingOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateManagedLoginBranding")
+	}
+
+	var r0 *cognitoidentityprovider.DisassociateManagedLoginBrandingOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.DisassociateManagedLoginBrandingInput, ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.DisassociateManagedLoginBrandingOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.DisassociateManagedLoginBrandingInput, ...func(*cognitoidentityprovider.Options)) *cognitoidentityprovider.DisassociateManagedLoginBrandingOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cognitoidentityprovider.DisassociateManagedLoginBrandingOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.DisassociateManagedLoginBrandingInput, ...func(*cognitoidentityprovider.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DisassociateTerms provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DisassociateTerms(ctx context.Context, params *cognitoidentityprovider.DisassociateTermsInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.DisassociateTermsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DisassociateTerms")
+	}
+
+	var r0 *cognitoidentityprovider.DisassociateTermsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.DisassociateTermsInput, ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.DisassociateTermsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.DisassociateTermsInput, ...func(*cognitoidentityprovider.Options)) *cognitoidentityprovider.DisassociateTermsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cognitoidentityprovider.DisassociateTermsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.DisassociateTermsInput, ...func(*cognitoidentityprovider.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ForgetDevice provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ForgetDevice(ctx context.Context, params *cognitoidentityprovider.ForgetDeviceInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ForgetDeviceOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -3863,6 +4011,80 @@ func (_m *IClient) ListIdentityProviders(ctx context.Context, params *cognitoide
 	return r0, r1
 }
 
+// ListManagedLoginBrandingAssociations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListManagedLoginBrandingAssociations(ctx context.Context, params *cognitoidentityprovider.ListManagedLoginBrandingAssociationsInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ListManagedLoginBrandingAssociationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListManagedLoginBrandingAssociations")
+	}
+
+	var r0 *cognitoidentityprovider.ListManagedLoginBrandingAssociationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.ListManagedLoginBrandingAssociationsInput, ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ListManagedLoginBrandingAssociationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.ListManagedLoginBrandingAssociationsInput, ...func(*cognitoidentityprovider.Options)) *cognitoidentityprovider.ListManagedLoginBrandingAssociationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cognitoidentityprovider.ListManagedLoginBrandingAssociationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.ListManagedLoginBrandingAssociationsInput, ...func(*cognitoidentityprovider.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListManagedLoginBrandings provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListManagedLoginBrandings(ctx context.Context, params *cognitoidentityprovider.ListManagedLoginBrandingsInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ListManagedLoginBrandingsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListManagedLoginBrandings")
+	}
+
+	var r0 *cognitoidentityprovider.ListManagedLoginBrandingsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.ListManagedLoginBrandingsInput, ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ListManagedLoginBrandingsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.ListManagedLoginBrandingsInput, ...func(*cognitoidentityprovider.Options)) *cognitoidentityprovider.ListManagedLoginBrandingsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cognitoidentityprovider.ListManagedLoginBrandingsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.ListManagedLoginBrandingsInput, ...func(*cognitoidentityprovider.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListPointInTimeRecoveries provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListPointInTimeRecoveries(ctx context.Context, params *cognitoidentityprovider.ListPointInTimeRecoveriesInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ListPointInTimeRecoveriesOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -4003,6 +4225,43 @@ func (_m *IClient) ListTerms(ctx context.Context, params *cognitoidentityprovide
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.ListTermsInput, ...func(*cognitoidentityprovider.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListTermsAssociations provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListTermsAssociations(ctx context.Context, params *cognitoidentityprovider.ListTermsAssociationsInput, optFns ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ListTermsAssociationsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListTermsAssociations")
+	}
+
+	var r0 *cognitoidentityprovider.ListTermsAssociationsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.ListTermsAssociationsInput, ...func(*cognitoidentityprovider.Options)) (*cognitoidentityprovider.ListTermsAssociationsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *cognitoidentityprovider.ListTermsAssociationsInput, ...func(*cognitoidentityprovider.Options)) *cognitoidentityprovider.ListTermsAssociationsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*cognitoidentityprovider.ListTermsAssociationsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *cognitoidentityprovider.ListTermsAssociationsInput, ...func(*cognitoidentityprovider.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

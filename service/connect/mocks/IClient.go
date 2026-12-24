@@ -1236,6 +1236,80 @@ func (_m *IClient) CreateAgentStatus(ctx context.Context, params *connect.Create
 	return r0, r1
 }
 
+// CreateAnalyticsDashboard provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateAnalyticsDashboard(ctx context.Context, params *connect.CreateAnalyticsDashboardInput, optFns ...func(*connect.Options)) (*connect.CreateAnalyticsDashboardOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateAnalyticsDashboard")
+	}
+
+	var r0 *connect.CreateAnalyticsDashboardOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.CreateAnalyticsDashboardInput, ...func(*connect.Options)) (*connect.CreateAnalyticsDashboardOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.CreateAnalyticsDashboardInput, ...func(*connect.Options)) *connect.CreateAnalyticsDashboardOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.CreateAnalyticsDashboardOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.CreateAnalyticsDashboardInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// CreateAnalyticsWidget provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) CreateAnalyticsWidget(ctx context.Context, params *connect.CreateAnalyticsWidgetInput, optFns ...func(*connect.Options)) (*connect.CreateAnalyticsWidgetOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for CreateAnalyticsWidget")
+	}
+
+	var r0 *connect.CreateAnalyticsWidgetOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.CreateAnalyticsWidgetInput, ...func(*connect.Options)) (*connect.CreateAnalyticsWidgetOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.CreateAnalyticsWidgetInput, ...func(*connect.Options)) *connect.CreateAnalyticsWidgetOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.CreateAnalyticsWidgetOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.CreateAnalyticsWidgetInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // CreateAttachedFile provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) CreateAttachedFile(ctx context.Context, params *connect.CreateAttachedFileInput, optFns ...func(*connect.Options)) (*connect.CreateAttachedFileOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -2827,6 +2901,80 @@ func (_m *IClient) DeleteAllEntitySessions(ctx context.Context, params *connect.
 	return r0, r1
 }
 
+// DeleteAnalyticsDashboard provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteAnalyticsDashboard(ctx context.Context, params *connect.DeleteAnalyticsDashboardInput, optFns ...func(*connect.Options)) (*connect.DeleteAnalyticsDashboardOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteAnalyticsDashboard")
+	}
+
+	var r0 *connect.DeleteAnalyticsDashboardOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DeleteAnalyticsDashboardInput, ...func(*connect.Options)) (*connect.DeleteAnalyticsDashboardOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DeleteAnalyticsDashboardInput, ...func(*connect.Options)) *connect.DeleteAnalyticsDashboardOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.DeleteAnalyticsDashboardOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.DeleteAnalyticsDashboardInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DeleteAnalyticsWidget provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteAnalyticsWidget(ctx context.Context, params *connect.DeleteAnalyticsWidgetInput, optFns ...func(*connect.Options)) (*connect.DeleteAnalyticsWidgetOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteAnalyticsWidget")
+	}
+
+	var r0 *connect.DeleteAnalyticsWidgetOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DeleteAnalyticsWidgetInput, ...func(*connect.Options)) (*connect.DeleteAnalyticsWidgetOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DeleteAnalyticsWidgetInput, ...func(*connect.Options)) *connect.DeleteAnalyticsWidgetOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.DeleteAnalyticsWidgetOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.DeleteAnalyticsWidgetInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DeleteAttachedFile provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DeleteAttachedFile(ctx context.Context, params *connect.DeleteAttachedFileInput, optFns ...func(*connect.Options)) (*connect.DeleteAttachedFileOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -4373,6 +4521,80 @@ func (_m *IClient) DescribeAgentStatus(ctx context.Context, params *connect.Desc
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *connect.DescribeAgentStatusInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeAnalyticsDashboard provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeAnalyticsDashboard(ctx context.Context, params *connect.DescribeAnalyticsDashboardInput, optFns ...func(*connect.Options)) (*connect.DescribeAnalyticsDashboardOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeAnalyticsDashboard")
+	}
+
+	var r0 *connect.DescribeAnalyticsDashboardOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DescribeAnalyticsDashboardInput, ...func(*connect.Options)) (*connect.DescribeAnalyticsDashboardOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DescribeAnalyticsDashboardInput, ...func(*connect.Options)) *connect.DescribeAnalyticsDashboardOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.DescribeAnalyticsDashboardOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.DescribeAnalyticsDashboardInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// DescribeAnalyticsWidget provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DescribeAnalyticsWidget(ctx context.Context, params *connect.DescribeAnalyticsWidgetInput, optFns ...func(*connect.Options)) (*connect.DescribeAnalyticsWidgetOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DescribeAnalyticsWidget")
+	}
+
+	var r0 *connect.DescribeAnalyticsWidgetOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DescribeAnalyticsWidgetInput, ...func(*connect.Options)) (*connect.DescribeAnalyticsWidgetOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.DescribeAnalyticsWidgetInput, ...func(*connect.Options)) *connect.DescribeAnalyticsWidgetOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.DescribeAnalyticsWidgetOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.DescribeAnalyticsWidgetInput, ...func(*connect.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -7156,6 +7378,43 @@ func (_m *IClient) ListAgentStatuses(ctx context.Context, params *connect.ListAg
 	return r0, r1
 }
 
+// ListAnalyticsDashboards provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAnalyticsDashboards(ctx context.Context, params *connect.ListAnalyticsDashboardsInput, optFns ...func(*connect.Options)) (*connect.ListAnalyticsDashboardsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAnalyticsDashboards")
+	}
+
+	var r0 *connect.ListAnalyticsDashboardsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.ListAnalyticsDashboardsInput, ...func(*connect.Options)) (*connect.ListAnalyticsDashboardsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.ListAnalyticsDashboardsInput, ...func(*connect.Options)) *connect.ListAnalyticsDashboardsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.ListAnalyticsDashboardsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.ListAnalyticsDashboardsInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // ListAnalyticsDataAssociations provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) ListAnalyticsDataAssociations(ctx context.Context, params *connect.ListAnalyticsDataAssociationsInput, optFns ...func(*connect.Options)) (*connect.ListAnalyticsDataAssociationsOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -7222,6 +7481,43 @@ func (_m *IClient) ListAnalyticsDataLakeDataSets(ctx context.Context, params *co
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *connect.ListAnalyticsDataLakeDataSetsInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// ListAnalyticsWidgets provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) ListAnalyticsWidgets(ctx context.Context, params *connect.ListAnalyticsWidgetsInput, optFns ...func(*connect.Options)) (*connect.ListAnalyticsWidgetsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for ListAnalyticsWidgets")
+	}
+
+	var r0 *connect.ListAnalyticsWidgetsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.ListAnalyticsWidgetsInput, ...func(*connect.Options)) (*connect.ListAnalyticsWidgetsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.ListAnalyticsWidgetsInput, ...func(*connect.Options)) *connect.ListAnalyticsWidgetsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.ListAnalyticsWidgetsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.ListAnalyticsWidgetsInput, ...func(*connect.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -10208,6 +10504,80 @@ func (_m *IClient) SearchAgentStatuses(ctx context.Context, params *connect.Sear
 	return r0, r1
 }
 
+// SearchAnalyticsDashboards provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) SearchAnalyticsDashboards(ctx context.Context, params *connect.SearchAnalyticsDashboardsInput, optFns ...func(*connect.Options)) (*connect.SearchAnalyticsDashboardsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for SearchAnalyticsDashboards")
+	}
+
+	var r0 *connect.SearchAnalyticsDashboardsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.SearchAnalyticsDashboardsInput, ...func(*connect.Options)) (*connect.SearchAnalyticsDashboardsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.SearchAnalyticsDashboardsInput, ...func(*connect.Options)) *connect.SearchAnalyticsDashboardsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.SearchAnalyticsDashboardsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.SearchAnalyticsDashboardsInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// SearchAnalyticsWidgets provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) SearchAnalyticsWidgets(ctx context.Context, params *connect.SearchAnalyticsWidgetsInput, optFns ...func(*connect.Options)) (*connect.SearchAnalyticsWidgetsOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for SearchAnalyticsWidgets")
+	}
+
+	var r0 *connect.SearchAnalyticsWidgetsOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.SearchAnalyticsWidgetsInput, ...func(*connect.Options)) (*connect.SearchAnalyticsWidgetsOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.SearchAnalyticsWidgetsInput, ...func(*connect.Options)) *connect.SearchAnalyticsWidgetsOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.SearchAnalyticsWidgetsOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.SearchAnalyticsWidgetsInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // SearchAvailablePhoneNumbers provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) SearchAvailablePhoneNumbers(ctx context.Context, params *connect.SearchAvailablePhoneNumbersInput, optFns ...func(*connect.Options)) (*connect.SearchAvailablePhoneNumbersOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -12420,6 +12790,154 @@ func (_m *IClient) UpdateAgentStatus(ctx context.Context, params *connect.Update
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *connect.UpdateAgentStatusInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateAnalyticsDashboardContent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateAnalyticsDashboardContent(ctx context.Context, params *connect.UpdateAnalyticsDashboardContentInput, optFns ...func(*connect.Options)) (*connect.UpdateAnalyticsDashboardContentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateAnalyticsDashboardContent")
+	}
+
+	var r0 *connect.UpdateAnalyticsDashboardContentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsDashboardContentInput, ...func(*connect.Options)) (*connect.UpdateAnalyticsDashboardContentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsDashboardContentInput, ...func(*connect.Options)) *connect.UpdateAnalyticsDashboardContentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.UpdateAnalyticsDashboardContentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.UpdateAnalyticsDashboardContentInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateAnalyticsDashboardMetadata provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateAnalyticsDashboardMetadata(ctx context.Context, params *connect.UpdateAnalyticsDashboardMetadataInput, optFns ...func(*connect.Options)) (*connect.UpdateAnalyticsDashboardMetadataOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateAnalyticsDashboardMetadata")
+	}
+
+	var r0 *connect.UpdateAnalyticsDashboardMetadataOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsDashboardMetadataInput, ...func(*connect.Options)) (*connect.UpdateAnalyticsDashboardMetadataOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsDashboardMetadataInput, ...func(*connect.Options)) *connect.UpdateAnalyticsDashboardMetadataOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.UpdateAnalyticsDashboardMetadataOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.UpdateAnalyticsDashboardMetadataInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateAnalyticsWidgetContent provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateAnalyticsWidgetContent(ctx context.Context, params *connect.UpdateAnalyticsWidgetContentInput, optFns ...func(*connect.Options)) (*connect.UpdateAnalyticsWidgetContentOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateAnalyticsWidgetContent")
+	}
+
+	var r0 *connect.UpdateAnalyticsWidgetContentOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsWidgetContentInput, ...func(*connect.Options)) (*connect.UpdateAnalyticsWidgetContentOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsWidgetContentInput, ...func(*connect.Options)) *connect.UpdateAnalyticsWidgetContentOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.UpdateAnalyticsWidgetContentOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.UpdateAnalyticsWidgetContentInput, ...func(*connect.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// UpdateAnalyticsWidgetMetadata provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) UpdateAnalyticsWidgetMetadata(ctx context.Context, params *connect.UpdateAnalyticsWidgetMetadataInput, optFns ...func(*connect.Options)) (*connect.UpdateAnalyticsWidgetMetadataOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for UpdateAnalyticsWidgetMetadata")
+	}
+
+	var r0 *connect.UpdateAnalyticsWidgetMetadataOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsWidgetMetadataInput, ...func(*connect.Options)) (*connect.UpdateAnalyticsWidgetMetadataOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *connect.UpdateAnalyticsWidgetMetadataInput, ...func(*connect.Options)) *connect.UpdateAnalyticsWidgetMetadataOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*connect.UpdateAnalyticsWidgetMetadataOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *connect.UpdateAnalyticsWidgetMetadataInput, ...func(*connect.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)

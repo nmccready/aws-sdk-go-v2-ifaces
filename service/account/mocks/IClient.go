@@ -89,6 +89,43 @@ func (_m *IClient) DeleteAlternateContact(ctx context.Context, params *account.D
 	return r0, r1
 }
 
+// DeleteMpaConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) DeleteMpaConfiguration(ctx context.Context, params *account.DeleteMpaConfigurationInput, optFns ...func(*account.Options)) (*account.DeleteMpaConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for DeleteMpaConfiguration")
+	}
+
+	var r0 *account.DeleteMpaConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *account.DeleteMpaConfigurationInput, ...func(*account.Options)) (*account.DeleteMpaConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *account.DeleteMpaConfigurationInput, ...func(*account.Options)) *account.DeleteMpaConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*account.DeleteMpaConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *account.DeleteMpaConfigurationInput, ...func(*account.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
 // DisableRegion provides a mock function with given fields: ctx, params, optFns
 func (_m *IClient) DisableRegion(ctx context.Context, params *account.DisableRegionInput, optFns ...func(*account.Options)) (*account.DisableRegionOutput, error) {
 	_va := make([]interface{}, len(optFns))
@@ -303,6 +340,43 @@ func (_m *IClient) GetGovCloudAccountInformation(ctx context.Context, params *ac
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *account.GetGovCloudAccountInformationInput, ...func(*account.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// GetMpaConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) GetMpaConfiguration(ctx context.Context, params *account.GetMpaConfigurationInput, optFns ...func(*account.Options)) (*account.GetMpaConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for GetMpaConfiguration")
+	}
+
+	var r0 *account.GetMpaConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *account.GetMpaConfigurationInput, ...func(*account.Options)) (*account.GetMpaConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *account.GetMpaConfigurationInput, ...func(*account.Options)) *account.GetMpaConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*account.GetMpaConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *account.GetMpaConfigurationInput, ...func(*account.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
@@ -580,6 +654,43 @@ func (_m *IClient) PutContactInformation(ctx context.Context, params *account.Pu
 	}
 
 	if rf, ok := ret.Get(1).(func(context.Context, *account.PutContactInformationInput, ...func(*account.Options)) error); ok {
+		r1 = rf(ctx, params, optFns...)
+	} else {
+		r1 = ret.Error(1)
+	}
+
+	return r0, r1
+}
+
+// PutMpaConfiguration provides a mock function with given fields: ctx, params, optFns
+func (_m *IClient) PutMpaConfiguration(ctx context.Context, params *account.PutMpaConfigurationInput, optFns ...func(*account.Options)) (*account.PutMpaConfigurationOutput, error) {
+	_va := make([]interface{}, len(optFns))
+	for _i := range optFns {
+		_va[_i] = optFns[_i]
+	}
+	var _ca []interface{}
+	_ca = append(_ca, ctx, params)
+	_ca = append(_ca, _va...)
+	ret := _m.Called(_ca...)
+
+	if len(ret) == 0 {
+		panic("no return value specified for PutMpaConfiguration")
+	}
+
+	var r0 *account.PutMpaConfigurationOutput
+	var r1 error
+	if rf, ok := ret.Get(0).(func(context.Context, *account.PutMpaConfigurationInput, ...func(*account.Options)) (*account.PutMpaConfigurationOutput, error)); ok {
+		return rf(ctx, params, optFns...)
+	}
+	if rf, ok := ret.Get(0).(func(context.Context, *account.PutMpaConfigurationInput, ...func(*account.Options)) *account.PutMpaConfigurationOutput); ok {
+		r0 = rf(ctx, params, optFns...)
+	} else {
+		if ret.Get(0) != nil {
+			r0 = ret.Get(0).(*account.PutMpaConfigurationOutput)
+		}
+	}
+
+	if rf, ok := ret.Get(1).(func(context.Context, *account.PutMpaConfigurationInput, ...func(*account.Options)) error); ok {
 		r1 = rf(ctx, params, optFns...)
 	} else {
 		r1 = ret.Error(1)
