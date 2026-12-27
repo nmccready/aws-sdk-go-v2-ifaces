@@ -21,7 +21,7 @@ jobs:
     needs: [tests]
     uses: brickhouse-tech/.github/.github/workflows/release.yml@main
     with:
-      node-version: '22.x' # release node; test node is pinned in mise.toml
+      node-version: '26.x' # release node; test node is pinned in mise.toml
       go-from-mise: true
       release-latest: true
       pre-release-command: npm run sync
